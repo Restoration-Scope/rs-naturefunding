@@ -5,7 +5,10 @@
     "name": "Fish & Wildlife Foundation of Florida",
     "url": "https://wildlifeflorida.org/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Fish & Wildlife Foundation of Florida",
+    "url": "https://wildlifeflorida.org"
+  },
   "parent": null,
   "url": "https://wildlifeflorida.org/discover-floridas-oceans-tag-grants/",
   "summary": "Grants funded by the Discover Florida's Oceans licence plate for projects that restore, enhance, protect or better understand Florida's marine, estuarine and coastal habitats.",
@@ -14,7 +17,12 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "Florida" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "max": 50000, "note": "Most grants range from $1,000 to $25,000" },
+  "amount": {
+    "currency": "USD",
+    "max": 50000,
+    "typical": true,
+    "note": "Most grants range from $1,000 to $25,000"
+  },
   "co_finance_required": false,
   "reporting": null,
   "effort": { "steps": ["Application submission"], "due": ["2026-09-30"] },
@@ -55,6 +63,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://wildlifeflorida.org/discover-floridas-oceans-tag-grants/",
+      "quote": "Fish & Wildlife Foundation of Florida's conservation license plates",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://wildlifeflorida.org/discover-floridas-oceans-tag-grants/",
       "quote": "Projects focused primarily on general education or outreach, wildlife rehabilitation, or activities outside Florida will not be considered.",
