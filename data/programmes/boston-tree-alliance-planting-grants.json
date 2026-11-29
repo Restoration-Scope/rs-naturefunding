@@ -18,11 +18,27 @@
     "stance": "accepted",
     "note": "Needed by for-profit companies, public agencies and individuals without an organisation"
   },
-  "reporting": null,
+  "reporting": "Grantees must submit an invoice to Mass Audubon and attend orientation.",
   "effort": {
     "steps": ["Online application", "Initial review", "Revised final proposal, then approval"],
     "due": ["2026-11-06", null, null]
   },
+  "eligibility": [
+    {
+      "rule": "Is a nonprofit or community-based organisation, or applies through a nonprofit fiscal sponsor",
+      "kind": "legal"
+    },
+    {
+      "rule": "Plants trees on private land in Boston within the eligible map boundaries",
+      "kind": "project"
+    }
+  ],
+  "after_award": { "reports": "other", "training": true },
+  "documents": [
+    "Budget spreadsheet",
+    "Tree species list (a draft is accepted)",
+    "Signed landowner agreements, or a plan to get them before funding"
+  ],
   "calls": [
     {
       "id": "2027-cycle",
@@ -48,12 +64,6 @@
     }
   ],
   "evidence": {
-    "pool": {
-      "source_url": "https://www.boston.gov/news/apply-tree-planting-grant",
-      "quote": "This is the fourth cycle of the grant program and a total of $688,000 in program funding is available.",
-      "checked_at": "2026-11-28",
-      "method": "page"
-    },
     "administered_by": {
       "source_url": "https://www.boston.gov/news/apply-tree-planting-grant",
       "quote": "The program is administered by Mass Audubon, in partnership with the City of Boston's Office of Climate Resilience",
@@ -90,9 +100,27 @@
       "checked_at": "2026-11-28",
       "method": "page"
     },
+    "pool": {
+      "source_url": "https://www.boston.gov/news/apply-tree-planting-grant",
+      "quote": "This is the fourth cycle of the grant program and a total of $688,000 in program funding is available.",
+      "checked_at": "2026-11-28",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
+      "quote": "While matching funds are looked upon favorably during the review process, they are not required for an applicant to be considered for funding.",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
     "fiscal_sponsor": {
       "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
       "quote": "For-profit corporations, public agencies, and individuals not representing a community-based or non-profit organization are not eligible to apply for funding through this grant program without a fiscal sponsor.",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.boston.gov/departments/climate-resilience/bta-tree-planting-grant",
+      "quote": "Submit invoice to Mass Audubon Disburse grant funds",
       "checked_at": "2026-11-29",
       "method": "page"
     },
@@ -110,12 +138,6 @@
         "method": "page"
       }
     ],
-    "co_finance_required": {
-      "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
-      "quote": "While matching funds are looked upon favorably during the review process, they are not required for an applicant to be considered for funding.",
-      "checked_at": "2026-11-29",
-      "method": "page"
-    },
     "eligibility": [
       {
         "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
@@ -126,6 +148,20 @@
       {
         "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
         "quote": "In addition to the requirements for projects to occur on private land in the city of Boston, tree planting must take place within specific geographic boundaries as outlined in the map linked here",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      }
+    ],
+    "after_award": [
+      {
+        "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
+        "quote": "All grantees are required to submit data within 2 weeks of tree planting, and inspection data 6 months, 1 year, and 2 years after trees are planted.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
+        "quote": "Applicants selected to receive funding will be required to attend an orientation session to review project requirements before implementation.",
         "checked_at": "2026-11-29",
         "method": "page"
       }
@@ -149,37 +185,7 @@
         "checked_at": "2026-11-29",
         "method": "page"
       }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
-        "quote": "All grantees are required to submit data within 2 weeks of tree planting, and inspection data 6 months, 1 year, and 2 years after trees are planted.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      },
-      {
-        "source_url": "https://content.boston.gov/sites/default/files/file/2026/09/Notice%20of%20Funding%20Opportunity%202026.pdf",
-        "quote": "Applicants selected to receive funding will be required to attend an orientation session to review project requirements before implementation.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-11-28",
-  "eligibility": [
-    {
-      "rule": "Is a nonprofit or community-based organisation, or applies through a nonprofit fiscal sponsor",
-      "kind": "legal"
-    },
-    {
-      "rule": "Plants trees on private land in Boston within the eligible map boundaries",
-      "kind": "project"
-    }
-  ],
-  "documents": [
-    "Budget spreadsheet",
-    "Tree species list (a draft is accepted)",
-    "Signed landowner agreements, or a plan to get them before funding"
-  ],
-  "after_award": { "reports": "other", "training": true }
+  "checked_at": "2026-11-28"
 }
