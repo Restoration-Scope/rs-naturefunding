@@ -2,7 +2,10 @@
   "id": "lanka-environment-fund-grants",
   "name": "Lanka Environment Fund Grants",
   "funder": { "name": "Lanka Environment Fund", "url": "https://www.lankaenvironmentfund.org/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Lanka Environment Fund",
+    "url": "https://www.lankaenvironmentfund.org"
+  },
   "parent": null,
   "url": "https://www.lankaenvironmentfund.org/grants",
   "summary": "Rolling grants from a Conservation Collective foundation for local non-profits and community groups to run fieldwork, restoration, community engagement and other conservation projects; decided at quarterly committee meetings.",
@@ -14,13 +17,21 @@
   "amount": null,
   "co_finance_required": null,
   "reporting": null,
-  "effort": { "steps": ["Contact LEF to check project fit", "Application form"] },
+  "effort": {
+    "steps": [
+      "Optional: email a short concept note to LEF before applying",
+      "Application form",
+      "Steering Committee decision (four meetings a year)"
+    ]
+  },
   "eligibility": [
     {
-      "rule": "Displays strong leadership and an integrated bottom-up approach involving local communities",
-      "kind": "capacity"
+      "rule": "Consults, mobilises and involves local communities in the project",
+      "kind": "project"
     }
   ],
+  "after_award": { "reports": "final" },
+  "documents": ["Proof of legal status", "Budget on the LEF template"],
   "calls": [
     {
       "id": "rolling",
@@ -32,49 +43,68 @@
       "evidence": {
         "status": {
           "source_url": "https://www.lankaenvironmentfund.org/grants",
-          "quote": "Applications for funding will be accepted on a rolling basis. Decisions will be made at Steering Committee meetings which are held 4 times per year.",
-          "checked_at": "2026-11-24",
+          "quote": "Applications for funding will be accepted on a rolling basis.",
+          "checked_at": "2026-11-29",
           "method": "page"
         }
-      }
+      },
+      "note": "Prior to applying for funding, please contact us to see if your project is viable for funding."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.lankaenvironmentfund.org/grants",
+      "quote": "©2024 Lanka Environment Fund | Registered Charity Number GA 00213160",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.lankaenvironmentfund.org/grants",
       "quote": "Local non-profit organisations working towards environmental conservation are highly recommended to apply for grants. Associations, clubs, social cooperatives and other local community based organisations are encouraged to apply for grants.",
-      "checked_at": "2026-11-24",
-      "method": "page"
-    },
-    "access": {
-      "source_url": "https://www.lankaenvironmentfund.org/grants",
-      "quote": "All applicants need to complete and submit our application form.",
-      "checked_at": "2026-11-24",
-      "method": "page"
-    },
-    "window": {
-      "source_url": "https://www.lankaenvironmentfund.org/grants",
-      "quote": "Applications for funding will be accepted on a rolling basis.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "geography": {
       "source_url": "https://www.lankaenvironmentfund.org/about-us",
       "quote": "supports existing conservation initiatives in Sri Lanka with their work by providing grant funding",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
+    "access": {
+      "source_url": "https://www.lankaenvironmentfund.org/grants",
+      "quote": "All applicants need to complete and submit our application form.",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://www.lankaenvironmentfund.org/grants",
+      "quote": "Applications for funding will be accepted on a rolling basis.",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://www.lankaenvironmentfund.org/grants",
         "quote": "However, prior to applying, please contact us to see if your project is viable for funding.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
         "source_url": "https://www.lankaenvironmentfund.org/grants",
         "quote": "All applicants need to complete and submit our application form.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://cdn.lankaenvironmentfund.org/LEF%20Application%20Form%20with%20Guidance.docx",
+        "quote": "OPTIONAL: Before you complete an application, we encourage you to contact us via email, sharing a short concept note (max 250 words) with the amount you need for the work to express your interest in funding.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.lankaenvironmentfund.org/grants",
+        "quote": "Decisions will be made at Steering Committee meetings which are held 4 times per year.",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ],
@@ -82,15 +112,7 @@
       {
         "source_url": "https://www.lankaenvironmentfund.org/grants",
         "quote": "The applicants must display strong effective leadership and emphasise on integrated bottom up approaches, by consulting with, mobilizing and involving local communities in a manner that demonstrates positive community impact.",
-        "checked_at": "2026-11-24",
-        "method": "page"
-      }
-    ],
-    "documents": [
-      {
-        "source_url": "https://www.tfaforms.com/5109112",
-        "quote": "Documents required to complete the application: Proof of Legal Status Budget Template (to be uploaded in Section 7 of this application form).",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ],
@@ -98,12 +120,18 @@
       {
         "source_url": "https://www.tfaforms.com/5109112",
         "quote": "Please note that at the end of the project, you will be asked to report on these indicators.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      }
+    ],
+    "documents": [
+      {
+        "source_url": "https://www.tfaforms.com/5109112",
+        "quote": "Documents required to complete the application: Proof of Legal Status Budget Template (to be uploaded in Section 7 of this application form).",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-24",
-  "documents": ["Proof of legal status", "Budget on the LEF template"],
-  "after_award": { "reports": "final" }
+  "checked_at": "2026-11-29"
 }

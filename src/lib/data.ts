@@ -1,14 +1,17 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { loadData } from '../data/load'
-import type { Call, Programme } from '../data/schema'
-import { countriesByRegion, countryName, countryRegion } from './geo'
-import type { SizeBucket, State } from './labels'
+import type { Programme } from '../data/schema'
+import { areaCountries, countryName, countryRegion } from './geo'
+import type { SizeBucket } from './labels'
 import { sizeBuckets } from './labels'
 import { usdPerUnit } from './rates'
-import { daysBetween, effectiveCallStatus, utcDateKey } from './status'
+import { HIDDEN_DAYS, listingFor as listingOn, sortListings, type Listing } from './listing'
+import { daysBetween, utcDateKey } from './status'
+import { placeFit, wholeRegions, whereCodes } from './where-codes'
 
 export { daysBetween } from './status'
+export { AGING_DAYS, HIDDEN_DAYS, expectedSortDate, opensSortDate, sortListings, type Listing } from './listing'
 
 const data = loadData()
 export const programmes: Programme[] = data.programmes
@@ -18,8 +21,8 @@ export const countryLists = new Map(data.lists.map((l) => [l.id, l]))
 /** The day this build ran, in UTC. Statuses and freshness are judged against it, and again in the browser. */
 export const buildDate = utcDateKey()
 
-export const AGING_DAYS = 30
-export const HIDDEN_DAYS = 90
+/** Fiscal sponsors by name, without any not checked for over HIDDEN_DAYS: the same rule as listings. */
+export const sponsors = data.sponsors.filter((s) => daysBetween(s.checked_at, buildDate) <= HIDDEN_DAYS)
 
 /** Why the daily check could not re-read a programme's pages, as the refresh job records it. */
 export type RecheckFailure = 'robots' | 'blocked' | 'network' | 'http' | 'timeout' | 'selector' | 'unreadable'
@@ -36,20 +39,6 @@ const failingPages = new Map(
 )
 /** Set when the daily check could not re-read this page, for the tags under each fact. */
 export const notRecheckedPage = (url: string): RecheckFailure | null => failingPages.get(url) ?? null
-
-export type Listing = {
-  p: Programme
-  state: State
-  /** The call that sets the state: the open call closing soonest, else the next upcoming one, else the latest closed one. */
-  call: Call | null
-  ageDays: number
-  aging: boolean
-}
-
-const byDeadline = (a: Call, b: Call) => (a.deadline?.date ?? '9999').localeCompare(b.deadline?.date ?? '9999')
-
-/** Whether a call takes projects from this country. A call with no countries takes them from all the programme's. */
-export const callTakes = (c: Call, country: string) => !c.countries || c.countries.includes(country)
 
 /**
  * The programme split by the call each country gets, when some call names its countries: countries whose calls
@@ -73,65 +62,30 @@ export function callGroups(p: Programme): { codes: string[] | null; listing: Lis
   return out.length > 1 ? out : []
 }
 
-/** `country`: only the calls that take projects from it set the state. */
-export function listingFor(p: Programme, today: string | Date = buildDate, country?: string): Listing {
-  const now = typeof today === 'string' ? new Date(`${today}T12:00:00Z`) : today
-  const todayKey = utcDateKey(now)
-  const ageDays = daysBetween(p.checked_at, todayKey)
-  const base = { p, ageDays, aging: ageDays > AGING_DAYS }
-  if (p.access === 'intermediary' || p.access === 'invitation_only') return { ...base, state: 'none', call: null }
-  const calls = country ? p.calls.filter((c) => callTakes(c, country)) : p.calls
-  const status = new Map(calls.map((c) => [c, effectiveCallStatus(c, now)]))
-
-  const open = calls.filter((c) => status.get(c) === 'open').sort(byDeadline)
-  // An open call with no deadline is rolling only when the funder says so; otherwise it is open with an undated window.
-  if (open[0]) return { ...base, state: p.window === 'rolling' ? 'rolling' : 'open', call: open[0] }
-
-  const upcoming = calls
-    .filter((c) => status.get(c) === 'upcoming')
-    .sort((a, b) => (a.opens ?? '9999').localeCompare(b.opens ?? '9999'))
-  if (upcoming[0]) return { ...base, state: 'upcoming', call: upcoming[0] }
-
-  // Yearly windows where the page doesn't say whether one is open now: no open call, but the dates are worth showing.
-  const recurring = calls.find((c) => c.status === 'unknown' && c.recurring)
-  if (recurring) return { ...base, state: 'none', call: recurring }
-
-  const past = calls.filter((c) => status.get(c) === 'closed').sort(byDeadline).reverse()
-  if (past[0]) return { ...base, state: 'closed', call: past[0] }
-  return { ...base, state: 'none', call: null }
-}
+/** `where`: only the calls that take projects from it set the state. Judged on the build day unless `today` is given. */
+export const listingFor = (p: Programme, today: string | Date = buildDate, where = ''): Listing => listingOn(p, today, where)
 
 /** Every programme the finder shows: checked within the last 90 days. */
 export const listings: Listing[] = programmes
   .map((p) => listingFor(p))
   .filter((l) => l.ageDays <= HIDDEN_DAYS)
 
-const monthNames = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
+/** An umbrella's partner programmes open now, of those sure to take projects in a Where. */
+export const openPartners = (p: Programme, where = ''): Listing[] =>
+  programmes
+    .filter((c) => c.parent === p.id && placeFit(c, where) === 'all')
+    .map((c) => listingFor(c, buildDate, where))
+    .filter((l) => l.state === 'open' || l.state === 'rolling')
 
-/** "mid-March 2027" → 2027-03-15, only to sort; the funder's wording is what we show. A bare year sorts at its end. */
-export function expectedSortDate(text: string | undefined): string | undefined {
-  const year = text?.match(/\b(20\d\d)\b/)?.[1]
-  if (!text || !year) return undefined
-  const m = monthNames.findIndex((n) => new RegExp(`\\b${n}`, 'i').test(text))
-  if (m < 0) return `${year}-12-31`
-  const day = text.match(/\b(\d{1,2})\b/)?.[1] ?? (/early/i.test(text) ? '5' : /mid/i.test(text) ? '15' : /late|end/i.test(text) ? '25' : '1')
-  return `${year}-${String(m + 1).padStart(2, '0')}-${day.padStart(2, '0')}`
-}
-
-/** When an upcoming call opens, for sorting: its date, else the funder's expected month or year. */
-export const opensSortDate = (c: Call | null) => c?.opens ?? expectedSortDate(c?.expected)
-
-const stateOrder: Record<State, number> = { open: 0, rolling: 1, upcoming: 2, none: 3, closed: 4 }
-
-/** Soonest deadline first; rolling, upcoming (by opening date), no-call and closed after. */
-export function sortListings(a: Listing, b: Listing) {
-  const s = stateOrder[a.state] - stateOrder[b.state]
-  if (s) return s
-  const key = (l: Listing) =>
-    l.state === 'upcoming' ? (opensSortDate(l.call) ?? l.call?.deadline?.date ?? '9999') : (l.call?.deadline?.date ?? '9999')
-  // Closed calls: most recently closed first.
-  const k = key(a).localeCompare(key(b)) * (a.state === 'closed' ? -1 : 1)
-  return k || a.p.name.localeCompare(b.p.name)
+/** An umbrella's countries by how many partner programmes are open there; empty when none is open anywhere. */
+export function partnerGroups(p: Programme): { codes: string[]; open: number }[] {
+  if (p.access !== 'intermediary' || !openPartners(p).length) return []
+  const groups = new Map<number, string[]>()
+  for (const c of Object.keys(countryRegion).filter((k) => placeFit(p, k))) {
+    const open = openPartners(p, c).length
+    groups.set(open, [...(groups.get(open) ?? []), c])
+  }
+  return [...groups].map(([open, codes]) => ({ codes, open }))
 }
 
 export const programmeById = new Map(programmes.map((p) => [p.id, p]))
@@ -146,27 +100,13 @@ export function sizeBucketsFor(p: Programme): SizeBucket[] {
     .map(([k]) => k)
 }
 
-/** Space-separated codes a programme is open to: `*` everywhere, `R:<region>` a whole region, else its countries plus `r:<region>` of each. */
-export function whereCodes(p: Programme): string {
-  const g = p.geography
-  if (!g) return ''
-  if (g.scope === 'global') return '*'
-  if (g.scope === 'regions') return g.regions.map((r) => `R:${r}`).join(' ')
-  const regions = new Set(g.countries.map((c) => countryRegion[c]).filter(Boolean))
-  return [...g.countries, ...[...regions].map((r) => `r:${r}`)].join(' ')
-}
-
-/**
- * whereCodes with each region spelled out as its countries, so a page can tell whether it takes one country.
- * A funder's group inside a region ("ODA-eligible countries") may leave a country out: its region is `?:<region>`
- * and its countries `?<code>`, which the page reads as "check", never as a yes.
- */
+/** whereCodes with each whole region spelled out as its countries, so a page can tell whether it takes one country. */
 export function whereReach(p: Programme): string {
   const g = p.geography
-  if (g?.scope !== 'regions') return whereCodes(p)
-  const countries = countriesByRegion.filter((r) => g.regions.includes(r.region)).flatMap((r) => r.countries.map((c) => c.code))
-  if (!g.whole) return [...g.regions.map((r) => `?:${r}`), ...countries.map((c) => `?${c}`)].join(' ')
-  return [whereCodes(p), ...countries].join(' ')
+  const codes = whereCodes(p)
+  if (g?.scope !== 'regions') return codes.join(' ')
+  const whole = wholeRegions(g).flatMap(areaCountries).filter((c) => !g.except?.includes(c))
+  return [...codes, ...whole].join(' ')
 }
 
 /**
