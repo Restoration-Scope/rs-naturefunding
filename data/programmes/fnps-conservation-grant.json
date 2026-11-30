@@ -2,22 +2,19 @@
   "id": "fnps-conservation-grant",
   "name": "FNPS Conservation Grant",
   "funder": { "name": "Florida Native Plant Society", "url": "https://www.fnps.org/" },
-  "administered_by": null,
+  "administered_by": { "name": "Florida Native Plant Society", "url": "https://www.fnps.org" },
   "parent": null,
   "url": "https://www.fnps.org/grants",
   "summary": "Grants of up to $5,000 for one year for applied conservation of rare or imperiled native plants and plant communities in Florida. A project must be sponsored by a chapter of the Florida Native Plant Society.",
   "approaches": ["species_conservation"],
-  "applicant_types": null,
+  "applicant_types": ["community_group"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Florida" },
   "access": "direct",
   "window": "fixed",
-  "amount": {
-    "currency": "USD",
-    "max": 5000,
-    "note": "For a 1-year period; may reapply in following years"
-  },
+  "amount": { "currency": "USD", "max": 5000, "note": "for one-year projects" },
   "co_finance_required": null,
   "reporting": null,
+  "effort": { "steps": ["Application by email"], "due": ["2027-03-05"] },
   "eligibility": [
     {
       "rule": "Project preserves, conserves, or restores rare or imperiled native plant taxa or plant communities",
@@ -29,6 +26,7 @@
       "kind": "project"
     }
   ],
+  "after_award": { "reports": "final" },
   "calls": [
     {
       "id": "2027-round",
@@ -54,6 +52,18 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.fnps.org/grants",
+      "quote": "FNPS Conservation Grants support applied conservation projects for Florida’s native plants.",
+      "checked_at": "2026-11-30",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://www.fnps.org/grants",
+      "quote": "To qualify for a Conservation Grant, the proposed project must be sponsored by an FNPS Chapter.",
+      "checked_at": "2026-11-30",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.fnps.org/grants",
       "quote": "FNPS Conservation Grants support applied conservation projects for Florida’s native plants.",
@@ -74,10 +84,18 @@
     },
     "amount": {
       "source_url": "https://www.fnps.org/grants",
-      "quote": "FNPS Conservation Grants support applied conservation projects for Florida’s native plants. Grants of up to $5,000 fund one-year projects, and applicants who need support beyond one year may reapply in later years.",
+      "quote": "Grants of up to $5,000 fund one-year projects, and applicants who need support beyond one year may reapply in later years.",
       "checked_at": "2026-11-30",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://irp.cdn-website.com/ea562199/files/uploaded/2027+Conservation+Award+Application.pdf",
+        "quote": "Submit completed applications by March 5, 2027, at 5 p.m. EST to be considered for the 2027 grant cycle.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://www.fnps.org/grants",
@@ -98,14 +116,6 @@
         "method": "page"
       }
     ],
-    "effort": [
-      {
-        "source_url": "https://irp.cdn-website.com/ea562199/files/uploaded/2027+Conservation+Award+Application.pdf",
-        "quote": "Submit completed applications by March 5, 2027, at 5 p.m. EST to be considered for the 2027 grant cycle.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      }
-    ],
     "after_award": [
       {
         "source_url": "https://irp.cdn-website.com/ea562199/files/uploaded/2027+Conservation+Award+Application.pdf",
@@ -115,7 +125,5 @@
       }
     ]
   },
-  "checked_at": "2026-11-29",
-  "effort": { "steps": ["Application by email"], "due": ["2027-03-05"] },
-  "after_award": { "reports": "final" }
+  "checked_at": "2026-11-29"
 }
