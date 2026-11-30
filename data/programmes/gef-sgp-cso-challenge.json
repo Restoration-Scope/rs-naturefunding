@@ -1,52 +1,171 @@
 {
   "id": "gef-sgp-cso-challenge",
   "name": "GEF SGP CSO Challenge Program",
-  "funder": {
-    "name": "Global Environment Facility",
-    "url": "https://www.thegef.org/"
-  },
-  "administered_by": {
-    "name": "IUCN",
-    "url": "https://www.iucn.org/"
-  },
+  "funder": { "name": "Global Environment Facility", "url": "https://www.thegef.org/" },
+  "administered_by": { "name": "IUCN", "url": "https://www.iucn.org/" },
   "parent": null,
   "url": "https://csochallenge.org/",
   "summary": "Global GEF and IUCN programme giving larger grants to civil society organisations that scale or replicate proven environmental solutions, including community-based management of threatened ecosystems and species, through regional calls.",
-  "approaches": [
-    "community_conservation",
-    "sustainable_land_use"
-  ],
-  "applicant_types": [
-    "ngo"
-  ],
+  "approaches": ["community_conservation", "sustainable_land_use"],
+  "applicant_types": ["ngo"],
   "geography": {
-    "scope": "regions",
-    "regions": [
-      "africa",
-      "asia",
-      "latin_america_caribbean",
-      "middle_east",
-      "oceania",
-      "europe"
+    "scope": "countries",
+    "countries": [
+      "AF",
+      "AG",
+      "AL",
+      "AM",
+      "AO",
+      "AR",
+      "AZ",
+      "BA",
+      "BB",
+      "BD",
+      "BF",
+      "BI",
+      "BJ",
+      "BO",
+      "BR",
+      "BS",
+      "BT",
+      "BW",
+      "BY",
+      "BZ",
+      "CD",
+      "CF",
+      "CG",
+      "CI",
+      "CK",
+      "CL",
+      "CM",
+      "CN",
+      "CO",
+      "CR",
+      "CU",
+      "CV",
+      "DJ",
+      "DM",
+      "DO",
+      "DZ",
+      "EC",
+      "EG",
+      "ER",
+      "ET",
+      "FJ",
+      "FM",
+      "GA",
+      "GD",
+      "GE",
+      "GH",
+      "GM",
+      "GN",
+      "GQ",
+      "GT",
+      "GW",
+      "GY",
+      "HN",
+      "HT",
+      "ID",
+      "IN",
+      "IQ",
+      "IR",
+      "JM",
+      "JO",
+      "KE",
+      "KG",
+      "KH",
+      "KI",
+      "KM",
+      "KN",
+      "KZ",
+      "LA",
+      "LB",
+      "LC",
+      "LK",
+      "LR",
+      "LS",
+      "LY",
+      "MA",
+      "MD",
+      "ME",
+      "MG",
+      "MH",
+      "MK",
+      "ML",
+      "MM",
+      "MN",
+      "MR",
+      "MU",
+      "MV",
+      "MW",
+      "MX",
+      "MY",
+      "MZ",
+      "NA",
+      "NE",
+      "NG",
+      "NI",
+      "NP",
+      "NR",
+      "NU",
+      "PA",
+      "PE",
+      "PG",
+      "PH",
+      "PK",
+      "PW",
+      "PY",
+      "RS",
+      "RU",
+      "RW",
+      "SB",
+      "SC",
+      "SD",
+      "SL",
+      "SN",
+      "SO",
+      "SR",
+      "SS",
+      "ST",
+      "SV",
+      "SY",
+      "SZ",
+      "TD",
+      "TG",
+      "TH",
+      "TJ",
+      "TL",
+      "TM",
+      "TN",
+      "TO",
+      "TR",
+      "TT",
+      "TV",
+      "TZ",
+      "UA",
+      "UG",
+      "UY",
+      "UZ",
+      "VC",
+      "VE",
+      "VN",
+      "VU",
+      "WS",
+      "YE",
+      "ZA",
+      "ZM",
+      "ZW"
     ],
-    "label": "GEF SGP-eligible recipient countries"
+    "label": "GEF SGP-eligible recipient countries",
+    "list": "gef-recipient-countries"
   },
   "access": "direct",
   "window": "fixed",
-  "amount": {
-    "currency": "USD",
-    "max": 300000
-  },
+  "amount": { "currency": "USD", "max": 300000 },
   "co_finance_required": false,
   "consortium_required": false,
   "reporting": null,
-  "effort": {
-    "steps": [
-      "Concept Note",
-      "Eligibility check",
-      "Full Proposal, if invited"
-    ]
-  },
+  "effort": { "steps": ["Concept Note", "Eligibility check", "Full Proposal, if invited"] },
   "eligibility": [
     {
       "rule": "Have a legal entity and a bank account in the organisation's name",
@@ -60,18 +179,9 @@
       "rule": "Base the proposal on existing work with high potential for impact and scalability",
       "kind": "track_record"
     },
-    {
-      "rule": "Not be a government body receiving grant funding directly",
-      "kind": "legal"
-    },
-    {
-      "rule": "Have no relationship that could create a conflict of interest",
-      "kind": "legal"
-    },
-    {
-      "rule": "Not be a current IUCN or GEF employee or immediate family member",
-      "kind": "legal"
-    },
+    { "rule": "Not be a government body receiving grant funding directly", "kind": "legal" },
+    { "rule": "Have no relationship that could create a conflict of interest", "kind": "legal" },
+    { "rule": "Not be a current IUCN or GEF employee or immediate family member", "kind": "legal" },
     {
       "rule": "Exclude third-party sub-grants, pure research and conservation planning",
       "kind": "project"
@@ -100,7 +210,7 @@
         "status": {
           "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
           "quote": "The deadlines for each regional Call for Proposal will be announced at their official launch.",
-          "checked_at": "2026-11-20",
+          "checked_at": "2026-11-27",
           "method": "page"
         }
       }
@@ -110,68 +220,76 @@
     "administered_by": {
       "source_url": "https://csochallenge.org/uploads/GEF%20SGP%20CSO%20Challenge%20Overview.pdf",
       "quote": "IUCN and the Global Environment Facility (GEF) welcome submission of proposals to the GEF Small Grants Program CSO Challenge Program",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
     "applicant_types": {
       "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
       "quote": "Eligible applicants are local, national, regional, or international civil society organizations (CSOs)",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
     "geography": {
       "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
       "quote": "Projects must be implemented in GEF SGP-eligible recipient countries",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
+    "places": [
+      {
+        "source_url": "https://csochallenge.org/uploads/GEF Recipient Countries by Region.pdf",
+        "quote": "GEF Recipient Countries by Region",
+        "checked_at": "2026-11-25",
+        "method": "page"
+      }
+    ],
     "access": {
       "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
       "quote": "Applications can be submitted https://csochallenge.org/. only through the program website",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
     "window": {
       "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
       "quote": "The deadlines for each regional Call for Proposal will be announced at their official launch.",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
     "amount": {
       "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
       "quote": "The program provides grant funding of up to $300,000 USD",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
     "co_finance_required": {
       "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
       "quote": "Co-funding is not required but is strongly encouraged and strengthens the proposal.",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
     "consortium_required": {
       "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
       "quote": "The lead partner may apply alone or with co-applicants.",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-27",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://csochallenge.org/uploads/GEF%20SGP%20CSO%20Challenge%20Overview.pdf",
         "quote": "Proposals (Concept Notes) will be shortlisted based on the evaluation by a Selection Committee.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "Step 1: Eligibility check",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/GEF%20SGP%20CSO%20Challenge%20Overview.pdf",
         "quote": "Shortlisted applicants will be asked to develop Full Proposals.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       }
     ],
@@ -179,49 +297,49 @@
       {
         "source_url": "https://csochallenge.org/uploads/GEF%20SGP%20CSO%20Challenge%20Overview.pdf",
         "quote": "Proponents must be Civil Society Organizations (CSOs) with legal entity and a bank account in the name of the organization",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "Eligible applicants are local, national, regional, or international civil society organizations (CSOs) that are authorized to receive charitable contributions from foreign sources, maintain a bank account in the organization's name, and are directly responsible for implementing the project.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/GEF%20SGP%20CSO%20Challenge%20Overview.pdf",
         "quote": "be based on existing work with high potential for impact and scalability (not just a concept)",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "Governments may participate in project activities but are not eligible to receive grant funding directly.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "Applicants must not have any personal, financial, political, or other relationship that could create a conflict of interest in relation to this funding opportunity.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "Current employees of IUCN or the GEF, and their immediate family members, are not eligible to apply.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "In addition, financial support to third parties through sub-grants and pure research or conservation planning are ineligible.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "An applicant may submit a maximum of two proposals as lead partner and may be a co-applicant in any number of applications but may receive only one grant; if both proposals score highly, only the higher-scoring one is selected.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       }
     ],
@@ -229,22 +347,22 @@
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "Articles of Incorporation, Constitution, Statutes, Government Decree, as appropriate (certificate of registration or bylaws) Organization in-country registration certificate (if applicable)",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "Location map",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       },
       {
         "source_url": "https://csochallenge.org/uploads/SGP_CSO_Concept_Guidance_For_Applicants.pdf",
         "quote": "CVs of key project staff",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-27",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-20"
+  "checked_at": "2026-11-25"
 }

@@ -9,35 +9,22 @@
   "parent": null,
   "url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
   "summary": "Annual Norwegian grants for practical measures for threatened species and habitats, pollinator habitat, valuable cultural landscapes and control of invasive species, open to private persons, organisations, businesses and institutions.",
-  "approaches": [
-    "species_conservation",
-    "grasslands",
-    "sustainable_land_use"
-  ],
-  "applicant_types": [
-    "individual",
-    "government",
-    "ngo",
-    "company",
-    "research_institution"
-  ],
-  "geography": {
-    "scope": "countries",
-    "countries": [
-      "NO"
-    ]
-  },
+  "approaches": ["species_conservation", "grasslands", "sustainable_land_use"],
+  "applicant_types": ["individual", "government", "ngo", "company", "research_institution"],
+  "geography": { "scope": "countries", "countries": ["NO"] },
   "access": "direct",
   "window": "fixed",
   "amount": null,
   "co_finance_required": null,
   "reporting": null,
-  "effort": {
-    "steps": [
-      "Application",
-      "Application review"
-    ]
-  },
+  "effort": { "steps": ["Application", "Application review"] },
+  "eligibility": [
+    {
+      "rule": "Has repaid any outstanding grant repayment owed under this scheme",
+      "kind": "finances"
+    }
+  ],
+  "documents": ["Detailed budget and complete financing plan listing any other public grants"],
   "calls": [
     {
       "id": "annual",
@@ -51,13 +38,13 @@
         "status": {
           "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
           "quote": "Søknadsskjemaet er åpent, gå til utfylling",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-11-29",
           "method": "page"
         },
         "recurring": {
           "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
           "quote": "Søknadsfristen er 15. januar.",
-          "checked_at": "2026-11-20",
+          "checked_at": "2026-11-29",
           "method": "page"
         }
       }
@@ -67,38 +54,46 @@
     "applicant_types": {
       "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
       "quote": "Privatpersoner, kommuner, organisasjoner, virksomheter og institusjoner kan søke.",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "geography": {
       "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
       "quote": "behandlet av statsforvalteren i fylket hvor du skal gjøre tiltaket",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "access": {
       "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
       "quote": "Her kan du søke om tilskudd til å gjøre praktiske tiltak",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "window": {
       "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
       "quote": "Søknadsfristen er 15. januar.",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
         "quote": "Søknadsfristen er 15. januar.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
         "source_url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
         "quote": "Søknaden din vil automatisk bli sendt til og behandlet av statsforvalteren i fylket hvor du skal gjøre tiltaket.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      }
+    ],
+    "eligibility": [
+      {
+        "source_url": "https://lovdata.no/dokument/SF/forskrift/2024-10-04-2408",
+        "quote": "Ved manglende tilbakebetaling vil tilskuddsmottakeren ikke være søknadsberettiget før tilbakebetaling er foretatt.",
+        "checked_at": "2026-11-26",
         "method": "page"
       }
     ],
@@ -108,11 +103,23 @@
         "quote": "Alle mottakere av tilskudd skal rapportere faglig på bruk av tilskuddsmidlene i Miljødirektoratets elektroniske søknadssenter innen fristen fastsatt i tilskuddsvedtaket ved å beskrive oppnådde resultater opp mot formålet i tilskuddsvedtaket.",
         "checked_at": "2026-11-20",
         "method": "page"
+      },
+      {
+        "source_url": "https://lovdata.no/dokument/SF/forskrift/2024-10-04-2408",
+        "quote": "Når tilskuddet er 500 000 kroner eller høyere skal regnskapet være revidert av statsautorisert revisor. For institusjoner som benytter kommunerevisjon eller annet offentlig revisjonsorgan skal tilskuddet være revidert av statsautorisert revisor når tilskuddet er over 1 million kroner.",
+        "checked_at": "2026-11-26",
+        "method": "page"
+      }
+    ],
+    "documents": [
+      {
+        "source_url": "https://lovdata.no/dokument/SF/forskrift/2024-10-04-2408",
+        "quote": "detaljert budsjett og en komplett finansieringsplan, der også eventuelle andre offentlige tilskudd kommer frem",
+        "checked_at": "2026-11-26",
+        "method": "page"
       }
     ]
   },
   "checked_at": "2026-11-20",
-  "after_award": {
-    "reports": "unspecified"
-  }
+  "after_award": { "reports": "unspecified", "audit": true }
 }
