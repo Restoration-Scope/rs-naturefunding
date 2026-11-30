@@ -5,22 +5,19 @@
     "name": "Foundation for the Philippine Environment (FPE)",
     "url": "https://www.fpe.ph/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Foundation for the Philippine Environment",
+    "url": "https://www.fpe.ph"
+  },
   "parent": null,
   "url": "https://www.fpe.ph/type-of-grants.html",
   "summary": "Grants from a Philippine environmental foundation: small grants up to PHP 500,000 and larger regular grants for Filipino civil society, people's and indigenous peoples' organisations running conservation projects.",
   "approaches": ["community_conservation", "protected_areas", "species_conservation"],
-  "applicant_types": [
-    "ngo",
-    "community_group",
-    "indigenous_organization",
-    "research_institution",
-    "social_enterprise"
-  ],
+  "applicant_types": ["ngo", "research_institution", "community_group", "indigenous_organization"],
   "geography": { "scope": "countries", "countries": ["PH"] },
   "access": "direct",
   "window": "unspecified",
-  "amount": { "currency": "PHP", "max": 500000, "note": "Small Grants only" },
+  "amount": { "currency": "PHP", "max": 500000, "note": "Small Grants" },
   "co_finance_required": null,
   "reporting": null,
   "effort": { "steps": ["Proposal submission", "Project appraisal"], "more_after": true },
@@ -39,9 +36,15 @@
   "documents": ["Organizational Registry Form (ORF)"],
   "calls": [],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.fpe.ph/type-of-grants.html",
+      "quote": "The Foundation for the Philippine Environment offers a diverse range of grants tailored to meet the specific needs of various projects",
+      "checked_at": "2026-11-30",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.fpe.ph/type-of-grants.html",
-      "quote": "civil society organizations, academic institutions, people's organizations (POs), and indigenous Peoples' organizations (IPOs). By enabling these proponents to tap into essential fuding sources, the FPE aims toi empower them in their efforts to develop effective solutions for environmental conservation. Regular Grants The FPE provides funding opportunities for CSOs, academe, and social enterprises",
+      "quote": "These grants are available to a wide array of stakeholders involved in the conservation of natural resources, including civil society organizations, academic institutions, people's organizations (POs), and indigenous Peoples' organizations (IPOs).",
       "checked_at": "2026-11-30",
       "method": "page"
     },
