@@ -10,7 +10,7 @@
   "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Northwest Minnesota" },
   "access": "direct",
-  "window": "unspecified",
+  "window": "fixed",
   "amount": {
     "currency": "USD",
     "max": 25000,
@@ -33,47 +33,53 @@
       "status": "open",
       "opens": null,
       "deadline": null,
-      "note": "The page says applications are open through December 4th and gives no year.",
       "evidence": {
         "status": {
           "source_url": "https://nwmf.org/grants-scholarships/grants/",
           "quote": "Applications will be open through December 4th.",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-11-29",
           "method": "page"
         }
-      }
+      },
+      "note": "The page says applications are open through December 4th and gives no year."
     }
   ],
   "evidence": {
     "applicant_types": {
       "source_url": "https://nwmf.org/grants-scholarships/grants/",
       "quote": "501(c)(3) nonprofits located in the eligible Northwest Minnesota region may apply for projects that promote or preserve natural resources in the region.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "geography": {
       "source_url": "https://nwmf.org/grant-applications-now-accepted-for-projects-that-promote-or-preserve-natural-resources/",
       "quote": "two tribal nations (Red Lake Nation and White Earth Nation) and 12 counties",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "access": {
       "source_url": "https://nwmf.org/grants-scholarships/grants/",
       "quote": "The following grants are currently accepting applications.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://nwmf.org/grants-scholarships/grants/",
+      "quote": "Applications will be open through December 4th.",
+      "checked_at": "2026-11-30",
       "method": "page"
     },
     "amount": {
       "source_url": "https://nwmf.org/grant-applications-now-accepted-for-projects-that-promote-or-preserve-natural-resources/",
       "quote": "The total funding available is $45,000. The maximum grant award is $25,000.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://nwmf.org/grant-applications-now-accepted-for-projects-that-promote-or-preserve-natural-resources/",
         "quote": "Grant applications are being accepted",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ],
@@ -81,10 +87,10 @@
       {
         "source_url": "https://nwmf.org/grant-applications-now-accepted-for-projects-that-promote-or-preserve-natural-resources/",
         "quote": "Applicants must be 501(c)(3) nonprofits in this region.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-24"
+  "checked_at": "2026-11-29"
 }
