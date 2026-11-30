@@ -2,7 +2,7 @@
   "id": "gos-bill-terrell-avian-conservation-grants",
   "name": "Bill Terrell Avian Conservation Grants",
   "funder": { "name": "Georgia Ornithological Society", "url": "https://www.gos.org/" },
-  "administered_by": null,
+  "administered_by": { "name": "Georgia Ornithological Society", "url": "https://www.gos.org" },
   "parent": null,
   "url": "https://www.gos.org/bt_conservationgrants",
   "summary": "Grants for on-the-ground bird habitat work in Georgia, such as prescribed burns, invasive species control and habitat planting, open to non-profits and government agencies. Research projects are excluded.",
@@ -14,10 +14,12 @@
   "amount": {
     "currency": "USD",
     "min": 15000,
-    "note": "Applications should request at least $15,000."
+    "max": 50000,
+    "typical": true,
+    "note": "The total amount available from this grant source in a typical year is $35,000-50,000."
   },
   "co_finance_required": null,
-  "reporting": "A detailed report of project results and spending at the end of the grant period, plus a presentation of results at a GOS meeting.",
+  "reporting": "A detailed report of project results and grant expenditures must be submitted at the end of the grant period.",
   "effort": { "steps": ["Application submission", "Application review"] },
   "eligibility": [
     {
@@ -43,7 +45,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Applications are due on 31 December each year.",
       "evidence": {
         "status": {
           "source_url": "https://www.gos.org/bt_conservationgrants",
@@ -57,10 +58,17 @@
           "checked_at": "2026-11-30",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Applications are due on 31 December each year."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.gos.org/bt_conservationgrants",
+      "quote": "Georgia Ornithological Society GOS",
+      "checked_at": "2026-11-30",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.gos.org/bt_conservationgrants",
       "quote": "This grant source is available only to government agencies and non-profit organizations.",
@@ -93,7 +101,7 @@
     },
     "reporting": {
       "source_url": "https://www.gos.org/bt_conservationgrants",
-      "quote": "At the end of the grant period, the grantee is required to submit to the Conservation Grant Committee a detailed report of project results and grant expenditures. 9) The grant recipient is required to present the results of his or her project at a GOS meeting",
+      "quote": "At the end of the grant period, the grantee is required to submit to the Conservation Grant Committee a detailed report of project results and grant expenditures.",
       "checked_at": "2026-11-30",
       "method": "page"
     },
