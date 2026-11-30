@@ -15,9 +15,152 @@
   "approaches": ["coastal_marine", "community_conservation", "sustainable_land_use"],
   "applicant_types": ["ngo", "research_institution", "social_enterprise", "company"],
   "geography": {
-    "scope": "regions",
-    "regions": ["africa", "asia", "latin_america_caribbean", "middle_east", "oceania", "europe"],
-    "label": "Developing and emerging economies"
+    "scope": "countries",
+    "countries": [
+      "AF",
+      "AL",
+      "AM",
+      "AO",
+      "AR",
+      "AZ",
+      "BA",
+      "BD",
+      "BF",
+      "BI",
+      "BJ",
+      "BO",
+      "BR",
+      "BT",
+      "BW",
+      "BY",
+      "BZ",
+      "CD",
+      "CF",
+      "CG",
+      "CI",
+      "CM",
+      "CN",
+      "CO",
+      "CR",
+      "CU",
+      "CV",
+      "DJ",
+      "DM",
+      "DO",
+      "DZ",
+      "EC",
+      "EG",
+      "ER",
+      "ET",
+      "FJ",
+      "FM",
+      "GA",
+      "GD",
+      "GE",
+      "GH",
+      "GM",
+      "GN",
+      "GQ",
+      "GT",
+      "GW",
+      "GY",
+      "HN",
+      "HT",
+      "ID",
+      "IN",
+      "IQ",
+      "IR",
+      "JM",
+      "JO",
+      "KE",
+      "KG",
+      "KH",
+      "KI",
+      "KM",
+      "KP",
+      "KZ",
+      "LA",
+      "LB",
+      "LC",
+      "LK",
+      "LR",
+      "LS",
+      "LY",
+      "MA",
+      "MD",
+      "ME",
+      "MG",
+      "MH",
+      "MK",
+      "ML",
+      "MM",
+      "MN",
+      "MR",
+      "MS",
+      "MU",
+      "MV",
+      "MW",
+      "MX",
+      "MY",
+      "MZ",
+      "NA",
+      "NE",
+      "NG",
+      "NI",
+      "NP",
+      "NR",
+      "NU",
+      "PA",
+      "PE",
+      "PG",
+      "PH",
+      "PK",
+      "PS",
+      "PW",
+      "PY",
+      "RS",
+      "RW",
+      "SB",
+      "SD",
+      "SH",
+      "SL",
+      "SN",
+      "SO",
+      "SR",
+      "SS",
+      "ST",
+      "SV",
+      "SY",
+      "SZ",
+      "TD",
+      "TG",
+      "TH",
+      "TJ",
+      "TK",
+      "TL",
+      "TM",
+      "TN",
+      "TO",
+      "TR",
+      "TV",
+      "TZ",
+      "UA",
+      "UG",
+      "UZ",
+      "VC",
+      "VE",
+      "VN",
+      "VU",
+      "WF",
+      "WS",
+      "XK",
+      "YE",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "label": "Developing and emerging economies",
+    "list": "dac-oda-recipients"
   },
   "access": "direct",
   "window": "fixed",
@@ -29,9 +172,10 @@
     "steps": [
       "Project outline",
       "Formal review and technical assessment",
-      "Full project proposal, if invited"
+      "Full project proposal, if invited",
+      "Full proposal compliance and completeness review"
     ],
-    "due": ["2027-01-12", null, null]
+    "due": ["2027-01-12", null, null, null]
   },
   "eligibility": [
     {
@@ -39,30 +183,36 @@
       "kind": "legal"
     },
     {
-      "rule": "Has an independent German branch with its own management and accounting before first payment",
+      "rule": "Has a permanent, independent German establishment with its own management and accounts by first payment",
       "kind": "legal"
     },
     { "rule": "Has not-for-profit status", "kind": "legal" },
     {
-      "rule": "Has 3 years of international cooperation and 3 years of experience in the chosen thematic area",
+      "rule": "Has at least 3 years each in international cooperation and the chosen thematic area",
       "kind": "track_record"
     },
-    { "rule": "Can independently plan, implement and manage project finances", "kind": "capacity" },
     {
-      "rule": "Is not a government body, private company or one-person company, except an independent think tank with public analyses",
+      "rule": "Can independently plan and implement projects and manage their finances",
+      "kind": "capacity"
+    },
+    {
+      "rule": "Not a government body, for-profit or one-person firm, except an independent think tank with transparent public analyses",
       "kind": "legal"
     },
     {
       "rule": "Average annual request is at most 50% of average annual revenue over the last 2 years",
       "kind": "finances"
+    },
+    {
+      "rule": "Project activities have not started when the outline is submitted",
+      "kind": "project"
     }
   ],
   "after_award": { "reports": "yearly" },
   "documents": [
     "Project concept, PDF",
     "Reference projects of the implementing organisation (Annex 1)",
-    "Reference projects of each implementing partner (Annex 2)",
-    "Evidence of non-profit tax status, for non-profit enterprises"
+    "Reference projects of each implementing partner (Annex 2)"
   ],
   "calls": [
     {
@@ -81,19 +231,19 @@
         "status": {
           "source_url": "https://www.international-climate-initiative.com/en/find-funding/",
           "quote": "Medium Grants 2026 open Deadline 12.01.2027",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-11-29",
           "method": "page"
         },
         "opens": {
           "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/",
           "quote": "The ideas competition (call) opens on 13 October 2026 and closes on 12 January 2027 at 11.59 am (CET).",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-11-29",
           "method": "page"
         },
         "deadline": {
           "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/",
           "quote": "The ideas competition (call) opens on 13 October 2026 and closes on 12 January 2027 at 11.59 am (CET).",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-11-29",
           "method": "page"
         }
       }
@@ -112,13 +262,13 @@
         "status": {
           "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2025/",
           "quote": "The projects for the sixth IKI Medium Grants Funding Call have been selected following a comprehensive assessment process and selection discussions involving the responsible reviewers and the relevant ministries.",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-11-29",
           "method": "page"
         },
         "deadline": {
           "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2025/",
           "quote": "The deadline for the submission of project outlines was 20 January 2026.",
-          "checked_at": "2026-11-24",
+          "checked_at": "2026-11-29",
           "method": "page"
         }
       }
@@ -128,73 +278,85 @@
     "administered_by": {
       "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
       "quote": "Once the IKI Office at Zukunft - Umwelt - Gesellschaft gGmbH (ZUG) has reviewed the detailed project proposal, a final decision will be made as to funding.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "applicant_types": {
       "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
       "quote": "Who receives funding? Non-profit organisations and companies with a permanent business establishment, branch, or other facility serving the activities of the grant recipient in Germany at the time of the first disbursement of a grant awarded.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "geography": {
       "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/",
       "quote": "The IKI supports projects that contribute to the implementation of the Paris Agreement on Climate Change and the Convention on Biological Diversity in developing and emerging economies.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "access": {
       "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
       "quote": "In the first phase (outline phase), interested implementing organisations are invited to submit project outlines within the framework of an ideas competition.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "window": {
       "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
       "quote": "How often is funding provided? Annual selection procedure",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "amount": {
       "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
       "quote": "The volume of finance provided to each project by the IKI Medium Grants can vary between EUR 300,000 and EUR 800,000.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "co_finance_required": {
       "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
       "quote": "The grant recipients must make an appropriate contribution to the financing of the purpose to be funded with their own funding, taking into account their financial strength.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "consortium_required": {
       "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
       "quote": "These organisations must enter into a partnership with one or two local implementing organisations based in the implementing country or region.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "reporting": {
       "source_url": "https://www.international-climate-initiative.com/en/manage-project/report-on-the-project-progress/",
       "quote": "Therefore, all IKI implementing organisations must submit an annual report on the progress of their project referred to as interim reports.",
-      "checked_at": "2026-11-24",
+      "checked_at": "2026-11-29",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
         "quote": "The deadline for timely and complete submission is 12 January 2027 at 11:59 CET",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
         "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
         "quote": "The project outlines consist of the completed form and a project concept. The assessment is carried out in several stages: First, compliance with the formal requirements is checked.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
         "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
         "quote": "Only selected outlines will be invited to submit a complete, formal project proposal by means of the “Request for Project Proposal”.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
+        "quote": "Formal review: Verification of compliance with the formal requirements. Technical assessment: Technical assessment of the formally approved project outlines by the IKI Office at ZUG, with the involvement of the responsible federal ministry.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
+        "quote": "Every funding application is subject to a check regarding its compliance with formal requirements and its completeness.",
         "checked_at": "2026-11-24",
         "method": "page"
       }
@@ -203,19 +365,19 @@
       {
         "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
         "quote": "At that stage, the lead organisation must be based in Germany or another EU Member State.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
-        "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
-        "quote": "Before the first disbursement of funding, however, the lead organisation must have a permanent, independently operating branch in Germany with its own management and accounting.",
+        "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
+        "quote": "a permanent establishment, branch or other facility must be in place in Germany from the date when the first disbursement of funding takes place. This must guarantee a permanent, independent, and commercially active presence with its own management, freedom of disposition, and accounting.",
         "checked_at": "2026-11-24",
         "method": "page"
       },
       {
         "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
         "quote": "not-for-profit status",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
@@ -227,19 +389,25 @@
       {
         "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
         "quote": "the ability to independently plan, implement, and manage the finances of their projects",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
         "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
-        "quote": "Government bodies, private-sector companies, and one-person companies are not eligible for funding. An exception applies to think tanks, provided that they can demonstrate their independence and make their analyses transparent and publicly available.",
-        "checked_at": "2026-11-24",
+        "quote": "Government bodies, private-sector companies, and one-person companies are not eligible for funding. An exception applies to think tanks, provided that they can demonstrate their independence and make their analyses transparent and publicly available. Non-profit enterprises must provide evidence of their non-profit status for tax purposes.",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
         "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
         "quote": "The average funding volume per fiscal year is not allowed to exceed 50% of the average annual turnover of the applicant over the last two years.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
+        "quote": "Only activities that have not yet started at the time of submitting the project outline are eligible for funding.",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ],
@@ -247,33 +415,35 @@
       {
         "source_url": "https://www.international-climate-initiative.com/en/manage-project/report-on-the-project-progress/",
         "quote": "all IKI implementing organisations must submit an annual report on the progress of their project referred to as interim reports.",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ],
     "documents": [
       {
-        "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
-        "quote": "The project outlines consist of the completed form and a project concept.",
-        "checked_at": "2026-11-24",
-        "method": "page"
-      },
-      {
         "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Sample_Outline_Form_EN.docx",
         "quote": "Please specify the number of years here and give proof in Annex 1 \"References -Implementing Organisation\".",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
         "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Sample_Outline_Form_EN.docx",
         "quote": "Please specify the number of years here and give proof in Annex 2 \"References -Partner Organisation\".",
-        "checked_at": "2026-11-24",
+        "checked_at": "2026-11-29",
         "method": "page"
       },
       {
-        "source_url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/faq-for-iki-medium-grants-2026/",
-        "quote": "Non-profit enterprises must provide evidence of their non-profit status for tax purposes.",
-        "checked_at": "2026-11-24",
+        "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Sample_Outline_Form_EN.docx",
+        "quote": "Please upload the project concept as a pdf file using the upload button below.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      }
+    ],
+    "places": [
+      {
+        "source_url": "https://www.international-climate-initiative.com/fileadmin/iki/Dokumente/Calls/IMG/2026/IMG2026_Funding_Announcement_EN.pdf",
+        "quote": "A country must be ODA-eligible by the deadline for submitting the project outline. More information on ODA eligibility can be found on the DAC list of ODA recipients.",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ]
