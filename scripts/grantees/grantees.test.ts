@@ -100,3 +100,35 @@ describe('tidy', () => {
     expect(tidy('Hinthong foundation) Grassroots grant')).toBe('Hinthong foundation) Grassroots grant')
   })
 })
+
+describe('review cases', () => {
+  test('a link to another site under the same country suffix, or a malformed link, is not the funder’s list', async () => {
+    const { listLinks, sameSite } = await import('./grantees')
+    expect(sameSite('https://foundation.co.uk/a', 'https://unrelated.co.uk/b')).toBe(false)
+    expect(sameSite('https://www.foundation.co.uk/a', 'https://grants.foundation.co.uk/b')).toBe(true)
+    const links = [link('https://unrelated.co.uk/past-grantees', 'Past grantees'), link('/old%/past-grantees', 'Past grantees'), link('/grant-application/past-grantees', 'Past grantees')]
+    expect(listLinks(links, 'https://foundation.co.uk/fund', ['https://foundation.co.uk/'], []).map((l) => l.url)).toEqual(['https://foundation.co.uk/grant-application/past-grantees'])
+  })
+
+  test('countries, periods and counts match whole words in the right quote', async () => {
+    const { pastGrantsProblems } = await import('../../src/data/past-grants')
+    const list = 'In 2024 we awarded 12 grants worth $1.25 million.'
+    const ex = 'Green Future Trust, Nigeria: 20 ha restored.'
+    const why = (g: Parameters<typeof pastGrantsProblems>[0], q = [list, ex]) => pastGrantsProblems(g, q).map((p) => p.why)
+    expect(why({ examples: [{ name: 'Green Future Trust', country: 'NE' }] })).toEqual(['its quote doesn\'t name NE; leave the country out'])
+    expect(why({ examples: [{ name: 'Green Future Trust', country: 'NG' }] })).toEqual([])
+    expect(why({ examples: [{ name: 'Gree' }] })).toEqual(['its quote doesn\'t name Gree'])
+    expect(why({ total: 125 }, [list])).toEqual(['the list quote doesn\'t state 125'])
+    expect(why({ total: 12, period: '2024' }, [list])).toEqual([])
+    expect(why({ total: 20, examples: [{ name: 'Green Future Trust' }] })).toEqual(['the list quote doesn\'t state 20'])
+    expect(why({ total: 12, period: '2024–99 winter round' }, [list])).toEqual(['no quote states "2024–99 winter round"'])
+  })
+
+  test('a list needs a grant word and an organisation or a count', async () => {
+    const { pastGrantsProblems } = await import('../../src/data/past-grants')
+    expect(pastGrantsProblems({}, ['Subscribe to our newsletter.']).map((p) => p.why)).toEqual([
+      'the list quote doesn’t say these were grants or grantees',
+      'name an organisation or the count the list states',
+    ])
+  })
+})

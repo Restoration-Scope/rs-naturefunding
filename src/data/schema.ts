@@ -517,7 +517,7 @@ export const programme = z
           .array(
             z
               .object({
-                name: z.string().min(2).max(120).describe('The organisation as the funder names it; its quote contains the name. Never a private person.'),
+                name: z.string().trim().min(2).max(120).describe('The organisation as the funder names it; its quote contains the name. Never a private person.'),
                 country: iso2.optional().describe('Where the funded project is, when its quote names the country.'),
               })
               .strict(),

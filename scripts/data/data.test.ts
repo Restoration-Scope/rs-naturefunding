@@ -110,12 +110,22 @@ describe('past_grants', () => {
     ])
   })
 
-  test('a quote states every year of the period and the count', () => {
+  test('a quote states the period as written, and the list quote states the count', () => {
     const p = withList()
     p.past_grants = { period: '2023–2024', total: 1250 }
-    expect(problems(p)).toEqual(['past_grants.period: no quote states 2023', 'past_grants.total: no quote states 1250'])
-    p.evidence.past_grants = [ev('Since 2023 we have funded 1,250 projects; the 2024 round added 42.')]
+    expect(problems(p)).toEqual(['past_grants.period: no quote states "2023–2024"', "past_grants.total: the list quote doesn't state 1250"])
+    p.evidence.past_grants = [ev('From 2023-2024 we funded 1,250 projects.')]
     expect(problems(p)).toEqual([])
+  })
+
+  test('the list quote says these are grants, and the list names an organisation or a count', () => {
+    const p = fixture()
+    p.past_grants = {}
+    p.evidence.past_grants = [ev('Subscribe to our newsletter for updates.')]
+    expect(problems(p)).toEqual([
+      'evidence.past_grants.0: the list quote doesn’t say these were grants or grantees',
+      'past_grants: name an organisation or the count the list states',
+    ])
   })
 })
 

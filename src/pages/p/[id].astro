@@ -407,7 +407,7 @@ const jsonLd = [
             <Fact id={factIds.past_grants} label="Funded before" value={pastGrantsText(p.past_grants)} evidence={p.evidence.past_grants}>
               <p class={factHelp}>
                 {pastGrantsNote(p.past_grants) && <>{pastGrantsNote(p.past_grants)} </>}
-                <a class="font-semibold text-ink underline underline-offset-2" href={p.evidence.past_grants?.[0]?.source_url}>The funder’s full list</a>
+                <a class="font-semibold text-ink underline underline-offset-2" href={p.evidence.past_grants?.[0]?.source_url}>The funder’s list</a>
               </p>
               <p class="mt-1 text-sm text-ink-2">Past grants, to judge the fit. Who can apply now is set by the rules on this page.</p>
             </Fact>

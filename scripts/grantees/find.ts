@@ -20,7 +20,7 @@ import { htmlToText } from '../data/page-text'
 import { linksFrom, politeReader, programmeNames, seedsOf } from '../requirements/gather'
 import { claudeModel, cursorModel, openaiModel, type JsonModel } from '../requirements/models'
 import { serialise } from '../requirements/write'
-import { answerSchema, factFrom, LIST_WORDS, listLinks, SYSTEM, userPrompt } from './grantees'
+import { answerSchema, factFrom, LIST_WORDS, listLinks, sameSite, SYSTEM, userPrompt } from './grantees'
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
@@ -31,6 +31,12 @@ const { values, positionals } = parseArgs({
     concurrency: { type: 'string', default: '6' },
   },
 })
+
+const positive = (name: string, v: string | undefined) => {
+  if (v !== undefined && !/^[1-9]\d*$/.test(v)) throw new Error(`--${name} takes a whole number above 0, not ${v}`)
+}
+positive('next', values.next)
+positive('concurrency', values.concurrency)
 
 const MAX_LINKS = 3
 const MAX_CHARS = 60_000
@@ -96,6 +102,8 @@ async function one(id: string) {
     tried.push(c.url)
     const page = await textOf(c.url).catch(() => null)
     if (!page || page.text.length < 300) continue
+    // A link that redirects off the funder's site no longer leads to the funder's own list.
+    if (!sameSite(page.finalUrl, c.url)) continue
     let answer
     try {
       answer = (await model.json(SYSTEM, userPrompt(p, page.finalUrl, page.text.slice(0, MAX_CHARS)), answerSchema)).value
@@ -116,12 +124,14 @@ async function one(id: string) {
     }
     row = { id, outcome: 'written', url: page.finalUrl, why: JSON.stringify(found.past_grants), tried }
     if (!values.dry) {
-      const file = join('data', 'programmes', `${id}.json`)
-      writeFileSync(file, serialise(parsed.data, readFileSync(file, 'utf8')))
+      // The watcher first, then the programme: a run cut off between the two still loads.
       if (!nextSources.some((s) => s.programme_id === id && s.url === page.finalUrl)) {
         const n = Math.max(0, ...nextSources.filter((s) => s.programme_id === id).map((s) => Number(s.id.slice(id.length + 1)) || 0))
         nextSources = [...nextSources, { id: `${id}-${n + 1}`, programme_id: id, url: page.finalUrl, selector: null, hint: null, cycle: 'monthly' }]
+        writeFileSync(join('data', 'sources.json'), `${JSON.stringify(nextSources, null, 2)}\n`)
       }
+      const file = join('data', 'programmes', `${id}.json`)
+      writeFileSync(file, serialise(parsed.data, readFileSync(file, 'utf8')))
     }
     break
   }
@@ -135,7 +145,6 @@ await Promise.all(Array.from({ length: Number(values.concurrency) }, async () =>
   for (let id = queue.shift(); id; id = queue.shift()) await one(id)
 }))
 
-if (!values.dry) writeFileSync(join('data', 'sources.json'), `${JSON.stringify(nextSources, null, 2)}\n`)
 const out = join('.cache', 'grantees', 'runs')
 mkdirSync(out, { recursive: true })
 const file = join(out, `${new Date().toISOString().replace(/[:.]/g, '-')}.json`)

@@ -3,13 +3,13 @@
  * what we ask a model to read from that list, and the code checks that turn an answer into a fact.
  */
 import { z } from 'zod'
-import { pastGrantsProblems } from '../../src/data/past-grants'
+import { FUNDED_WORDS, pastGrantsProblems } from '../../src/data/past-grants'
 import { iso2, type Evidence, type Programme } from '../../src/data/schema'
 import { comparable, quoteOnPage } from '../../src/data/text'
+import { siteOf } from '../refresh/discover-web'
 import type { Link } from '../requirements/gather'
 
-/** Words that say a list is of grants made: a list quote must use one. */
-export const FUNDED_WORDS = /(grant|award|fund|recipient|successful applicants|beneficiar|f(ö|oe)rder|financ|subvenc|ayuda|laur[ée]at|ganador|apoiad|sostenut|toegekend|bidrag|助成)/i
+export { FUNDED_WORDS }
 
 /** Pages for people who already hold a grant, or for applying: never the list itself. */
 export const NOT_LIST = /\b(resources?|forms?|polic(y|ies)|faq|how to|apply|application|guidelines?|reporting|login|portal|contest|photograph)/i
@@ -18,8 +18,9 @@ export const NOT_LIST = /\b(resources?|forms?|polic(y|ies)|faq|how to|apply|appl
 export const LIST_WORDS =
   /\b(grantees?|our projects|supported projects|project (map|database|list)|grants? list|list of (grants|grantees|projects|awards)|awards? (made|list)|funded (groups|organi[sz]ations|work)|grant ?recipients?|awardees?|(past|previous|recent|current) (grants|grantees|projects|awards|winners|recipients|rounds?)|grants? (awarded|made|database|map)|funded projects|projects? (we('ve| have)? )?(funded|supported)|who we('ve| have)? funded|our grants|award(ed)? (projects|list|grants)|winners|portfolio|projets? (financ|soutenu|laur)|laur[ée]ats|beneficiari|proyectos? (financiad|apoyad|seleccionad|ganador)|ganadores|projetos? (apoiad|financiad|selecionad)|gef(ö|oe)rderte projekte|f(ö|oe)rderprojekte|progetti (finanziat|sostenut|vincitor)|gesteunde projecten|toegekende)/i
 
-const sameSite = (a: string, b: string) => {
-  const host = (u: string) => new URL(u).hostname.replace(/^www\./, '').split('.').slice(-2).join('.')
+/** Both URLs on one funder's site: "foundation.co.uk" and "other.co.uk" are not. */
+export const sameSite = (a: string, b: string) => {
+  const host = (u: string) => siteOf(new URL(u).hostname)
   try {
     return host(a) === host(b)
   } catch {
@@ -44,11 +45,19 @@ export function listLinks(links: Link[], pageUrl: string, funderUrls: string[], 
     }
     if (!/^https?:/.test(url) || /\.(pdf|docx?|xlsx?|zip|jpe?g|png)(\?|$)/i.test(url)) continue
     if (!funderUrls.some((f) => sameSite(url, f))) continue
-    const path = decodeURIComponent(new URL(url).pathname).replace(/[-_/]+/g, ' ')
+    let path: string
+    try {
+      path = decodeURIComponent(new URL(url).pathname)
+    } catch {
+      continue
+    }
+    // The page's own path segment says what it is; a parent folder ("/grant-application/past-grantees") doesn't.
+    const own = path.replace(/\/$/, '').split('/').at(-1)!.replace(/[-_]+/g, ' ')
+    path = path.replace(/[-_/]+/g, ' ')
     const inText = LIST_WORDS.test(l.text)
     const inPath = LIST_WORDS.test(path)
     if (!inText && !inPath) continue
-    if (NOT_LIST.test(l.text) || NOT_LIST.test(path)) continue
+    if (NOT_LIST.test(l.text) || NOT_LIST.test(own)) continue
     const named = names.some((n) => comparable(l.context).includes(n) || comparable(l.text).includes(n))
     const score = (inText ? 2 : 0) + (inPath ? 1 : 0) + (named ? 2 : 0)
     const key = url.replace(/\/$/, '')
@@ -125,6 +134,7 @@ export function factFrom(a: Answer, page: string, url: string, today: string, na
     const problems = pastGrantsProblems(fact(), [listQuote, ...kept.map((e) => e.quote)])
     if (!problems.length) break
     const [where, , i, key] = problems[0]!.path
+    if (problems[0]!.path.length === 1) break
     if (where === 'past_grants' && problems[0]!.path[1] === 'period') period = undefined
     else if (where === 'past_grants' && problems[0]!.path[1] === 'total') total = undefined
     else if (where === 'past_grants' && key === 'country') kept = kept.map((e, j) => (j === i ? { name: e.name, quote: e.quote } : e))
