@@ -1,0 +1,102 @@
+import { describe, expect, test } from 'bun:test'
+import { factFrom, listLinks, type Answer } from './grantees'
+
+const page = 'https://funder.example/grants/mangrove-fund'
+const link = (href: string, text: string, context = '') => ({ href, text, context: context || text })
+
+describe('listLinks', () => {
+  test('keeps links named like a list of grantees on the funder’s site, best first', () => {
+    const links = [
+      link('/about', 'About us'),
+      link('/our-grantees', 'Our grantees'),
+      link('/news/2024-grants-awarded', 'Read more'),
+      link('https://other.example/grantees', 'Grantees elsewhere'),
+      link('/mangrove-fund/past-grants', 'Past grants', 'Mangrove Fund: past grants since 2019'),
+      link('/files/grantees-2024.pdf', 'Grantees 2024 (PDF)'),
+    ]
+    expect(listLinks(links, page, ['https://www.funder.example/'], ['mangrove fund']).map((l) => l.url)).toEqual([
+      'https://funder.example/mangrove-fund/past-grants',
+      'https://funder.example/our-grantees',
+      'https://funder.example/news/2024-grants-awarded',
+    ])
+  })
+
+  test('reads other languages', () => {
+    const links = [link('/proyectos-financiados', 'Proyectos financiados'), link('/geforderte-projekte', 'Geförderte Projekte'), link('/laureats', 'Lauréats 2025')]
+    expect(listLinks(links, page, [page], [])).toHaveLength(3)
+  })
+})
+
+describe('factFrom', () => {
+  const text = 'Mangrove Fund grantees 2024. In 2024 we awarded 12 grants. Kwale Mangrove Trust, Kenya: 20 ha restored. Jane Doe, PhD student. Selva Viva, Peru: 40 ha reforested.'
+  const answer = (over: Partial<Answer> = {}): Answer => ({
+    is_list: true,
+    for_programme: true,
+    list_quote: 'In 2024 we awarded 12 grants.',
+    period: '2024',
+    total: 12,
+    examples: [{ name: 'Kwale Mangrove Trust', country: 'KE', quote: 'Kwale Mangrove Trust, Kenya: 20 ha restored.' }],
+    ...over,
+  })
+  const run = (a: Answer, only = false) => factFrom(a, text, page, '2026-12-01', ['mangrove fund'], only)
+
+  test('writes a list that names the programme, with its quotes', () => {
+    const f = run(answer())
+    expect(f).toEqual({
+      past_grants: { period: '2024', total: 12, examples: [{ name: 'Kwale Mangrove Trust', country: 'KE' }] },
+      evidence: [
+        { source_url: page, quote: 'In 2024 we awarded 12 grants.', checked_at: '2026-12-01', method: 'page' },
+        { source_url: page, quote: 'Kwale Mangrove Trust, Kenya: 20 ha restored.', checked_at: '2026-12-01', method: 'page' },
+      ],
+    })
+  })
+
+  test('a list for the funder at large is a lead; a page that doesn’t name the programme counts only for a funder’s one programme', () => {
+    const reject = { reject: 'the list doesn’t name this programme: a lead, not a fact' }
+    expect(run(answer({ for_programme: false }))).toEqual(reject)
+    expect(run(answer({ for_programme: false }), true)).toEqual(reject)
+    const other = (only: boolean) => factFrom(answer(), text, page, '2026-12-01', ['coral fund'], only)
+    expect(other(false)).toEqual(reject)
+    expect('past_grants' in other(true)).toBe(true)
+  })
+
+  test('drops what the page doesn’t state, item by item', () => {
+    const f = run(
+      answer({
+        total: 15,
+        period: '2023–2024',
+        examples: [
+          { name: 'Kwale Mangrove Trust', country: 'TZ', quote: 'Kwale Mangrove Trust, Kenya: 20 ha restored.' },
+          { name: 'Invented Org', country: null, quote: 'Invented Org, Chile.' },
+          { name: 'Selva Viva', country: 'PE', quote: 'Selva Viva, Peru: 40 ha reforested.' },
+        ],
+      }),
+    )
+    expect('past_grants' in f && f.past_grants).toEqual({ examples: [{ name: 'Kwale Mangrove Trust' }, { name: 'Selva Viva', country: 'PE' }] })
+  })
+
+  test('a list quote says these are grants, and an example quote is more than the name', () => {
+    expect(run(answer({ list_quote: 'Mangrove Fund grantees 2024.' }))).not.toHaveProperty('reject')
+    const t = 'Our partners. Kwale Mangrove Trust. In 2024 we awarded 12 grants.'
+    expect(factFrom(answer({ list_quote: 'Our partners.' }), t, page, '2026-12-01', ['mangrove fund'], true)).toEqual({ reject: 'the list quote doesn’t say these were grants or grantees' })
+    const bare = factFrom(answer({ examples: [{ name: 'Kwale Mangrove Trust', country: null, quote: 'Kwale Mangrove Trust.' }] }), t, page, '2026-12-01', ['mangrove fund'], true)
+    expect('past_grants' in bare && bare.past_grants.examples).toBeUndefined()
+  })
+
+  test('a list needs an organisation or a count we can quote', () => {
+    expect(run(answer({ total: null, examples: [] }))).toEqual({ reject: 'no organisation or count we can quote from the list' })
+  })
+
+  test('refuses a list quote that is not on the page, and a page that is not a list', () => {
+    expect(run(answer({ list_quote: 'We funded 12 projects in 2024.' }))).toEqual({ reject: 'the list quote is not on the page' })
+    expect(run(answer({ is_list: false }))).toEqual({ reject: 'not a list of past grants' })
+  })
+})
+
+describe('tidy', () => {
+  test('trims stray punctuation at the ends only', async () => {
+    const { tidy } = await import('./grantees')
+    expect(tidy(') Selva Viva, Peru: 40 ha. (')).toBe('Selva Viva, Peru: 40 ha.')
+    expect(tidy('Hinthong foundation) Grassroots grant')).toBe('Hinthong foundation) Grassroots grant')
+  })
+})

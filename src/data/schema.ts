@@ -2,6 +2,7 @@ import { z } from 'zod'
 import { areaNames } from '../lib/geo'
 import { deadlinePassed, parseZone } from '../lib/deadline'
 import { meaningfulQuote, MIN_QUOTE_CHARS } from './text'
+import { pastGrantsProblems } from './past-grants'
 import { thresholdProblems } from './thresholds'
 
 export const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'YYYY-MM-DD')
@@ -500,6 +501,35 @@ export const programme = z
         period: z.string().min(3).max(60).describe("The round or year the figures are for."),
       })
       .optional(),
+    /**
+     * Who the funder says this programme funded before, from its own list of grants or grantees. A record of past
+     * rounds, never a rule. evidence.past_grants[0] is the list itself (its quote names the list, period or count);
+     * each example then has its own quote, in order. Missing means we haven't found one.
+     */
+    past_grants: z
+      .object({
+        /** The round or years the list covers, as the funder gives them ("2025 round", "2019–2024"). */
+        period: z.string().min(3).max(60).optional().describe('The round or years the list covers, as the funder gives them; a quote states each year.'),
+        /** How many grants the list holds, when the funder states the count. */
+        total: z.number().int().positive().optional().describe('How many grants the list holds, when a quote states the count.'),
+        /** Up to three organisations from the list, as the funder names them. Never a private person. */
+        examples: z
+          .array(
+            z
+              .object({
+                name: z.string().min(2).max(120).describe('The organisation as the funder names it; its quote contains the name. Never a private person.'),
+                country: iso2.optional().describe('Where the funded project is, when its quote names the country.'),
+              })
+              .strict(),
+          )
+          .min(1)
+          .max(3)
+          .optional()
+          .describe('Up to three organisations from the list, as the funder names them; evidence.past_grants[1…] quotes each in order.'),
+      })
+      .strict()
+      .optional()
+      .describe('Who the funder says this programme funded before, from its own list. evidence.past_grants[0] quotes the list; one more quote per example, in order. A record of past rounds, never a rule.'),
     calls: z.array(call).max(20),
     evidence: z.object({
       administered_by: evidence.optional(),
@@ -525,6 +555,8 @@ export const programme = z
       /** A list of documents usually sits in one to three passages; a list spread over a page takes one quote per document at most. */
       documents: z.array(evidence).min(1).max(10).optional(),
       odds: evidence.optional(),
+      /** The list first, then one quote per example in the same order. */
+      past_grants: z.array(evidence).min(1).max(4).optional(),
     }).strict(),
     /** The oldest evidence date: every fact above was read on or after this day. */
     checked_at: isoDate,
@@ -551,6 +583,7 @@ export const programme = z
       co_finance: p.co_finance !== undefined,
       after_award: p.after_award !== undefined,
       odds: p.odds !== undefined,
+      past_grants: p.past_grants !== undefined,
     }
     for (const [field, isStated] of Object.entries(stated)) {
       const e = p.evidence[field as keyof typeof p.evidence]
@@ -572,6 +605,9 @@ export const programme = z
       issue(['evidence', 'documents'], `more than 3 quotes only at one per document: ${p.documents.length} documents, ${p.evidence.documents.length} quotes`)
     }
     if (p.co_finance && p.co_finance_required !== true) issue(['co_finance'], 'a co-funding share needs co_finance_required: true')
+    if (p.past_grants && p.evidence.past_grants) {
+      for (const t of pastGrantsProblems(p.past_grants, p.evidence.past_grants.map((e) => e.quote))) issue(t.path, t.why)
+    }
     const due = p.effort?.due
     if (p.effort && due) {
       if (due.length !== p.effort.steps.length) issue(['effort', 'due'], `one due entry per step: ${p.effort.steps.length} steps, ${due.length} entries`)

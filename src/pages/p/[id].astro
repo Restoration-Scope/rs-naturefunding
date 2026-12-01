@@ -20,7 +20,7 @@ import { cardClasses } from '@/components/ui/card'
 import { HIDDEN_DAYS, buildDate, callGroups, countryLists, whereArea, whereReach, listingFor, programmeById, programmes, sortListings } from '../../lib/data'
 import type { Programme } from '../../data/schema'
 import { pagesFor } from '../../lib/finder-pages'
-import { amountText, effortLevel, effortSignals, effortText, hasEffort, poolText, geographyFull, joinAnd, longDate, sentence, funderRepeatsName, funderQualifier, programmeTitle, shownParts } from '../../lib/format'
+import { amountText, effortLevel, effortSignals, effortText, hasEffort, poolText, geographyFull, joinAnd, longDate, pastGrantsNote, pastGrantsText, sentence, funderRepeatsName, funderQualifier, programmeTitle, shownParts } from '../../lib/format'
 import { countryName, regionLabels, withRegions } from '../../lib/geo'
 import {
   accessHelp,
@@ -402,6 +402,17 @@ const jsonLd = [
             </p>
           )}
         </Fact>
+        {
+          p.past_grants && (
+            <Fact id={factIds.past_grants} label="Funded before" value={pastGrantsText(p.past_grants)} evidence={p.evidence.past_grants}>
+              <p class={factHelp}>
+                {pastGrantsNote(p.past_grants) && <>{pastGrantsNote(p.past_grants)} </>}
+                <a class="font-semibold text-ink underline underline-offset-2" href={p.evidence.past_grants?.[0]?.source_url}>The funder’s full list</a>
+              </p>
+              <p class="mt-1 text-sm text-ink-2">Past grants, to judge the fit. Who can apply now is set by the rules on this page.</p>
+            </Fact>
+          )
+        }
       </FactGroup>
 
       <FactGroup id="facts-apply" kind="apply" title="Applying">
