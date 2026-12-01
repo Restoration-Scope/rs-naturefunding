@@ -8,14 +8,14 @@
   "administered_by": null,
   "parent": null,
   "url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
-  "summary": "Oregon grants of up to $25,000 for conservation and outdoor recreation projects, including restoration, monitoring and community engagement, with a stated aim of supporting smaller and newer organisations.",
+  "summary": "Oregon grants of up to $50,000 for conservation and outdoor recreation projects, including restoration, monitoring and community engagement, with a stated aim of supporting smaller and newer organisations.",
   "approaches": ["community_conservation", "species_conservation", "research"],
   "applicant_types": ["ngo", "indigenous_organization", "government", "research_institution"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Oregon, USA" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "max": 25000 },
-  "co_finance_required": null,
+  "amount": { "currency": "USD", "max": 50000 },
+  "co_finance_required": false,
   "reporting": null,
   "calls": [
     {
@@ -79,10 +79,16 @@
     },
     "amount": {
       "source_url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
-      "quote": "The maximum allowable grant request for projects will be $25,000.",
-      "checked_at": "2026-11-06",
-      "method": "page"
+      "quote": "The maximum allowable grant request for projects will be $50,000.",
+      "checked_at": "2026-11-24",
+      "method": "human"
+    },
+    "co_finance_required": {
+      "source_url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
+      "quote": "NO - The OCRF has no minimum match requirements or any match requirements.",
+      "checked_at": "2026-11-24",
+      "method": "human"
     }
   },
-  "checked_at": "2026-11-06"
+  "checked_at": "2026-11-24"
 }
