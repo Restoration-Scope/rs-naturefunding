@@ -11,7 +11,7 @@
   "geography": {
     "scope": "countries",
     "countries": ["US"],
-    "label": "Maryland and the Chesapeake Bay watershed portion of West Virginia"
+    "label": "Maryland and the Chesapeake Bay Watershed portion of West Virginia"
   },
   "access": "direct",
   "window": "rolling",
@@ -41,6 +41,7 @@
       "kind": "capacity"
     }
   ],
+  "after_award": { "reports": "interim_and_final" },
   "documents": [
     "Site plan and project design for planting projects",
     "Site photos for planting projects",
@@ -67,8 +68,15 @@
           "quote": "Program Status: OPEN",
           "checked_at": "2026-12-01",
           "method": "page"
+        },
+        "recurring": {
+          "source_url": "https://cbtrust.org/community-engagement/",
+          "quote": "we typically begin accepting applications at the start of July every year.",
+          "checked_at": "2026-12-01",
+          "method": "page"
         }
-      }
+      },
+      "recurring": "we typically begin accepting applications at the start of July every year."
     }
   ],
   "evidence": {
@@ -225,6 +233,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-01",
-  "after_award": { "reports": "interim_and_final" }
+  "checked_at": "2026-12-01"
 }
