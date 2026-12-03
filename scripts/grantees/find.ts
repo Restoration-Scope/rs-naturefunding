@@ -2,16 +2,17 @@
  * Finds who a programme funded before, on the funder's own site, and writes `past_grants` with its quotes.
  *
  *   bun scripts/grantees/find.ts <id…>          these programmes
- *   bun scripts/grantees/find.ts --next 40      the next 40 without past_grants, open and upcoming calls first
+ *   bun scripts/grantees/find.ts --next 40      the next 40 without past_grants, open and upcoming calls first,
+ *                                               skipping any an earlier run report found nothing or only a lead for
  *
- * Options: --model <name> (default cursor:gpt-5.6-luna-high; gpt-*, claude-* or cursor:<model>), --dry (report only),
+ * Options: --retry (with --next, also those earlier runs tried), --model <name> (default cursor:gpt-5.6-luna-high; gpt-*, claude-* or cursor:<model>), --dry (report only),
  * --concurrency <n> (programmes at once, default 6).
  * It reads the programme's cited pages and the funder's home page, follows links named like a list of grantees on
  * the funder's own site, asks the model to copy the list's facts, and keeps only what code can check on the page
  * (`factFrom`). A list that doesn't name the programme is a lead in the report, never a fact. The list page joins
  * sources.json so the refresh re-reads it. Report: .cache/grantees/runs/<time>.json.
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { parseArgs } from 'node:util'
 import { loadData } from '../../src/data/load'
@@ -28,6 +29,7 @@ const { values, positionals } = parseArgs({
     next: { type: 'string' },
     model: { type: 'string', default: 'cursor:gpt-5.6-luna-high' },
     dry: { type: 'boolean', default: false },
+    retry: { type: 'boolean', default: false },
     concurrency: { type: 'string', default: '6' },
   },
 })
@@ -54,11 +56,19 @@ const byFunder = new Map<string, number>()
 for (const p of programmes) byFunder.set(p.funder.name, (byFunder.get(p.funder.name) ?? 0) + 1)
 const hasChildren = new Set(programmes.map((p) => p.parent).filter(Boolean))
 
+const runs = join('.cache', 'grantees', 'runs')
+/** Programmes an earlier run already tried without writing: --next skips them unless --retry. */
+const triedBefore = new Set<string>(
+  values.retry || !existsSync(runs)
+    ? []
+    : readdirSync(runs).flatMap((f) => (JSON.parse(readFileSync(join(runs, f), 'utf8')) as Row[]).filter((r) => r.outcome === 'none' || r.outcome === 'lead').map((r) => r.id)),
+)
+
 let ids = positionals
 if (values.next) {
   const rank = (p: Programme) => (p.calls.some((c) => c.status === 'open') ? 0 : p.calls.some((c) => c.status === 'upcoming') ? 1 : 2)
   ids = programmes
-    .filter((p) => !p.past_grants && !p.parent)
+    .filter((p) => !p.past_grants && !p.parent && !triedBefore.has(p.id))
     .sort((a, b) => rank(a) - rank(b) || a.id.localeCompare(b.id))
     .slice(0, Number(values.next))
     .map((p) => p.id)
@@ -111,7 +121,7 @@ async function one(id: string) {
       row = { id, outcome: 'error', url: page.finalUrl, why: (e as Error).message.slice(0, 200), tried }
       continue
     }
-    const found = factFrom(answer, page.text, page.finalUrl, today, names, onlyProgramme)
+    const found = factFrom(answer, page.text, page.finalUrl, today, names, onlyProgramme, p.funder.name)
     if ('reject' in found) {
       if (answer.is_list && row.outcome !== 'lead') row = { id, outcome: 'lead', url: page.finalUrl, why: found.reject, tried }
       continue
@@ -145,9 +155,8 @@ await Promise.all(Array.from({ length: Number(values.concurrency) }, async () =>
   for (let id = queue.shift(); id; id = queue.shift()) await one(id)
 }))
 
-const out = join('.cache', 'grantees', 'runs')
-mkdirSync(out, { recursive: true })
-const file = join(out, `${new Date().toISOString().replace(/[:.]/g, '-')}.json`)
+mkdirSync(runs, { recursive: true })
+const file = join(runs, `${new Date().toISOString().replace(/[:.]/g, '-')}.json`)
 writeFileSync(file, JSON.stringify(rows, null, 1))
 const count = (o: Row['outcome']) => rows.filter((r) => r.outcome === o).length
 console.log(`\n${rows.length} programmes: ${count('written')} written, ${count('lead')} leads, ${count('none')} none, ${count('error')} errors. Report: ${file}`)

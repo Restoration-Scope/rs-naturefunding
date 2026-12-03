@@ -51,6 +51,13 @@ describe('factFrom', () => {
     })
   })
 
+  test('drops the funder listed as its own grantee, and an organisation named twice', () => {
+    const twice = { name: 'Kwale Mangrove Trust', country: 'KE', quote: 'Kwale Mangrove Trust, Kenya: 20 ha restored.' }
+    const self = { name: 'Blue Coast Fund, with partners', country: null, quote: 'In 2024 we awarded 12 grants.' }
+    const f = factFrom(answer({ examples: [self, twice, twice] }), text, page, '2026-12-01', ['mangrove fund'], false, 'Blue Coast Fund')
+    expect('past_grants' in f && f.past_grants.examples).toEqual([{ name: 'Kwale Mangrove Trust', country: 'KE' }])
+  })
+
   test('a list for the funder at large is a lead; a page that doesn’t name the programme counts only for a funder’s one programme', () => {
     const reject = { reject: 'the list doesn’t name this programme: a lead, not a fact' }
     expect(run(answer({ for_programme: false }))).toEqual(reject)

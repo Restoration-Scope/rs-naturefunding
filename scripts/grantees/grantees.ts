@@ -89,7 +89,7 @@ export const SYSTEM = `You read one web page from a funder's own site for nature
 Rules:
 - Copy every quote exactly as the page writes it, character for character, in the page's language. Never paraphrase or join text from different places.
 - Never infer: a period or count the page doesn't state is null.
-- Examples are organisations only. Leave out private people, students and researchers named as grantees, and keep people's names out of every quote.
+- Examples are organisations only, never the funder itself or its own staff projects. Leave out private people, students and researchers named as grantees, and keep people's names out of every quote.
 - list_quote is the heading or sentence that says these are grants, grantees or awards ("2025 grant recipients", "Meet past grantees").
 - for_programme is true only when the page says the list is for this programme, by its name or as the only grants the page covers for this programme's purpose. A list of the funder's other programmes (another theme, such as education when the programme is marine) is false.`
 
@@ -105,7 +105,7 @@ export type Found = { past_grants: NonNullable<Programme['past_grants']>; eviden
  * The fact the code can stand behind, or why not: the list is this programme's, every quote is on the page, an
  * example whose quote doesn't name it is dropped, and a period or count no quote states is dropped.
  */
-export function factFrom(a: Answer, page: string, url: string, today: string, names: string[], onlyProgramme: boolean): Found | { reject: string } {
+export function factFrom(a: Answer, page: string, url: string, today: string, names: string[], onlyProgramme: boolean, funder = ''): Found | { reject: string } {
   if (!a.is_list) return { reject: 'not a list of past grants' }
   const text = comparable(page)
   const namesIt = names.some((n) => text.includes(n))
@@ -115,8 +115,14 @@ export function factFrom(a: Answer, page: string, url: string, today: string, na
   if (!FUNDED_WORDS.test(listQuote)) return { reject: 'the list quote doesn’t say these were grants or grantees' }
   if (listQuote.length > 400) return { reject: 'the list quote is longer than 400 characters' }
   const ev = (quote: string): Evidence => ({ source_url: url, quote, checked_at: today, method: 'page' })
+  const letters = (s: string) => comparable(s).replace(/[^\p{L}\p{N}]/gu, '')
+  const funderKey = letters(funder)
+  const seen = new Set<string>()
   const examples = a.examples
     .map((e) => ({ ...e, quote: tidy(e.quote) }))
+    // A funder listed among its own grantees (its in-house projects) shows nothing about who else it funds.
+    .filter((e) => !funderKey || !letters(e.name).includes(funderKey))
+    .filter((e) => !seen.has(letters(e.name)) && !!seen.add(letters(e.name)))
     // The entry, not the name alone: a bare "(Birds Georgia)" doesn't show what was funded.
     .filter((e) => e.quote.length <= 400 && quoteOnPage(text, e.quote) && comparable(e.quote).replace(/[^\p{L}\p{N}]/gu, '').length >= comparable(e.name).replace(/[^\p{L}\p{N}]/gu, '').length + 8)
     .slice(0, 3)
