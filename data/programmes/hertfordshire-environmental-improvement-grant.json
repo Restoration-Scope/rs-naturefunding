@@ -2,18 +2,25 @@
   "id": "hertfordshire-environmental-improvement-grant",
   "name": "Hertfordshire Environmental Improvement Grant",
   "funder": { "name": "Hertfordshire County Council", "url": "https://www.hertfordshire.gov.uk/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Hertfordshire County Council",
+    "url": "https://www.hertfordshire.gov.uk/eig"
+  },
   "parent": null,
   "url": "https://www.hertfordshire.gov.uk/eig",
   "summary": "Small grants from Hertfordshire County Council's Countryside Management Service for nature improvement projects such as meadow restoration, woodland and hedgerow work, and new ponds, wetlands or reedbeds. Usually pays 50% of agreed costs.",
   "approaches": ["reforestation", "grasslands", "wetlands", "community_conservation"],
-  "applicant_types": ["community_group"],
+  "applicant_types": ["community_group", "individual"],
   "geography": { "scope": "countries", "countries": ["GB"], "label": "Hertfordshire, England" },
   "access": "direct",
-  "window": "unspecified",
-  "amount": { "currency": "GBP", "max": 3000 },
+  "window": "rolling",
+  "amount": {
+    "currency": "GBP",
+    "max": 3000,
+    "note": "Grants will usually be payable at 50% of agreed costs."
+  },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "Provide project completion evidence to the case officer for review before final payment.",
   "effort": { "steps": ["Pre-application discussion", "Grant application form"] },
   "eligibility": [
     {
@@ -23,6 +30,12 @@
   ],
   "calls": [],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.hertfordshire.gov.uk/eig",
+      "quote": "Countryside and Rights of Way Service (Postal Point CHN101) Hertfordshire County Council County Hall Pegs Lane Hertford SG13 8DN",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.hertfordshire.gov.uk/eig",
       "quote": "Community-based organisations and private landowners or land managers can apply for up to £3,000 in funding for nature improvement projects.",
@@ -41,9 +54,21 @@
       "checked_at": "2026-12-03",
       "method": "page"
     },
+    "window": {
+      "source_url": "https://www.hertfordshire.gov.uk/eig",
+      "quote": "Contact us to discuss your application before you submit it.",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
     "amount": {
       "source_url": "https://www.hertfordshire.gov.uk/eig",
       "quote": "Community-based organisations and private landowners or land managers can apply for up to £3,000 in funding for nature improvement projects.",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.hertfordshire.gov.uk/eig",
+      "quote": "All finished work will be reviewed by your project's case officer and confirmed as complete before the grant is paid.",
       "checked_at": "2026-12-03",
       "method": "page"
     },
