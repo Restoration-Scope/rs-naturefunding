@@ -2,7 +2,10 @@
   "id": "future-woodlands-urban-forestry-challenge-fund",
   "name": "Urban Forestry Challenge Fund",
   "funder": { "name": "Future Woodlands Scotland", "url": "https://futurewoodlands.org.uk/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Future Woodlands Scotland",
+    "url": "https://futurewoodlands.org.uk"
+  },
   "parent": null,
   "url": "https://futurewoodlands.org.uk/urban-forestry/",
   "summary": "Grants of GBP 2,000 to 100,000 for urban tree planting, urban woodland creation and greening projects in Scotland, run by community groups, charities and local authorities. The next round is expected in early 2027.",
@@ -10,9 +13,14 @@
   "applicant_types": ["community_group", "ngo", "government", "social_enterprise"],
   "geography": { "scope": "countries", "countries": ["GB"], "label": "Urban areas in Scotland" },
   "access": "direct",
-  "window": "unspecified",
-  "amount": { "currency": "GBP", "min": 2000, "max": 100000 },
-  "co_finance_required": null,
+  "window": "fixed",
+  "amount": {
+    "currency": "GBP",
+    "min": 2000,
+    "max": 100000,
+    "note": "Small projects £2,000-£20,000; Larger projects £20,000-£100,000"
+  },
+  "co_finance_required": false,
   "reporting": null,
   "eligibility": [{ "rule": "Project runs for no more than three years", "kind": "project" }],
   "calls": [
@@ -23,7 +31,6 @@
       "status": "upcoming",
       "opens": null,
       "deadline": null,
-      "expected": "early 2027",
       "evidence": {
         "status": {
           "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
@@ -31,10 +38,17 @@
           "checked_at": "2026-12-03",
           "method": "page"
         }
-      }
+      },
+      "expected": "early 2027"
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+      "quote": "Provide funding for tree planting and greening projects through the Urban Forestry Challenge Fund",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
       "quote": "Community groups and development trusts State-funded schools and education providers Local authorities Registered charities and community interest companies",
@@ -53,9 +67,21 @@
       "checked_at": "2026-12-03",
       "method": "page"
     },
+    "window": {
+      "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+      "quote": "Applications reopen in early 2027.",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
     "amount": {
       "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
       "quote": "Small projects: £2,000 to £20,000 for local tree planting or green space improvements Larger projects: £20,000 to £100,000 for more ambitious urban forestry or woodland projects",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+      "quote": "We will consider funding up to 100% of your project costs for small projects but encourage you to include match funding or in-kind contributions where possible.",
       "checked_at": "2026-12-03",
       "method": "page"
     },
