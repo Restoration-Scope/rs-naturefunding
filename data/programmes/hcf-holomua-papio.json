@@ -5,12 +5,15 @@
     "name": "Hawai'i Community Foundation (Holomua Marine Initiative Fund)",
     "url": "https://www.hawaiicommunityfoundation.org/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Hawai'i Community Foundation",
+    "url": "https://www.hawaiicommunityfoundation.org/grants/open-applications"
+  },
   "parent": null,
   "url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
   "summary": "Short-term grants from the Hawai'i Community Foundation for projects that support community stewardship and co-management of Hawai'i's nearshore marine areas. Quarterly deadlines in 2026.",
   "approaches": ["coastal_marine", "community_conservation"],
-  "applicant_types": null,
+  "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Hawai'i" },
   "access": "direct",
   "window": "fixed",
@@ -19,6 +22,23 @@
   "fiscal_sponsor": { "stance": "accepted", "note": "For organisations without 501(c)(3) status" },
   "reporting": null,
   "effort": { "steps": ["Online application"], "due": ["2026-11-06"] },
+  "eligibility": [
+    { "rule": "Has 501(c)(3) status or applies through a fiscal sponsor", "kind": "legal" },
+    { "rule": "Not a federal government entity", "kind": "legal" },
+    {
+      "rule": "State or county bodies apply in partnership with a community organisation",
+      "kind": "project"
+    },
+    {
+      "rule": "All final reports for any earlier Pāpio grant have been submitted",
+      "kind": "track_record"
+    },
+    { "rule": "Project lasts no more than 12 months", "kind": "project" },
+    {
+      "rule": "Research projects are community-invited applied research for co-management",
+      "kind": "project"
+    }
+  ],
   "after_award": { "reports": "final" },
   "documents": [
     "IRS 501(c)(3) determination letter, unless previously applied or using a fiscal sponsor",
@@ -44,7 +64,6 @@
         "timezone": "Pacific/Honolulu",
         "text": "4pm HST on November 6"
       },
-      "note": "Rolling quarterly deadlines through 2026",
       "evidence": {
         "status": {
           "source_url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
@@ -58,10 +77,50 @@
           "checked_at": "2026-11-21",
           "method": "page"
         }
+      },
+      "note": "Rolling quarterly deadlines through 2026"
+    },
+    {
+      "id": "2027-01-maui-strong",
+      "label": "January 2027 deadline – Maui Strong Fund & Stronger Hawai'i",
+      "url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
+      "status": "open",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-19",
+        "time": "16:00",
+        "timezone": "Pacific/Honolulu",
+        "text": "4:00 p.m. HST"
+      },
+      "evidence": {
+        "status": {
+          "source_url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
+          "quote": "Currently Accepting Applications Maui Strong Fund & Stronger Hawai'i - Long-Term Resilience through 'Āina Stewardship",
+          "checked_at": "2026-12-03",
+          "method": "page"
+        },
+        "deadline": {
+          "source_url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
+          "quote": "Deadline: January 19, 2027, 4:00 p.m. HST",
+          "checked_at": "2026-12-03",
+          "method": "page"
+        }
       }
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
+      "quote": "Hawai'i Community Foundation invests charitable funds in communities across the State primarily through nonprofit organizations.",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
+      "quote": "nonprofit organizations",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.hawaiicommunityfoundation.org/grants/open-applications",
       "quote": "nearshore marine areas and resources in Hawai'i with strong community engagement, stewardship and co-management",
@@ -80,6 +139,12 @@
       "checked_at": "2026-11-21",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
+      "quote": "Funding: Grant requests for up to a maximum of $10,000 USD will be considered.",
+      "checked_at": "2026-11-29",
+      "method": "page"
+    },
     "fiscal_sponsor": {
       "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
       "quote": "Applicants must be a non-profit organization with a 501(c)(3) tax-exempt status. Organizations who do not have 501(c)(3) status may collaborate with a fiscal sponsor to apply for this funding opportunity.",
@@ -91,6 +156,44 @@
         "source_url": "http://www.hawaiicommunityfoundation.org/file/26/2026-Calendar-as-of-101526.pdf",
         "quote": "Holomua Marine Initiative Pāpio Grants March 20, 2026, May 15, 2026, August 28, 2026, November 6, 2026",
         "checked_at": "2026-11-28",
+        "method": "page"
+      }
+    ],
+    "eligibility": [
+      {
+        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
+        "quote": "Applicants must be a non-profit organization with a 501(c)(3) tax-exempt status. Organizations who do not have 501(c)(3) status may collaborate with a fiscal sponsor to apply for this funding opportunity.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
+        "quote": "Proposals from federal entities will not be considered for this funding opportunity.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
+        "quote": "Proposals from government entities, including state and county, must be developed and submitted in partnership with community organizations to be considered for this funding opportunity.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
+        "quote": "Applicants must have completed and submitted all required final reports for any previously awarded HCF Holomua Marine Initiative Fund Pāpio grant.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
+        "quote": "Grant Term: Requests for projects with a duration of up to 12 months (1 year maximum) will be considered.",
+        "checked_at": "2026-11-29",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
+        "quote": "Projects centered on research must be community-invited applied research and applicable to effective community co-management of nearshore marine areas.",
+        "checked_at": "2026-11-29",
         "method": "page"
       }
     ],
@@ -133,68 +236,7 @@
         "checked_at": "2026-11-29",
         "method": "page"
       }
-    ],
-    "eligibility": [
-      {
-        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
-        "quote": "Applicants must be a non-profit organization with a 501(c)(3) tax-exempt status. Organizations who do not have 501(c)(3) status may collaborate with a fiscal sponsor to apply for this funding opportunity.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
-        "quote": "Proposals from federal entities will not be considered for this funding opportunity.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
-        "quote": "Proposals from government entities, including state and county, must be developed and submitted in partnership with community organizations to be considered for this funding opportunity.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
-        "quote": "Applicants must have completed and submitted all required final reports for any previously awarded HCF Holomua Marine Initiative Fund Pāpio grant.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
-        "quote": "Grant Term: Requests for projects with a duration of up to 12 months (1 year maximum) will be considered.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
-        "quote": "Projects centered on research must be community-invited applied research and applicable to effective community co-management of nearshore marine areas.",
-        "checked_at": "2026-11-29",
-        "method": "page"
-      }
-    ],
-    "amount": {
-      "source_url": "https://www.hawaiicommunityfoundation.org/file/HMI-Papio-Grants-FO-2026_FINAL1.pdf",
-      "quote": "Funding: Grant requests for up to a maximum of $10,000 USD will be considered.",
-      "checked_at": "2026-11-29",
-      "method": "page"
-    }
+    ]
   },
-  "checked_at": "2026-11-21",
-  "eligibility": [
-    { "rule": "Has 501(c)(3) status or applies through a fiscal sponsor", "kind": "legal" },
-    { "rule": "Not a federal government entity", "kind": "legal" },
-    {
-      "rule": "State or county bodies apply in partnership with a community organisation",
-      "kind": "project"
-    },
-    {
-      "rule": "All final reports for any earlier Pāpio grant have been submitted",
-      "kind": "track_record"
-    },
-    { "rule": "Project lasts no more than 12 months", "kind": "project" },
-    {
-      "rule": "Research projects are community-invited applied research for co-management",
-      "kind": "project"
-    }
-  ]
+  "checked_at": "2026-11-21"
 }
