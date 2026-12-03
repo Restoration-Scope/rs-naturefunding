@@ -21,9 +21,9 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "BRL", "max": 55200000, "note": "total for both cycles" },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "periodic reports and submission of supporting documentation through FBDS system",
   "effort": { "steps": ["Proposal submission"], "due": ["2026-12-14"] },
   "eligibility": [
     {
@@ -151,9 +151,21 @@
       "checked_at": "2026-12-03",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://floresta-viva.fbds.org.br/apoio-a-recuperacao-socioprodutiva-de-terras-degradadas-do-bioma-caatinga",
+      "quote": "O Edital disponibilizará até R$ 55.200.000,00 para apoio a projetos, com previsão de R$ 27.600.000,00 para cada um dos dois ciclos.",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
     "co_finance_required": {
       "source_url": "https://floresta-viva.fbds.org.br/apoio-a-recuperacao-socioprodutiva-de-terras-degradadas-do-bioma-caatinga",
       "quote": "Investimentos realizados anteriormente não são aceitos para compor a contrapartida exigida.",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://floresta-viva.fbds.org.br/apoio-a-recuperacao-socioprodutiva-de-terras-degradadas-do-bioma-caatinga",
+      "quote": "relatórios periódicos e envio de documentação comprobatória",
       "checked_at": "2026-12-03",
       "method": "page"
     },
