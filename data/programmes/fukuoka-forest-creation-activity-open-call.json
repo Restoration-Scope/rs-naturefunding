@@ -5,7 +5,7 @@
     "name": "Fukuoka Prefecture (forest environment tax)",
     "url": "https://www.pref.fukuoka.lg.jp/"
   },
-  "administered_by": null,
+  "administered_by": { "name": "Fukuoka Prefecture", "url": "https://www.pref.fukuoka.lg.jp" },
   "parent": null,
   "url": "https://www.pref.fukuoka.lg.jp/press-release/r9morikoubo.html",
   "summary": "open call for volunteer groups and NPOs based in Fukuoka to propose forest work such as planting, weeding and satoyama woodland care, paid from the prefecture's forest environment tax. Forest education activities are also eligible.",
@@ -20,7 +20,36 @@
     "note": "Cap per project ranges from ¥200,000 to ¥1,000,000, set by activity type and number of participants"
   },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "Submit final project report and consumption‑tax report after completion",
+  "effort": {
+    "steps": [
+      "Project proposal",
+      "Review by the prefecture forest tax committee",
+      "Separate subsidy application, if selected"
+    ],
+    "more_after": true,
+    "due": ["2027-01-08", null, null]
+  },
+  "eligibility": [
+    { "rule": "Maintain an office in Fukuoka Prefecture", "kind": "legal" },
+    { "rule": "Not mainly for religious or political activity", "kind": "legal" },
+    {
+      "rule": "The activity receives no other public grant, subsidy or contribution, and expects none.",
+      "kind": "project"
+    },
+    { "rule": "Activity has not already started", "kind": "project" },
+    { "rule": "Most planned participants live or work in Fukuoka Prefecture", "kind": "project" },
+    {
+      "rule": "The organisation and its leaders have no organised-crime membership or close ties.",
+      "kind": "legal"
+    },
+    { "rule": "Complete the activity by March 10, 2028.", "kind": "project" },
+    {
+      "rule": "The activity is not for a particular individual’s or business’s benefit, or for political or religious propaganda.",
+      "kind": "project"
+    }
+  ],
+  "after_award": { "reports": "final", "training": true },
   "documents": [
     "Overall project plan",
     "Individual activity plan for each distinct activity",
@@ -61,6 +90,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.pref.fukuoka.lg.jp/contents/room-mori-koubo-syuryo.html",
+      "quote": "このページに関するお問い合わせ先 林業振興課 森林再生係",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.pref.fukuoka.lg.jp/press-release/r9morikoubo.html",
       "quote": "3 応募資格 県内に事務所を有するボランティア団体、NPO等",
@@ -97,6 +132,32 @@
       "checked_at": "2026-12-03",
       "method": "page"
     },
+    "reporting": {
+      "source_url": "https://www.pref.fukuoka.lg.jp/contents/room-mori-koubo-syuryo.html",
+      "quote": "事業完了後は県に対して、実績報告を行ってください。",
+      "checked_at": "2026-12-03",
+      "method": "page"
+    },
+    "effort": [
+      {
+        "source_url": "https://www.pref.fukuoka.lg.jp/press-release/r9morikoubo.html",
+        "quote": "令和9年1月8日(金)までに、メール、郵送または持参にて、 公益財団法人福岡県水源の森基金(業務委託先)へ企画書を提出",
+        "checked_at": "2026-12-03",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.pref.fukuoka.lg.jp/contents/room-mori-koubo-syuryo.html",
+        "quote": "事業年度の予算が成立することを条件に、福岡県森林環境税検討委員会において審査した後、予算の範囲内で採択事業を決定します。",
+        "checked_at": "2026-12-03",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.pref.fukuoka.lg.jp/contents/room-mori-koubo-syuryo.html",
+        "quote": "採択を受けた団体は、別途補助金の交付申請などの手続きが必要になります。詳しくは「3　例規等」をご参照ください。",
+        "checked_at": "2026-12-03",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://www.pref.fukuoka.lg.jp/press-release/r9morikoubo.html",
@@ -143,26 +204,6 @@
       {
         "source_url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/301550.pdf",
         "quote": "（２）特定の個人や事業者の利益のために行われるもの （３）政治的又は宗教的宣伝を目的として行われるもの",
-        "checked_at": "2026-12-03",
-        "method": "page"
-      }
-    ],
-    "effort": [
-      {
-        "source_url": "https://www.pref.fukuoka.lg.jp/press-release/r9morikoubo.html",
-        "quote": "令和9年1月8日(金)までに、メール、郵送または持参にて、 公益財団法人福岡県水源の森基金(業務委託先)へ企画書を提出",
-        "checked_at": "2026-12-03",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.pref.fukuoka.lg.jp/contents/room-mori-koubo-syuryo.html",
-        "quote": "事業年度の予算が成立することを条件に、福岡県森林環境税検討委員会において審査した後、予算の範囲内で採択事業を決定します。",
-        "checked_at": "2026-12-03",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.pref.fukuoka.lg.jp/contents/room-mori-koubo-syuryo.html",
-        "quote": "採択を受けた団体は、別途補助金の交付申請などの手続きが必要になります。詳しくは「3　例規等」をご参照ください。",
         "checked_at": "2026-12-03",
         "method": "page"
       }
@@ -220,34 +261,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-03",
-  "after_award": { "reports": "final", "training": true },
-  "eligibility": [
-    { "rule": "Maintain an office in Fukuoka Prefecture", "kind": "legal" },
-    { "rule": "Not mainly for religious or political activity", "kind": "legal" },
-    {
-      "rule": "The activity receives no other public grant, subsidy or contribution, and expects none.",
-      "kind": "project"
-    },
-    { "rule": "Activity has not already started", "kind": "project" },
-    { "rule": "Most planned participants live or work in Fukuoka Prefecture", "kind": "project" },
-    {
-      "rule": "The organisation and its leaders have no organised-crime membership or close ties.",
-      "kind": "legal"
-    },
-    { "rule": "Complete the activity by March 10, 2028.", "kind": "project" },
-    {
-      "rule": "The activity is not for a particular individual’s or business’s benefit, or for political or religious propaganda.",
-      "kind": "project"
-    }
-  ],
-  "effort": {
-    "steps": [
-      "Project proposal",
-      "Review by the prefecture forest tax committee",
-      "Separate subsidy application, if selected"
-    ],
-    "more_after": true,
-    "due": ["2027-01-08", null, null]
-  }
+  "checked_at": "2026-12-03"
 }
