@@ -12,7 +12,10 @@
   "aca-msl-resident-draw-grants": { "reason": null, "failing_sources": [] },
   "aca-recuperacio-riberes-zones-humides": {
     "reason": "robots",
-    "failing_sources": ["aca-recuperacio-riberes-zones-humides-2"]
+    "failing_sources": [
+      "aca-recuperacio-riberes-zones-humides-1",
+      "aca-recuperacio-riberes-zones-humides-2"
+    ]
   },
   "acfhp-project-funding": { "reason": null, "failing_sources": [] },
   "action-earth-scotland": { "reason": null, "failing_sources": [] },
@@ -346,7 +349,7 @@
   "dbu-meeresnaturschutzfonds": { "reason": null, "failing_sources": [] },
   "dbu-projektfoerderung": { "reason": null, "failing_sources": [] },
   "dcna-key-habitats-program": {
-    "reason": "http",
+    "reason": "selector",
     "failing_sources": ["dcna-key-habitats-program-1", "dcna-key-habitats-program-2"]
   },
   "defra-peatland-sector-capacity": { "reason": null, "failing_sources": [] },
@@ -530,7 +533,10 @@
       "forest-action-facility-5"
     ]
   },
-  "forest-bird-valder-grant": { "reason": null, "failing_sources": [] },
+  "forest-bird-valder-grant": {
+    "reason": "robots",
+    "failing_sources": ["forest-bird-valder-grant-1"]
+  },
   "forest-foundation-tfcf-ii": { "reason": null, "failing_sources": [] },
   "formentera-save-posidonia-project": { "reason": null, "failing_sources": [] },
   "forterra-community-restoration-grants": { "reason": null, "failing_sources": [] },
@@ -687,11 +693,8 @@
       "idea-wild-equipment-grants-3"
     ]
   },
-  "idf-1000-mares": { "reason": "blocked", "failing_sources": ["idf-1000-mares-1"] },
-  "idf-reconquete-biodiversite": {
-    "reason": "blocked",
-    "failing_sources": ["idf-reconquete-biodiversite-1"]
-  },
+  "idf-1000-mares": { "reason": null, "failing_sources": [] },
+  "idf-reconquete-biodiversite": { "reason": null, "failing_sources": [] },
   "ief-conservation-grant": {
     "reason": "blocked",
     "failing_sources": ["ief-conservation-grant-1"]
@@ -841,7 +844,7 @@
   },
   "landcare-tasmania-action-grants": {
     "reason": "blocked",
-    "failing_sources": ["landcare-tasmania-action-grants-1"]
+    "failing_sources": ["landcare-tasmania-action-grants-1", "landcare-tasmania-action-grants-3"]
   },
   "landkreis-dahme-spreewald-naturschutz": { "reason": null, "failing_sources": [] },
   "landkreis-kitzingen-umwelt-naturschutzfonds": { "reason": null, "failing_sources": [] },
@@ -904,7 +907,7 @@
   "malta-environment-foundation-grants": { "reason": null, "failing_sources": [] },
   "manitoba-conservation-trust": {
     "reason": "timeout",
-    "failing_sources": ["manitoba-conservation-trust-1", "manitoba-conservation-trust-2"]
+    "failing_sources": ["manitoba-conservation-trust-1"]
   },
   "marfund-reef-rescue": { "reason": null, "failing_sources": [] },
   "marfund-small-grants": { "reason": null, "failing_sources": [] },
@@ -1094,15 +1097,7 @@
   "nico-de-haan-vogelfonds": { "reason": null, "failing_sources": [] },
   "niedersachsen-biolv-biodiversity": { "reason": null, "failing_sources": [] },
   "niedersachsen-gak-investiver-naturschutz": { "reason": null, "failing_sources": [] },
-  "niedersachsen-neog-surface-water-restoration": {
-    "reason": "http",
-    "failing_sources": [
-      "niedersachsen-neog-surface-water-restoration-3",
-      "niedersachsen-neog-surface-water-restoration-4",
-      "niedersachsen-neog-surface-water-restoration-5",
-      "niedersachsen-neog-surface-water-restoration-6"
-    ]
-  },
+  "niedersachsen-neog-surface-water-restoration": { "reason": null, "failing_sources": [] },
   "nievre-ens-aides-departementales": { "reason": null, "failing_sources": [] },
   "nipsco-environmental-action-grant": { "reason": null, "failing_sources": [] },
   "nl-hydro-wetland-conservation-rehabilitation-funding": {
@@ -1213,7 +1208,10 @@
   "oweb-small-grants": { "reason": null, "failing_sources": [] },
   "pa-dep-growing-greener-plus": { "reason": null, "failing_sources": [] },
   "paddy-pallin-landscape-restoration-grants": { "reason": null, "failing_sources": [] },
-  "padi-aware-community-grants": { "reason": null, "failing_sources": [] },
+  "padi-aware-community-grants": {
+    "reason": "blocked",
+    "failing_sources": ["padi-aware-community-grants-1", "padi-aware-community-grants-2"]
+  },
   "panthera-small-cat-action-fund": { "reason": null, "failing_sources": [] },
   "parrot-conservation-grants": { "reason": null, "failing_sources": [] },
   "patagonia-hong-kong-macau-grants": { "reason": null, "failing_sources": [] },
@@ -1239,7 +1237,11 @@
   "pro-natura-fund": { "reason": null, "failing_sources": [] },
   "profonanpe-bosques-tropicales": {
     "reason": "timeout",
-    "failing_sources": ["profonanpe-bosques-tropicales-1"]
+    "failing_sources": [
+      "profonanpe-bosques-tropicales-1",
+      "profonanpe-bosques-tropicales-2",
+      "profonanpe-bosques-tropicales-3"
+    ]
   },
   "psc-northern-fund": { "reason": null, "failing_sources": [] },
   "psc-southern-fund": { "reason": null, "failing_sources": [] },
