@@ -2,7 +2,7 @@
   "id": "casa-dos-ventos-parcerias-pela-natureza",
   "name": "Casa dos Ventos Edital Parcerias pela Natureza",
   "funder": { "name": "Casa dos Ventos", "url": "https://www.casadosventos.com.br/" },
-  "administered_by": null,
+  "administered_by": { "name": "Casa dos Ventos", "url": "https://www.casadosventos.com.br" },
   "parent": null,
   "url": "https://www.casadosventos.com.br/noticias/casa-dos-ventos-abre-inscricoes-para-edital-parcerias-pela-natureza-2026",
   "summary": "Corporate call funding ecological restoration of springs, water-recharge areas and stream margins with native Caatinga or Cerrado seedlings, run by non-profit organisations and municipal bodies in municipalities in five states.",
@@ -15,9 +15,13 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "BRL", "max": 50000 },
+  "amount": {
+    "currency": "BRL",
+    "max": 50000,
+    "note": "repasse realizado em duas parcelas; segundo aporte condicionado à prestação e aprovação das contas referentes ao primeiro repasse"
+  },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "Grantees must submit a first accounting report (prestação de contas) between 01/02 and 26/02/2027; the second disbursement is conditional on approval of this report.",
   "effort": {
     "steps": [
       "Application submission",
@@ -93,6 +97,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.casadosventos.com.br/noticias/casa-dos-ventos-abre-inscricoes-para-edital-parcerias-pela-natureza-2026",
+      "quote": "A Casa dos Ventos está com inscrições abertas para o Ciclo 2026 do Edital Parcerias pela Natureza",
+      "checked_at": "2026-12-04",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.casadosventos.com.br/noticias/casa-dos-ventos-abre-inscricoes-para-edital-parcerias-pela-natureza-2026",
       "quote": "São elegíveis: Organizações da Sociedade Civil (OSCs) sem fins lucrativos; cooperativas enquadradas como OSC, desde que o estatuto proíba a distribuição de sobras líquidas aos associados; organizações governamentais, como Poder Executivo Municipal ou Secretarias",
@@ -120,6 +130,12 @@
     "amount": {
       "source_url": "https://www.casadosventos.com.br/noticias/casa-dos-ventos-abre-inscricoes-para-edital-parcerias-pela-natureza-2026",
       "quote": "Cada iniciativa selecionada poderá receber até R$ 50.000, com repasse realizado em duas parcelas.",
+      "checked_at": "2026-12-04",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.casadosventos.com.br/noticias/casa-dos-ventos-abre-inscricoes-para-edital-parcerias-pela-natureza-2026",
+      "quote": "A liberação do segundo aporte estará condicionada à prestação e à aprovação das contas referentes ao primeiro repasse.",
       "checked_at": "2026-12-04",
       "method": "page"
     },
