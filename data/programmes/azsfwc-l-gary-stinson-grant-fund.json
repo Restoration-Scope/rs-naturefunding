@@ -12,7 +12,7 @@
   "access": "direct",
   "window": "fixed",
   "amount": null,
-  "co_finance_required": null,
+  "co_finance_required": true,
   "reporting": "Grantees file progress and final reports with a narrative, budget report, receipts and photos, within 90 days of project completion, and must credit AZSFWC.",
   "effort": { "steps": ["Online application"] },
   "eligibility": [
@@ -60,7 +60,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Application deadlines on January 1, April 1, July 1 and October 1 each year.",
       "evidence": {
         "status": {
           "source_url": "https://azsfwc.org/grant-information",
@@ -74,7 +73,8 @@
           "checked_at": "2026-12-04",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Application deadlines on January 1, April 1, July 1 and October 1 each year."
     }
   ],
   "evidence": {
@@ -99,6 +99,12 @@
     "window": {
       "source_url": "https://azsfwc.org/grant-information",
       "quote": "All grants are considered on a quarterly cycle.",
+      "checked_at": "2026-12-04",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://azsfwc.org/l-gary-stinson-grant-application/",
+      "quote": "Is there a 50% match in funds?* Yes No",
       "checked_at": "2026-12-04",
       "method": "page"
     },
