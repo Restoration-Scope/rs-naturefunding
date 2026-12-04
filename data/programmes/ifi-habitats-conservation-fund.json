@@ -2,12 +2,15 @@
   "id": "ifi-habitats-conservation-fund",
   "name": "Habitats and Conservation Funding Call",
   "funder": { "name": "Inland Fisheries Ireland", "url": "https://www.fisheriesireland.ie/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie"
+  },
   "parent": null,
   "url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
   "summary": "Grants for river and lake habitat rehabilitation and conservation in the Republic of Ireland, including spawning enhancement, bank protection, fencing and invasive species control. Angling clubs, local groups and other third parties can apply.",
   "approaches": ["freshwater", "species_conservation"],
-  "applicant_types": ["community_group", "government"],
+  "applicant_types": ["community_group", "government", "individual", "company"],
   "geography": {
     "scope": "countries",
     "countries": ["IE"],
@@ -16,7 +19,11 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": {
+    "currency": "EUR",
+    "max": 1000000,
+    "note": "up to €1,000,000 for the Salmon and Sea Trout Rehabilitation, Conservation and Protection Fund"
+  },
   "co_finance_required": true,
   "reporting": null,
   "effort": {
@@ -52,6 +59,11 @@
   ],
   "co_finance": { "min_share": 20, "applies_to": "Feasibility studies and development plans" },
   "after_award": { "reports": "final", "audit": true, "site_visits": true },
+  "documents": [
+    "Photographs of the proposed site showing the issues before works",
+    "Outline project budget",
+    "Confirmation of consultation with the National Barriers Mitigation Team for fish passage design projects"
+  ],
   "past_grants": {
     "period": "2026",
     "examples": [
@@ -101,24 +113,30 @@
         "timezone": "Europe/Dublin",
         "text": "before 4:00pm on Friday, December 11th 2025 (expression of interest)"
       },
-      "note": "Awards for the 2026 call are published on the page; the page gives conflicting years for the full-application deadline.",
       "evidence": {
         "status": {
           "source_url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
-          "quote": "all applicants must firstly complete an 'Expression of Interest' application on Inland Fisheries Ireland's online grant management portal before 4:00pm on Friday, December 11th 2025.",
+          "quote": "Inland Fisheries Ireland has activated the Habitats and Conservation Funding Call for 2026.",
           "checked_at": "2026-12-04",
           "method": "page"
         },
         "deadline": {
           "source_url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
-          "quote": "all applicants must firstly complete an 'Expression of Interest' application on Inland Fisheries Ireland's online grant management portal before 4:00pm on Friday, December 11th 2025.",
+          "quote": "As part of a new two-step process, all applicants must firstly complete an 'Expression of Interest' application on Inland Fisheries Ireland's online grant management portal before 4:00pm on Friday, December 11th 2025.",
           "checked_at": "2026-12-04",
           "method": "page"
         }
-      }
+      },
+      "note": "Full applications were required by 5:00pm on Thursday, February 3rd 2026 (page also mentions 3rd February 2025, a contradiction)."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
+      "quote": "Inland Fisheries Ireland has activated the Habitats and Conservation Funding Call for 2026.",
+      "checked_at": "2026-12-04",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
       "quote": "Organisations and individuals that are eligible to submit an EOI include all groups, associations, clubs, local authorities, licence holders or other appropriate bodies",
@@ -140,6 +158,12 @@
     "window": {
       "source_url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
       "quote": "all applicants must firstly complete an 'Expression of Interest' application on Inland Fisheries Ireland's online grant management portal before 4:00pm on Friday, December 11th 2025.",
+      "checked_at": "2026-12-04",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
+      "quote": "Salmon and Sea Trout Rehabilitation, Conservation and Protection Fund (SSTRCPF) up to €1,000,000",
       "checked_at": "2026-12-04",
       "method": "page"
     },
@@ -286,10 +310,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-04",
-  "documents": [
-    "Photographs of the proposed site showing the issues before works",
-    "Outline project budget",
-    "Confirmation of consultation with the National Barriers Mitigation Team for fish passage design projects"
-  ]
+  "checked_at": "2026-12-04"
 }
