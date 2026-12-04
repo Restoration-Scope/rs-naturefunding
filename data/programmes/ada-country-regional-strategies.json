@@ -30,8 +30,13 @@
   "consortium_required": false,
   "reporting": "A narrative progress report and a financial report audited by an external auditor for each reporting period, legally signed.",
   "effort": {
-    "steps": ["Full application by email with all annexes (single stage)", "Revise the Action Document, if recommended for funding"],
-    "due": ["2027-03-01", null]
+    "steps": [
+      "Full application by email with all annexes (single stage)",
+      "Formal eligibility assessment",
+      "Minimum capacity check",
+      "Technical and financial assessment"
+    ],
+    "due": ["2027-03-01", null, null, null]
   },
   "eligibility": [
     {
@@ -40,38 +45,47 @@
       "revenue": { "currency": "EUR", "min": 1200000, "basis": "revenue", "average_years": 3 }
     },
     {
-      "rule": "Has existed for at least five years, with development cooperation in its aims or activities",
-      "kind": "track_record",
-      "min_years": 5
-    },
-    { "rule": "Lead applicant employs at least five full-time equivalent staff", "kind": "capacity" },
-    { "rule": "At least five years' experience in the Action's theme (a consortium may combine)", "kind": "track_record" },
-    { "rule": "At least five years' implementation experience in the target country or region (a consortium may combine)", "kind": "track_record" },
-    {
-      "rule": "At least three comparable projects completed, one with a budget at least the grant requested",
-      "kind": "track_record"
-    },
-    {
-      "rule": "Lead applicant has documented financial, procurement, internal control and SEAH policies",
+      "rule": "Lead applicant employs at least five full-time equivalent staff",
       "kind": "capacity"
     },
     {
-      "rule": "Lot 4: covers Burkina Faso, Ethiopia, Mozambique or Uganda plus a neighbour sharing the water resource",
+      "rule": "At least five years' experience in the Action's theme (a consortium may combine)",
+      "kind": "track_record"
+    },
+    {
+      "rule": "At least five years' implementation experience in the target country or region (a consortium may combine)",
+      "kind": "track_record"
+    },
+    {
+      "rule": "At least 3 comparable projects completed successfully, one budget at least the request (consortium may pool)",
+      "kind": "track_record"
+    },
+    {
+      "rule": "Lot 4: shared waters in Burkina Faso, Ethiopia, Mozambique or Uganda and another neighbouring or riparian country",
+      "kind": "project"
+    },
+    {
+      "rule": "Lot 3: large, ecologically significant wetlands and catchments in vulnerable, densely populated E/SW Uganda",
+      "kind": "project"
+    },
+    {
+      "rule": "Project lasts 36–48 months and starts after 30 June 2027 and before 31 October 2027",
       "kind": "project"
     }
   ],
   "co_finance": { "min_share": 5 },
-  "after_award": { "reports": "yearly", "audit": true },
+  "after_award": { "reports": "yearly", "audit": true, "site_visits": true },
   "documents": [
     "Logframe, risk management plan and implementation schedule (ADA Excel template)",
     "Budget in the ADA Excel template",
-    "Environmental, Gender and Social Standards checklist",
+    "Environmental, Gender and Social Standards checklist, unless exempt by ADA Strategic Appraisal or GCF accreditation",
     "Official registration and proof of signing authority, for the applicant and partners",
     "Statutes or constitution (new applicants, or if changed)",
-    "ADA Financial Health Form signed by an auditor or tax consultant, unless already assessed",
-    "Annual financial statements for the last 3 years, with the auditor's report if available, unless already assessed",
-    "Proof of creditworthiness (a credit rating or a bank letter), unless already assessed",
-    "SEAH prevention policy, standards and complaint mechanism"
+    "ADA Financial Health Form signed by an auditor or tax consultant, unless exempt under the ADA checklist",
+    "Last 3 years' financial statements and any auditor's report, unless exempt under the ADA checklist",
+    "Credit rating or bank letter proving creditworthiness, unless exempt under the ADA checklist",
+    "SEAH prevention policy, standards and complaint mechanism",
+    "Proof of GCF accreditation, ECHO certificate, EU Pillar Assessment or Austrian Donation Seal, if held"
   ],
   "calls": [
     {
@@ -221,8 +235,8 @@
         "method": "page"
       },
       {
-        "source_url": "https://www.entwicklung.at/en/funding-portal/umsetzung-der-ada-laender-und-regionalstrategien/call-for-proposals",
-        "quote": "If the evaluation is positive, we may ask the applicant to incorporate recommendations or conditions aimed at improving quality.",
+        "source_url": "https://www.entwicklung.at/fileadmin/user_upload/Calls/2027_C-R_ADA_CfP_Document_Implementation.pdf",
+        "quote": "The formal assessment, minimum capacity requirement check, and technical and financial assessment described in Chapter 5 are successive assessment steps within this single-stage procedure.",
         "checked_at": "2026-12-04",
         "method": "page"
       }
@@ -231,12 +245,6 @@
       {
         "source_url": "https://www.entwicklung.at/fileadmin/user_upload/Calls/2027_C-R_ADA_CfP_Document_Implementation.pdf",
         "quote": "The single or lead applicant of a consortium must have an average annual turnover over the last three years of at least EUR 1,200,000.",
-        "checked_at": "2026-12-04",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.entwicklung.at/en/funding-portal/umsetzung-der-ada-laender-und-regionalstrategien/call-for-proposals",
-        "quote": "Non-Governmental Organisations (non-profit making legal entities under private law) whose statutory objectives and/or actual activities include development cooperation and that have existed for at least five years;",
         "checked_at": "2026-12-04",
         "method": "page"
       },
@@ -266,13 +274,19 @@
       },
       {
         "source_url": "https://www.entwicklung.at/fileadmin/user_upload/Calls/2027_C-R_ADA_CfP_Document_Implementation.pdf",
-        "quote": "The single or lead applicant of a consortium must have documented policies and procedures for financial management, procurement, internal control and oversight and for the prevention and response to sexual exploitation and abuse and sexual harassment (SEAH).",
+        "quote": "include at least one of Austria's priority countries in Africa: Burkina Faso, Ethiopia, Mozambique or Uganda, plus at least one additional neighboring or riparian country sharing the respective river basin, lake, aquifer, or other transboundary water resource.",
         "checked_at": "2026-12-04",
         "method": "page"
       },
       {
         "source_url": "https://www.entwicklung.at/fileadmin/user_upload/Calls/2027_C-R_ADA_CfP_Document_Implementation.pdf",
-        "quote": "include at least one of Austria's priority countries in Africa: Burkina Faso, Ethiopia, Mozambique or Uganda, plus at least one additional neighboring or riparian country sharing the respective river basin, lake, aquifer, or other transboundary water resource.",
+        "quote": "The action shall target selected large and ecologically significant wetland ecosystems and associated catchments which are environmentally vulnerable and densely populated areas in Eastern and Southwestern Uganda.",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.entwicklung.at/fileadmin/user_upload/Calls/2027_C-R_ADA_CfP_Document_Implementation.pdf",
+        "quote": "Actions shall have a duration of between 36 and 48 months and shall start after 30 June 2027 and before 31 October 2027.",
         "checked_at": "2026-12-04",
         "method": "page"
       }
@@ -293,6 +307,12 @@
       {
         "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/gfydYGlyayE7/general-conditions-template.pdf",
         "quote": "The Recipient shall contract an external auditor to verify the use of the Action funds for each reporting period.",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/gfydYGlyayE7/general-conditions-template.pdf",
+        "quote": "The Recipient shall at any time permit employees, officers and agents of ADA and the EU to inspect its bookkeeping records and receipts and to carry out on-the-spot inspections for monitoring purposes and for verifying the proper implementation of the Action and the proper use of funds in line with the intended purposes of the grant.",
         "checked_at": "2026-12-04",
         "method": "page"
       }
@@ -318,12 +338,6 @@
       },
       {
         "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
-        "quote": "ADA Financial Health Form completed and signed by an external/internal auditor or tax consultant (Excel-format + signed PDF) required required NOT required NOT required Annual financial statements of the preceding three business years, including the auditor's report, if available (PDF-format)",
-        "checked_at": "2026-12-04",
-        "method": "page"
-      },
-      {
-        "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
         "quote": "Proof of creditworthiness / financial soundness according to a recognised rating system",
         "checked_at": "2026-12-04",
         "method": "page"
@@ -331,6 +345,36 @@
       {
         "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
         "quote": "Policy, standards and complaint mechanisms for the prevention of sexual exploitation, abuse, and harassment (SEAH) (Word or PDF-format) required required required required",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
+        "quote": "Exemptions: Organisations with a valid ADA Strategic Appraisal (Civil Society International, only AUT CSOs) => still ensure to describe screening of environmental, gender and social risks in the Action Document. Organisations with a valid Green Climate Fund Accreditation",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
+        "quote": "(Civil Society International, only AUT CSOs) valid Green Climate Fund Accreditation, Humanitarian Partnership Certificate (EU -DG ECHO), or EU Pillar Assessment valid ADA Humanitarian Aid or Nexus Accreditation (only AUT CSOs) ADA Financial Health Form completed and signed by an external/internal auditor or tax consultant (Excel-format + signed PDF) required required NOT required NOT required",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
+        "quote": "Annual financial statements of the preceding three business years, including the auditor's report, if available (PDF-format) required required NOT required NOT required",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
+        "quote": "Alternatively, a letter from the organisation's bank can be accepted as proof of creditworthiness which should include at least the following information: (1) does the organisation meet its payment obligations, and (2) are there indications of over-indebtedness. (PDF-format) required required NOT required NOT required",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://ada.cdn.kontainer.com/cdn-static/66062f94/23Yb1V4Pb5xm/grant-application-action-document.docx",
+        "quote": "For organisations with a valid Green Climate Fund Accreditation, Humanitarian Partnership Certificate (EU-DG ECHO), EU Pillar Assessment or Austrian Donation Seal of Quality (\"Spendengütesiegel\") Confirmation of the accreditation/assessment/certification (PDF-format) required if applicable",
         "checked_at": "2026-12-04",
         "method": "page"
       }
