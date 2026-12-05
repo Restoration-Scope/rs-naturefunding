@@ -19,7 +19,7 @@
   "access": "direct",
   "window": "fixed",
   "amount": { "currency": "XCG", "max": 25000, "note": "Maximum subsidy amount per project" },
-  "co_finance_required": null,
+  "co_finance_required": true,
   "reporting": "Detailed financial accounting of the grant and an evaluation of results near the end of the project",
   "effort": { "steps": ["Pre-application", "Full application, if invited"] },
   "eligibility": [
@@ -64,15 +64,21 @@
       "checked_at": "2026-12-05",
       "method": "page"
     },
+    "window": {
+      "source_url": "https://cultuurfondscaribischgebied.com/vergaderagenda/",
+      "quote": "Voor behandeling van een aanvraag in een Dagelijks Bestuur(DB) vergadering, dient de vooraanvraag op de aangegeven deadline via het aanvraagportaal te zijn ingediend.",
+      "checked_at": "2026-12-05",
+      "method": "page"
+    },
     "amount": {
       "source_url": "https://cultuurfondscaribischgebied.com/criteria-subsidieaanvraag/",
       "quote": "CCG subsidieert tot een maximum van XCG 25.000,- per project",
       "checked_at": "2026-12-05",
       "method": "page"
     },
-    "window": {
-      "source_url": "https://cultuurfondscaribischgebied.com/vergaderagenda/",
-      "quote": "Voor behandeling van een aanvraag in een Dagelijks Bestuur(DB) vergadering, dient de vooraanvraag op de aangegeven deadline via het aanvraagportaal te zijn ingediend.",
+    "co_finance_required": {
+      "source_url": "https://cultuurfondscaribischgebied.com/criteria-subsidieaanvraag/",
+      "quote": "Het fonds subsidieert doorgaans niet 100% van het project, maar is altijd een co - financierden van een project.",
       "checked_at": "2026-12-05",
       "method": "page"
     },
