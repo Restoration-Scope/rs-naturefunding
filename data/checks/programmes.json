@@ -12,13 +12,11 @@
   "aca-msl-resident-draw-grants": { "reason": null, "failing_sources": [] },
   "aca-recuperacio-riberes-zones-humides": {
     "reason": "robots",
-    "failing_sources": [
-      "aca-recuperacio-riberes-zones-humides-1",
-      "aca-recuperacio-riberes-zones-humides-2"
-    ]
+    "failing_sources": ["aca-recuperacio-riberes-zones-humides-2"]
   },
   "acfhp-project-funding": { "reason": null, "failing_sources": [] },
   "action-earth-scotland": { "reason": null, "failing_sources": [] },
+  "ada-country-regional-strategies": { "reason": null, "failing_sources": [] },
   "adirondack-community-foundation-terrestrial-invasive-species-management-grant": {
     "reason": null,
     "failing_sources": []
@@ -220,7 +218,10 @@
   },
   "club300-bird-protection": { "reason": null, "failing_sources": [] },
   "cnps-marin-micro-grants": { "reason": null, "failing_sources": [] },
-  "cnra-tribal-nature-based-solutions": { "reason": null, "failing_sources": [] },
+  "cnra-tribal-nature-based-solutions": {
+    "reason": "blocked",
+    "failing_sources": ["cnra-tribal-nature-based-solutions-3"]
+  },
   "coast-funds-stewardship-project-funding": { "reason": null, "failing_sources": [] },
   "coastcare-victoria-community-grants": { "reason": null, "failing_sources": [] },
   "coldwater-heritage-partnership": { "reason": null, "failing_sources": [] },
@@ -349,7 +350,7 @@
   "dbu-meeresnaturschutzfonds": { "reason": null, "failing_sources": [] },
   "dbu-projektfoerderung": { "reason": null, "failing_sources": [] },
   "dcna-key-habitats-program": {
-    "reason": "selector",
+    "reason": "http",
     "failing_sources": ["dcna-key-habitats-program-1", "dcna-key-habitats-program-2"]
   },
   "defra-peatland-sector-capacity": { "reason": null, "failing_sources": [] },
@@ -513,7 +514,13 @@
   "fondation-patrimoine-naturel-biodiversite": { "reason": null, "failing_sources": [] },
   "fondation-petersberg-project-grants": { "reason": null, "failing_sources": [] },
   "fondation-vinci-autoroutes-biodiversite": { "reason": null, "failing_sources": [] },
-  "fondazione-capellino-nature-has-no-borders": { "reason": null, "failing_sources": [] },
+  "fondazione-capellino-nature-has-no-borders": {
+    "reason": "http",
+    "failing_sources": [
+      "fondazione-capellino-nature-has-no-borders-2",
+      "fondazione-capellino-nature-has-no-borders-3"
+    ]
+  },
   "fondazione-pavia-bando-ambiente-territorio": { "reason": null, "failing_sources": [] },
   "fondo-marena-microfinanciamientos": { "reason": null, "failing_sources": [] },
   "fonds-landschaft-schweiz": { "reason": null, "failing_sources": [] },
@@ -535,7 +542,7 @@
   },
   "forest-bird-valder-grant": {
     "reason": "robots",
-    "failing_sources": ["forest-bird-valder-grant-1"]
+    "failing_sources": ["forest-bird-valder-grant-1", "forest-bird-valder-grant-2"]
   },
   "forest-foundation-tfcf-ii": { "reason": null, "failing_sources": [] },
   "formentera-save-posidonia-project": { "reason": null, "failing_sources": [] },
@@ -567,7 +574,15 @@
     "failing_sources": ["fundacion-mar-adentro-fondo-fma-1", "fundacion-mar-adentro-fondo-fma-2"]
   },
   "fundacion-unicaja-environment-call": { "reason": null, "failing_sources": [] },
-  "fundo-amazonia": { "reason": null, "failing_sources": [] },
+  "fundo-amazonia": {
+    "reason": "network",
+    "failing_sources": [
+      "fundo-amazonia-1",
+      "fundo-amazonia-2",
+      "fundo-amazonia-3",
+      "fundo-amazonia-4"
+    ]
+  },
   "fundo-casa-mata-atlantica-viva": { "reason": null, "failing_sources": [] },
   "fundo-ecos": { "reason": null, "failing_sources": [] },
   "fundo-kayapo-local-projects": { "reason": null, "failing_sources": [] },
@@ -715,12 +730,9 @@
   "interreg-mv-bb-pl-small-projects-nature": { "reason": null, "failing_sources": [] },
   "interreg-poctep-biodiversity": {
     "reason": "selector",
-    "failing_sources": ["interreg-poctep-biodiversity-1", "interreg-poctep-biodiversity-2"]
+    "failing_sources": ["interreg-poctep-biodiversity-2"]
   },
-  "ionian-environment-foundation-grants": {
-    "reason": "selector",
-    "failing_sources": ["ionian-environment-foundation-grants-1"]
-  },
+  "ionian-environment-foundation-grants": { "reason": null, "failing_sources": [] },
   "iowa-dnr-habitat-management-grants": { "reason": null, "failing_sources": [] },
   "iowa-prairie-network-small-grants": { "reason": null, "failing_sources": [] },
   "ipponnoki-foundation-grant": { "reason": null, "failing_sources": [] },
@@ -873,10 +885,7 @@
     "failing_sources": ["legacy-landscapes-1", "legacy-landscapes-2", "legacy-landscapes-3"]
   },
   "leslie-hutchins-conservation-foundation": { "reason": null, "failing_sources": [] },
-  "lfi-mv-fischereiabgabe": {
-    "reason": "timeout",
-    "failing_sources": ["lfi-mv-fischereiabgabe-1", "lfi-mv-fischereiabgabe-2"]
-  },
+  "lfi-mv-fischereiabgabe": { "reason": null, "failing_sources": [] },
   "lfv-bayern-fischereiabgabe": { "reason": null, "failing_sources": [] },
   "lge-ku-plant-for-the-planet": { "reason": null, "failing_sources": [] },
   "limburg-gebiedsgerichte-maatregelen-natuur": { "reason": null, "failing_sources": [] },
@@ -886,7 +895,10 @@
   "living-cities-canada-fund": { "reason": null, "failing_sources": [] },
   "lk-havelland-naturschutz-landschaftspflege": { "reason": null, "failing_sources": [] },
   "lk-rotenburg-wuemme-arten-biotopschutz": { "reason": null, "failing_sources": [] },
-  "lnv-stiftung-naturschutzprojekte": { "reason": null, "failing_sources": [] },
+  "lnv-stiftung-naturschutzprojekte": {
+    "reason": "timeout",
+    "failing_sources": ["lnv-stiftung-naturschutzprojekte-1", "lnv-stiftung-naturschutzprojekte-2"]
+  },
   "loro-parque-fundacion-conservation-call": { "reason": null, "failing_sources": [] },
   "lot-et-garonne-ens-milieux-remarquables": { "reason": null, "failing_sources": [] },
   "louisville-audubon-grants": { "reason": null, "failing_sources": [] },
@@ -1237,11 +1249,7 @@
   "pro-natura-fund": { "reason": null, "failing_sources": [] },
   "profonanpe-bosques-tropicales": {
     "reason": "timeout",
-    "failing_sources": [
-      "profonanpe-bosques-tropicales-1",
-      "profonanpe-bosques-tropicales-2",
-      "profonanpe-bosques-tropicales-3"
-    ]
+    "failing_sources": ["profonanpe-bosques-tropicales-1"]
   },
   "psc-northern-fund": { "reason": null, "failing_sources": [] },
   "psc-southern-fund": { "reason": null, "failing_sources": [] },
@@ -1419,9 +1427,19 @@
   "stiftung-naturschutz-sh-biologischer-klimaschutz": { "reason": null, "failing_sources": [] },
   "stiftung-vto-foerderung": { "reason": null, "failing_sources": [] },
   "strangells-stiftelse-grants": { "reason": null, "failing_sources": [] },
-  "stun-mv-projektfoerderung": { "reason": null, "failing_sources": [] },
+  "stun-mv-projektfoerderung": {
+    "reason": "timeout",
+    "failing_sources": ["stun-mv-projektfoerderung-2"]
+  },
   "stuttgart-staedtischer-naturschutzfonds": { "reason": null, "failing_sources": [] },
-  "sun-vechta-foerderung": { "reason": null, "failing_sources": [] },
+  "sun-vechta-foerderung": {
+    "reason": "timeout",
+    "failing_sources": [
+      "sun-vechta-foerderung-1",
+      "sun-vechta-foerderung-2",
+      "sun-vechta-foerderung-3"
+    ]
+  },
   "sunshine-coast-environment-levy-grants": { "reason": null, "failing_sources": [] },
   "suriname-conservation-foundation-project-financing": {
     "reason": "selector",
