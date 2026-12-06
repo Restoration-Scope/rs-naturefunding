@@ -63,7 +63,10 @@
   "awesome-foundation-conservation-climate": { "reason": null, "failing_sources": [] },
   "azsfwc-l-gary-stinson-grant-fund": { "reason": null, "failing_sources": [] },
   "baci-birdathon-grants": { "reason": null, "failing_sources": [] },
-  "bacomab-petites-subventions": { "reason": null, "failing_sources": [] },
+  "bacomab-petites-subventions": {
+    "reason": "timeout",
+    "failing_sources": ["bacomab-petites-subventions-2"]
+  },
   "baden-wuerttemberg-lpr": { "reason": null, "failing_sources": [] },
   "bannau-communities-working-for-nature-recovery": { "reason": null, "failing_sources": [] },
   "bass-pro-outdoor-fund-local-impact": { "reason": null, "failing_sources": [] },
@@ -218,10 +221,7 @@
   },
   "club300-bird-protection": { "reason": null, "failing_sources": [] },
   "cnps-marin-micro-grants": { "reason": null, "failing_sources": [] },
-  "cnra-tribal-nature-based-solutions": {
-    "reason": "blocked",
-    "failing_sources": ["cnra-tribal-nature-based-solutions-3"]
-  },
+  "cnra-tribal-nature-based-solutions": { "reason": null, "failing_sources": [] },
   "coast-funds-stewardship-project-funding": { "reason": null, "failing_sources": [] },
   "coastcare-victoria-community-grants": { "reason": null, "failing_sources": [] },
   "coldwater-heritage-partnership": { "reason": null, "failing_sources": [] },
@@ -508,7 +508,7 @@
   "fondation-francois-sommer-faune-sauvage": { "reason": null, "failing_sources": [] },
   "fondation-franklinia": { "reason": null, "failing_sources": [] },
   "fondation-nature-et-decouvertes": {
-    "reason": "blocked",
+    "reason": "network",
     "failing_sources": ["fondation-nature-et-decouvertes-1"]
   },
   "fondation-patrimoine-naturel-biodiversite": { "reason": null, "failing_sources": [] },
@@ -728,10 +728,7 @@
   "inps-restore-iowa": { "reason": null, "failing_sources": [] },
   "inps-small-grants": { "reason": null, "failing_sources": [] },
   "interreg-mv-bb-pl-small-projects-nature": { "reason": null, "failing_sources": [] },
-  "interreg-poctep-biodiversity": {
-    "reason": "selector",
-    "failing_sources": ["interreg-poctep-biodiversity-2"]
-  },
+  "interreg-poctep-biodiversity": { "reason": null, "failing_sources": [] },
   "ionian-environment-foundation-grants": { "reason": null, "failing_sources": [] },
   "iowa-dnr-habitat-management-grants": { "reason": null, "failing_sources": [] },
   "iowa-prairie-network-small-grants": { "reason": null, "failing_sources": [] },
@@ -897,7 +894,7 @@
   "lk-rotenburg-wuemme-arten-biotopschutz": { "reason": null, "failing_sources": [] },
   "lnv-stiftung-naturschutzprojekte": {
     "reason": "timeout",
-    "failing_sources": ["lnv-stiftung-naturschutzprojekte-1", "lnv-stiftung-naturschutzprojekte-2"]
+    "failing_sources": ["lnv-stiftung-naturschutzprojekte-1"]
   },
   "loro-parque-fundacion-conservation-call": { "reason": null, "failing_sources": [] },
   "lot-et-garonne-ens-milieux-remarquables": { "reason": null, "failing_sources": [] },
@@ -1427,19 +1424,9 @@
   "stiftung-naturschutz-sh-biologischer-klimaschutz": { "reason": null, "failing_sources": [] },
   "stiftung-vto-foerderung": { "reason": null, "failing_sources": [] },
   "strangells-stiftelse-grants": { "reason": null, "failing_sources": [] },
-  "stun-mv-projektfoerderung": {
-    "reason": "timeout",
-    "failing_sources": ["stun-mv-projektfoerderung-2"]
-  },
+  "stun-mv-projektfoerderung": { "reason": null, "failing_sources": [] },
   "stuttgart-staedtischer-naturschutzfonds": { "reason": null, "failing_sources": [] },
-  "sun-vechta-foerderung": {
-    "reason": "timeout",
-    "failing_sources": [
-      "sun-vechta-foerderung-1",
-      "sun-vechta-foerderung-2",
-      "sun-vechta-foerderung-3"
-    ]
-  },
+  "sun-vechta-foerderung": { "reason": "timeout", "failing_sources": ["sun-vechta-foerderung-1"] },
   "sunshine-coast-environment-levy-grants": { "reason": null, "failing_sources": [] },
   "suriname-conservation-foundation-project-financing": {
     "reason": "selector",
@@ -1471,7 +1458,13 @@
   },
   "tdarfac-applied-conservation-grants": { "reason": null, "failing_sources": [] },
   "te-awarua-o-porirua-community-environment-fund": { "reason": null, "failing_sources": [] },
-  "tennessee-stream-wetland-restoration-grant": { "reason": null, "failing_sources": [] },
+  "tennessee-stream-wetland-restoration-grant": {
+    "reason": "blocked",
+    "failing_sources": [
+      "tennessee-stream-wetland-restoration-grant-1",
+      "tennessee-stream-wetland-restoration-grant-2"
+    ]
+  },
   "terraformation-seed-to-forest-accelerator": { "reason": null, "failing_sources": [] },
   "terrafund-for-afr100": { "reason": null, "failing_sources": [] },
   "terres-deau-appel-a-projets": { "reason": null, "failing_sources": [] },
