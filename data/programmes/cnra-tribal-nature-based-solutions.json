@@ -7,14 +7,14 @@
   "url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
   "summary": "Proposition 4 grants for California tribes and tribally led entities to buy back ancestral land and carry out nature-based projects such as habitat restoration. The 2026 round funds land acquisition; rounds are to recur until funds are used.",
   "approaches": ["protected_areas", "community_conservation"],
-  "applicant_types": ["indigenous_organization"],
+  "applicant_types": ["indigenous_organization", "government"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "California" },
   "access": "direct",
   "window": "fixed",
   "amount": {
     "currency": "USD",
     "min": 1000000,
-    "note": "Minimum for ancestral land return projects; escrow-ready projects have no minimum."
+    "note": "Max. award amount is total available grant funds"
   },
   "pool": {
     "currency": "USD",
@@ -25,6 +25,14 @@
   },
   "co_finance_required": false,
   "reporting": null,
+  "effort": {
+    "steps": [
+      "Step 1 preliminary proposal or escrow-ready application",
+      "Step 2 final proposal and presentation, if invited",
+      "Step 3 site visit, if applicable"
+    ],
+    "due": ["2026-04-15", "2027-01-15", null]
+  },
   "eligibility": [
     {
       "rule": "Is a California tribe or tribally led entity, or a 501(c)(3), consortium or partnership applying with one",
@@ -48,7 +56,7 @@
     },
     { "rule": "Include a meaningful public access component", "kind": "project" }
   ],
-  "after_award": { "reports": "quarterly", "audit": true, "training": true, "site_visits": true },
+  "after_award": { "reports": "quarterly", "audit": true, "site_visits": true, "training": true },
   "documents": [
     "Signed Notice of Funding Requirements checklist and signature page",
     "Signed Willing Seller Letter",
@@ -73,9 +81,10 @@
       "label": "2026 solicitation, Step 1",
       "url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
       "status": "closed",
-      "opens": "2026-02-13",
+      "opens": "2026-01-30",
       "deadline": {
         "date": "2026-04-15",
+        "time": "17:00",
         "text": "Step 1 Application and Escrow Ready Application due: April 15, 2026"
       },
       "evidence": {
@@ -87,7 +96,7 @@
         },
         "opens": {
           "source_url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
-          "quote": "Solicitation Opens*: February 13, 2026",
+          "quote": "Open Date: 1/30/26 00:00",
           "checked_at": "2026-12-06",
           "method": "page"
         },
@@ -96,8 +105,16 @@
           "quote": "Step 1 Application and Escrow Ready Application due: April 15, 2026",
           "checked_at": "2026-12-06",
           "method": "page"
+        },
+        "recurring": {
+          "source_url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
+          "quote": "Grant application rounds will be open on an annual basis",
+          "checked_at": "2026-12-06",
+          "method": "page"
         }
-      }
+      },
+      "recurring": "Grant application rounds will be open on an annual basis",
+      "note": "Funds are available for encumbrance until June 30, 2028"
     }
   ],
   "evidence": {
@@ -127,7 +144,7 @@
     },
     "amount": {
       "source_url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
-      "quote": "Ancestral Land Return Projects: Min. award amount is $1,000,000; Max. award amount is total available grant funds. Escrow-Ready Projects: No min. award amount",
+      "quote": "Ancestral Land Return Projects: Min. award amount is $1,000,000; Max. award amount is total available grant funds. Escrow-Ready Projects: No min. award amount; Max. award amount is total available grant funds.",
       "checked_at": "2026-12-06",
       "method": "page"
     },
@@ -143,6 +160,26 @@
       "checked_at": "2026-12-06",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
+        "quote": "Step 1 Application and Escrow Ready Application due: April 15, 2026",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://resources.ca.gov/Initiatives/Tribalaffairs/TribalNatureBasedSolutionsProgram",
+        "quote": "Step 2 Application Due: January 15, 2027",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://resources.ca.gov/Initiatives/Tribalaffairs/TribalNatureBasedSolutionsProgram",
+        "quote": "Step 3 Site Visits (if applicable): TBD and coordinated with Step 2 Invitees",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
@@ -257,26 +294,6 @@
         "method": "page"
       }
     ],
-    "effort": [
-      {
-        "source_url": "https://www.grants.ca.gov/grants/tribal-nature-based-solutions-climate-bond-2026-solicitation/",
-        "quote": "Step 1 Application and Escrow Ready Application due: April 15, 2026",
-        "checked_at": "2026-12-06",
-        "method": "page"
-      },
-      {
-        "source_url": "https://resources.ca.gov/Initiatives/Tribalaffairs/TribalNatureBasedSolutionsProgram",
-        "quote": "Step 2 Application Due: January 15, 2027",
-        "checked_at": "2026-12-06",
-        "method": "page"
-      },
-      {
-        "source_url": "https://resources.ca.gov/Initiatives/Tribalaffairs/TribalNatureBasedSolutionsProgram",
-        "quote": "Step 3 Site Visits (if applicable): TBD and coordinated with Step 2 Invitees",
-        "checked_at": "2026-12-06",
-        "method": "page"
-      }
-    ],
     "past_grants": [
       {
         "source_url": "https://resources.ca.gov/Initiatives/Tribalaffairs/TribalNatureBasedSolutionsProgram",
@@ -304,13 +321,5 @@
       }
     ]
   },
-  "checked_at": "2026-11-30",
-  "effort": {
-    "steps": [
-      "Step 1 preliminary proposal or escrow-ready application",
-      "Step 2 final proposal and presentation, if invited",
-      "Step 3 site visit, if applicable"
-    ],
-    "due": ["2026-04-15", "2027-01-15", null]
-  }
+  "checked_at": "2026-11-30"
 }
