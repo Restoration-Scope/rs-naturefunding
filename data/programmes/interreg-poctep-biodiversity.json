@@ -11,10 +11,14 @@
   "summary": "Cross-border Spain-Portugal calls co-financed by the ERDF. The open 10th call spans priorities 1, 2, 3, 4, 5 and 7; only Priority 4 (objective 2.7) funds nature protection, biodiversity and green infrastructure. Projects have a lead beneficiary and cross-border partners.",
   "approaches": ["protected_areas", "species_conservation", "community_conservation"],
   "applicant_types": ["ngo", "government", "research_institution", "company"],
-  "geography": null,
+  "geography": { "scope": "countries", "countries": ["ES", "PT"] },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": {
+    "currency": "EUR",
+    "max": 100000,
+    "note": "cada contribución pública a un pequeño proyecto no excederá de 100.000 euros; si la ayuda es concedida a una empresa, no excederá de 22.000 euros"
+  },
   "co_finance_required": true,
   "consortium_required": true,
   "reporting": null,
@@ -97,6 +101,12 @@
       "checked_at": "2026-11-15",
       "method": "page"
     },
+    "geography": {
+      "source_url": "https://www.poctep.eu/convocatorias-cerradas/",
+      "quote": "Agrupaciones Europeas de Cooperación Territorial (AECT) legalmente constituidas que integren instituciones de España y Portugal.",
+      "checked_at": "2026-12-06",
+      "method": "page"
+    },
     "access": {
       "source_url": "https://www.poctep.eu/convocatorias-abiertas-poctep-2021-2027/",
       "quote": "Las candidaturas se presentarán exclusivamente de manera telemática a través del sistema de información del Programa, CoFFEE Interreg.",
@@ -107,6 +117,12 @@
       "source_url": "https://www.poctep.eu/convocatorias-abiertas-poctep-2021-2027/",
       "quote": "El plazo para la presentación de candidaturas será desde las 10:00 del martes 29 de septiembre de 2026 hasta las 14:00 del martes 17 de noviembre de 2026 (hora peninsular española).",
       "checked_at": "2026-11-15",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.poctep.eu/convocatorias-cerradas/",
+      "quote": "El presupuesto mínimo de cada candidatura (Fondo Pequeños Proyectos) será de 200.000 euros. A su vez, cada contribución pública a un pequeño proyecto (que recibirán los destinatarios finales) no excederá de 100.000 euros. Si la ayuda es concedida a una empresa, no excederá de 22.000 euros.",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "co_finance_required": {
