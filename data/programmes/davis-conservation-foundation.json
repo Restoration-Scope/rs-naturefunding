@@ -11,7 +11,7 @@
   "summary": "Twice-yearly, normally one-year grants to 501(c)(3) charities working on wildlife, wildlife habitat and environmental protection, with highest priority on Northern New England (the Northern Forest and Gulf of Maine) and a preference for projects involving volunteers and communities.",
   "approaches": ["species_conservation", "community_conservation"],
   "applicant_types": ["ngo"],
-  "geography": null,
+  "geography": { "scope": "countries", "countries": ["US"] },
   "access": "direct",
   "window": "fixed",
   "amount": null,
@@ -53,7 +53,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Applications are due online by 5:00 p.m. on April 1 and October 1 each year.",
       "evidence": {
         "status": {
           "source_url": "https://www.davisfoundations.org/dcf/faq",
@@ -67,7 +66,8 @@
           "checked_at": "2026-12-04",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Applications are due online by 5:00 p.m. on April 1 and October 1 each year."
     }
   ],
   "evidence": {
@@ -75,6 +75,12 @@
       "source_url": "https://www.davisfoundations.org/dcf/faq",
       "quote": "The Foundation supports 501(c)(3) charitable organizations devoted primarily to wildlife, wildlife habitat, environmental protection and outdoor recreation.",
       "checked_at": "2026-12-04",
+      "method": "page"
+    },
+    "geography": {
+      "source_url": "https://www.davisfoundations.org/dcf/eligible-organizations",
+      "quote": "C. Located in a Geographic Priority Area (listed in order of priority): Northern Forest and Gulf of Maine Northern New England (Maine, NH, VT) Other New England (low priority)",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "access": {
