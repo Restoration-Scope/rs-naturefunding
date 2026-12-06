@@ -14,9 +14,9 @@
   "geography": { "scope": "countries", "countries": ["JP"] },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "JPY", "max": 2500000, "note": "総額250万円(予定)" },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "must provide appropriate reports on implementation status, budget, and financial statements as requested by the fund",
   "effort": {
     "steps": [
       "Questionnaire to access the application form",
@@ -85,6 +85,18 @@
     "window": {
       "source_url": "https://sangakuisan.yamakei.co.jp/isan-kikin/entry.html",
       "quote": "申請期間 2027年8月31日まで ※消印有効",
+      "checked_at": "2026-12-06",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://sangakuisan.yamakei.co.jp/isan-kikin/entry.html",
+      "quote": "助成金額 総額250万円(予定)",
+      "checked_at": "2026-12-06",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://sangakuisan.yamakei.co.jp/isan-kikin/entry.html",
+      "quote": "支援対象事業の実施状況および予算・決算などの財政状況について、当基金の求めに応じ適正な報告ができる団体",
       "checked_at": "2026-12-06",
       "method": "page"
     },
