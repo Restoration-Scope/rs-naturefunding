@@ -2,7 +2,10 @@
   "id": "japan-moe-biodiversity-conservation-subsidy",
   "name": "Biodiversity Conservation Promotion Support Project (生物多様性保全推進交付金)",
   "funder": { "name": "Japan Ministry of the Environment", "url": "https://www.env.go.jp/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Ministry of the Environment (Japan)",
+    "url": "https://www.env.go.jp"
+  },
   "parent": null,
   "url": "https://www.env.go.jp/nature/biodic/hozen/index.html",
   "summary": "Japanese Ministry of the Environment subsidy for local biodiversity conservation and restoration: nature-positive plans, habitat work in important areas, ex-situ conservation by zoos and habitat improvement for rare species. Municipalities, NPOs and businesses can carry out projects. Pages are in Japanese.",
@@ -11,7 +14,7 @@
   "geography": null,
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "JPY", "max": 2500000, "note": "上限250万円" },
   "co_finance_required": true,
   "reporting": null,
   "effort": { "steps": ["Application", "Review"] },
@@ -25,6 +28,10 @@
       "kind": "project"
     }
   ],
+  "co_finance": {
+    "min_share": 50,
+    "applies_to": "Groundwork, key-area and satoyama projects (categories 1, 3 and 6)"
+  },
   "calls": [
     {
       "id": "fy2026",
@@ -44,6 +51,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.env.go.jp/press/press_03555.html",
+      "quote": "環境省では、地域における生物多様性の保全・再生に資する活動等を支援する「生物多様性保全推進支援事業」を実施しています。",
+      "checked_at": "2026-12-06",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.env.go.jp/nature/biodic/hozen/index.html",
       "quote": "地方公共団体や特定非営利活動法人、民間事業者等が主体的に実施する生息環境改善",
@@ -56,15 +69,21 @@
       "checked_at": "2026-12-06",
       "method": "page"
     },
-    "co_finance_required": {
-      "source_url": "https://www.env.go.jp/press/press_03555.html",
-      "quote": "生物多様性増進活動の基盤整備(交付率1/2、原則2年以内)",
-      "checked_at": "2026-12-06",
-      "method": "page"
-    },
     "window": {
       "source_url": "https://www.env.go.jp/press/press_03555.html",
       "quote": "公募期間は、令和8年3月23日(月)から同年6月30日(火)までです。",
+      "checked_at": "2026-12-06",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.env.go.jp/press/press_03555.html",
+      "quote": "国内希少種の生息環境改善(定額:上限250万円又は上限150万円、原則3年以内)",
+      "checked_at": "2026-12-06",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://www.env.go.jp/press/press_03555.html",
+      "quote": "生物多様性増進活動の基盤整備(交付率1/2、原則2年以内)",
       "checked_at": "2026-12-06",
       "method": "page"
     },
@@ -103,9 +122,5 @@
       "method": "page"
     }
   },
-  "checked_at": "2026-12-06",
-  "co_finance": {
-    "min_share": 50,
-    "applies_to": "Groundwork, key-area and satoyama projects (categories 1, 3 and 6)"
-  }
+  "checked_at": "2026-12-06"
 }
