@@ -15,6 +15,7 @@
     "astro": "astro",
     "validate": "bun scripts/data/validate.ts",
     "gate": "bun run check && bun run validate && bun test && bun run build",
+    "merge:pr": "bash scripts/merge-pr.sh",
     "verify-quotes": "bun scripts/data/verify-quotes.ts",
     "verify-sponsors": "bun scripts/data/verify-sponsors.ts",
     "sync-sources": "bun scripts/data/sync-sources.ts",

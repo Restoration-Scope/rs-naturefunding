@@ -144,6 +144,21 @@ export function geographyFull(g: Programme['geography']): string | null {
 export const joinAnd = (xs: string[]) =>
   xs.length <= 1 ? (xs[0] ?? '') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`
 
+/** Who the funder says it funded before: "Kwale Mangrove Trust (Kenya) and Selva Viva (Peru)", else the count. Null when not found. */
+export function pastGrantsText(g: Programme['past_grants']): string | null {
+  if (!g) return null
+  if (g.examples) return joinAnd(g.examples.map((e) => (e.country ? `${e.name} (${countryName(e.country)})` : e.name)))
+  return g.total ? `${g.total.toLocaleString('en')} grants` : 'The funder lists them'
+}
+
+/** The line under it: how many and when, as the funder gives them. "Among 42 grants, 2024 round." */
+export function pastGrantsNote(g: Programme['past_grants']): string | null {
+  if (!g) return null
+  const count = g.examples && g.total ? `Among ${g.total.toLocaleString('en')} grants` : null
+  const parts = [count, g.period].filter(Boolean)
+  return parts.length ? `${parts.join(', ')}.` : null
+}
+
 /** "$5K", "€20M", "CA$7.5K": the sign where the currency has one, else its code ("CZK 50K"). */
 const compact = (currency: string, n: number, digits: number) =>
   new Intl.NumberFormat('en-US', { style: 'currency', currency, notation: 'compact', maximumSignificantDigits: digits }).format(n).replace(/\s/, ' ')
