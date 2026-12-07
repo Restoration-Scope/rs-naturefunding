@@ -7,7 +7,7 @@
   "url": "https://www.kwalliance.org/watershed-grants",
   "summary": "Seed grants for organisations in Kentucky running projects that tackle nonpoint source pollution to protect and restore rivers, streams and watersheds, aiming to fund at least one project in each major river basin.",
   "approaches": ["freshwater", "community_conservation"],
-  "applicant_types": null,
+  "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Kentucky" },
   "access": "direct",
   "window": "fixed",
@@ -19,6 +19,7 @@
     { "rule": "Project addresses nonpoint source pollution (NPS)", "kind": "project" },
     { "rule": "Not a for-profit business", "kind": "legal" }
   ],
+  "after_award": { "reports": "interim_and_final" },
   "past_grants": {
     "period": "2025-2027",
     "examples": [
@@ -34,7 +35,7 @@
       "url": "https://www.kwalliance.org/watershed-grants",
       "status": "closed",
       "opens": "2026-09-01",
-      "deadline": { "date": "2026-11-04", "text": "November 4, 2026", "time": "23:59" },
+      "deadline": { "date": "2026-11-04", "time": "23:59", "text": "November 4, 2026" },
       "evidence": {
         "status": {
           "source_url": "https://www.kwalliance.org/watershed-grants",
@@ -58,6 +59,12 @@
     }
   ],
   "evidence": {
+    "applicant_types": {
+      "source_url": "https://www.kwalliance.org/watershed-grants",
+      "quote": "Eligible to any organization (nonprofit, alliance, fiscally sponsored, etc) with an NPS pollution-related project and an annual operating budget of $700,000 or below.",
+      "checked_at": "2026-12-07",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.kwalliance.org/watershed-grants",
       "quote": "This initiative offers seed funding to support organizations committed to protecting and restoring Kentucky's rivers, streams, and watersheds.",
@@ -80,6 +87,12 @@
       "source_url": "https://www.kwalliance.org/watershed-grants",
       "quote": "Grants fund up to $4,500 per project.",
       "checked_at": "2026-12-07",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://irp.cdn-website.com/206bae12/files/uploaded/2027-2029_kwa_watershed_grants_applications_guidelines_final.pdf",
+      "quote": "50% of funds will be distributed upon project award agreement, 25% at mid-project report with supporting documentation submission and approval, and 25% upon project completion and final report and supporting documentation submission and approval.",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
@@ -112,12 +125,6 @@
         "method": "page"
       }
     ],
-    "reporting": {
-      "source_url": "https://irp.cdn-website.com/206bae12/files/uploaded/2027-2029_kwa_watershed_grants_applications_guidelines_final.pdf",
-      "quote": "50% of funds will be distributed upon project award agreement, 25% at mid-project report with supporting documentation submission and approval, and 25% upon project completion and final report and supporting documentation submission and approval.",
-      "checked_at": "2026-12-06",
-      "method": "page"
-    },
     "past_grants": [
       {
         "source_url": "https://www.kwalliance.org/watershed-grants",
@@ -145,6 +152,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-06",
-  "after_award": { "reports": "interim_and_final" }
+  "checked_at": "2026-12-06"
 }
