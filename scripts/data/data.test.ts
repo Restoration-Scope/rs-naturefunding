@@ -71,6 +71,64 @@ describe('consortium_required', () => {
   })
 })
 
+describe('past_grants', () => {
+  const list = ev('Grants awarded in 2024: 42 projects in 18 countries.')
+  const withList = () => {
+    const p = fixture()
+    p.past_grants = { period: '2024', total: 42 }
+    p.evidence.past_grants = [list]
+    return p
+  }
+
+  test('needs evidence when stated, and the field when there is evidence', () => {
+    const p = fixture()
+    p.past_grants = { period: '2024' }
+    expect(problems(p)).toEqual(['evidence.past_grants: past_grants is stated but has no evidence'])
+    expect(problems(withList())).toEqual([])
+    const q = withList()
+    delete q.past_grants
+    expect(problems(q)).toEqual(['evidence.past_grants: past_grants has evidence but is not stated'])
+  })
+
+  test('one quote per example, after the list', () => {
+    const p = withList()
+    p.past_grants!.examples = [{ name: 'Mangrove Action Kenya', country: 'KE' }]
+    expect(problems(p)).toEqual(["evidence.past_grants: the list's quote, then one quote per example: 1 examples need 2 quotes, not 1"])
+    p.evidence.past_grants!.push(ev('Mangrove Action Kenya, Kwale County, Kenya: restoring 20 ha of mangroves.'))
+    expect(problems(p)).toEqual([])
+  })
+
+  test('an example quote names the organisation, and its country when given', () => {
+    const p = withList()
+    p.past_grants!.examples = [{ name: 'Fundación Selva Viva', country: 'PE' }]
+    p.evidence.past_grants!.push(ev('Fundación Selva Viva (Perú): reforestación de 40 hectáreas.'))
+    expect(problems(p)).toEqual([])
+    p.past_grants!.examples = [{ name: 'Selva Viva Trust', country: 'BO' }]
+    expect(problems(p)).toEqual([
+      "past_grants.examples.0.name: its quote doesn't name Selva Viva Trust",
+      "past_grants.examples.0.country: its quote doesn't name BO; leave the country out",
+    ])
+  })
+
+  test('a quote states the period as written, and the list quote states the count', () => {
+    const p = withList()
+    p.past_grants = { period: '2023–2024', total: 1250 }
+    expect(problems(p)).toEqual(['past_grants.period: no quote states "2023–2024"', "past_grants.total: the list quote doesn't state 1250"])
+    p.evidence.past_grants = [ev('From 2023-2024 we funded 1,250 projects.')]
+    expect(problems(p)).toEqual([])
+  })
+
+  test('the list quote says these are grants, and the list names an organisation or a count', () => {
+    const p = fixture()
+    p.past_grants = {}
+    p.evidence.past_grants = [ev('Subscribe to our newsletter for updates.')]
+    expect(problems(p)).toEqual([
+      'evidence.past_grants.0: the list quote doesn’t say these were grants or grantees',
+      'past_grants: name an organisation or the count the list states',
+    ])
+  })
+})
+
 describe('fiscal_sponsor', () => {
   test('needs evidence when stated, and the field when there is evidence', () => {
     const p = fixture()
