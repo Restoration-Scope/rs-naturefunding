@@ -20,18 +20,32 @@
   "amount": null,
   "co_finance_required": null,
   "reporting": null,
-  "effort": { "steps": ["ZGAP application form and optional project description"] },
+  "effort": { "steps": ["Email the ZGAP application form"] },
   "eligibility": [
     {
       "rule": "Project funds substantially finance the project or a clearly defined part of a larger project",
       "kind": "project"
     },
+    { "rule": "Project protects globally threatened amphibians or reptiles", "kind": "project" },
     {
-      "rule": "Application is addressed specifically to the DGHT/ZGAP fund, not a general appeal to several funders",
-      "kind": "other"
-    }
+      "rule": "Work in wealthy industrialised countries qualifies only in justified exceptional cases",
+      "kind": "project"
+    },
+    {
+      "rule": "Grant goes to an NGO, university or similar institution, or exceptionally to an individual",
+      "kind": "legal"
+    },
+    { "rule": "First funded project is time-limited", "kind": "project" }
   ],
-  "documents": ["Required permits, if the project needs them"],
+  "after_award": { "reports": "yearly" },
+  "documents": ["Required project permits, if already issued"],
+  "past_grants": {
+    "examples": [
+      { "name": "Bushmeat Crisis Foundation", "country": "GH" },
+      { "name": "Fundación Jocotoco", "country": "EC" },
+      { "name": "Fundación Atelopus", "country": "CO" }
+    ]
+  },
   "calls": [
     {
       "id": "rolling",
@@ -44,7 +58,7 @@
         "status": {
           "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/",
           "quote": "Anträge zur Förderung von Artenschutzprojekten können jederzeit gestellt werden.",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         }
       }
@@ -54,26 +68,32 @@
     "administered_by": {
       "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
       "quote": "Die Projektverwaltung erfolgt über die ZGAP.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "access": {
       "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
       "quote": "Anträge sind zu richten an:Dr. Sven Hammer, E-Mail: dght@zgap.de",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "window": {
       "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
       "quote": "Die Mittelvergabe ist nicht an Fristen gebunden. Die Antragstellung kann jederzeit erfolgen.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
         "quote": "Für Anträge bitte zunächst unbedingt das Formblatt \"ZGAP Application Form\" ausfüllen. Eine detaillierte Projektbeschreibung kann dann zusätzlich nach unten stehenden Richtlinien eingereicht werden.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
+        "quote": "Anträge können ausschließlich per E-Mail als pdf-, Word- oder rtf-Datei gestellt werden.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -81,13 +101,39 @@
       {
         "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
         "quote": "Die beantragten Mittel sollen das Projekt ganz oder wesentlich finanzieren, in größeren Projekten sollen sie zur Finanzierung eines klar abgrenzbaren Teilbereichs des Projektes dienen.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
-        "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
-        "quote": "Der Antrag muss gezielt an den DGHT/ZGAP-Fonds gerichtet sein, ungerichtete Anträge zur Einwerbung von Mitteln von verschiedenen Stellen werden nicht berücksichtigt.",
-        "checked_at": "2026-11-25",
+        "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/",
+        "quote": "DGHT/ZGAP-Fonds zum Schutz weltweit bedrohter Amphibien und Reptilien",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://zgap.de/files/Foerderung/ZGAP-Forderrichtlinien%202026.pdf",
+        "quote": "welche in wohlhabenden, hochentwickelten Industriestaaten (u.a. West-Europa, Nordamerika, Australien oder Japan) umgesetzt werden, können nur in begründeten Ausnahmefällen gefördert werden.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://zgap.de/files/Foerderung/ZGAP-Forderrichtlinien%202026.pdf",
+        "quote": "Projektförderungen können im Förderungsfall nur an NGOs, Universitäten oder vergleichbare Einrichtungen transferiert und nur in begründeten Ausnahmefällen auch an Privatpersonen überwiesen werden.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://zgap.de/files/Foerderung/ZGAP-Forderrichtlinien%202026.pdf",
+        "quote": "Jedes zur Förderung anerkannte Erstprojekt wird zunächst als ein zeitlich begrenztes (time-limited/tl) Projekt mit den o.g. Konditionen gefördert.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      }
+    ],
+    "after_award": [
+      {
+        "source_url": "https://zgap.de/files/Foerderung/ZGAP-Forderrichtlinien%202026.pdf",
+        "quote": "Jeder Fördermittelempfänger muss jährlich Auskünfte über die Fördermittelverwendung samt Kosten-/Ausgabenaufstellung liefern (ZGAP-Statusreport).",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -95,10 +141,36 @@
       {
         "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/richtlinie-fuer-antraege/",
         "quote": "Entsprechende Genehmigungen sind mit dem Antrag vorzulegen bzw. unmittelbar nach Erhalt nachzureichen.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      }
+    ],
+    "past_grants": [
+      {
+        "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/gefoerderte-projekte/",
+        "quote": "Geförderte Projekte 2025",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/gefoerderte-projekte/",
+        "quote": "Bushmeat Crisis Foundation, Ghana: Saving the Critically Endangered Home's hinge-back Tortoise in the Bobiri Rainforest, Ghana Fördersumme: 1.848,50€",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/gefoerderte-projekte/",
+        "quote": "Conservation of the Critically Endangered Peters' Ameiva (Holcosus orcesi) in the Azuay Province, Ecuador Fundación Jocotoco Förderungshöhe: € 4.333",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://dght.de/startseite/natur-und-artenschutz/dght-zgap-artenschutzfonds/gefoerderte-projekte/",
+        "quote": "Evaluation, monitoring and conservation of one the last surviving high-altitude harlequin toad populations (Atelopus sp.) in Sierra Nevada de Santa Marta, Colombia Fundación Atelopus Förderungshöhe: € 3.500",
+        "checked_at": "2026-12-04",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-25"
+  "checked_at": "2026-12-04"
 }

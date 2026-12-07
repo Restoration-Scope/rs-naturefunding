@@ -3,7 +3,8 @@
 // checked date, so a line still holds up when an answer quotes it alone.
 import type { Call, Evidence, Programme } from '../data/schema'
 import { AGING_DAYS, HIDDEN_DAYS, buildDate, listingFor, openPartners, programmeById, programmes, sortListings, stats, type Listing } from './data'
-import { amountText, effortSignals, effortText, poolText, geographyFull, geographyText, joinAnd, longDate, nameWithFunder } from './format'
+import { effortWords } from './effort-tip'
+import { amountText, effortSignals, effortText, hasEffort, poolText, geographyFull, geographyText, joinAnd, longDate, nameWithFunder, pastGrantsNote, pastGrantsText } from './format'
 import { accessHelp, accessLabels, applicantLabels, approachLabels, fiscalSponsorLabels } from './labels'
 import { RS_DESCRIPTOR, RS_URL, SITE_NAME, absolute, funderCorrectionUrl, reportProblemUrl } from './site'
 import { countryName, regionLabels, type Region } from './geo'
@@ -30,6 +31,7 @@ export const factIds = {
   effort: 'effort',
   eligibility: 'eligibility',
   documents: 'documents',
+  past_grants: 'past_grants',
 } as const
 export const callId = (c: Pick<Call, 'id'>) => `call-${c.id}`
 export const callFactId = (c: Pick<Call, 'id'>, field: 'status' | 'opens' | 'deadline' | 'recurring' | 'countries') => `call-${c.id}-${field}`
@@ -131,6 +133,7 @@ export function programmeMarkdown(p: Programme): string {
     `- Rounds: ${rounds ?? byPartner}`,
     `- Co-funding required: ${coFunding ?? byPartner}`,
     ...(consortium ? [`- Consortium required: ${consortium}`] : []),
+    ...(hasEffort(p) ? [`- What it asks of an applicant (our levels, from the facts below): ${effortSignals(p).map((s) => `${s.label.toLowerCase()}, ${effortWords[s.level]}${s.level === 'unchecked' || s.level === 'unstated' ? '' : ` (${s.why.replace(/\.$/, '')})`}`).join('; ')}`] : []),
     ...(sponsorStance ? [`- Applying through a fiscal sponsor: ${sponsorStance}`] : []),
     ...(p.administered_by ? [`- Run by: ${p.administered_by.name} (${p.administered_by.url})`] : []),
     `- Restoration approach (our classification): ${joinAnd(p.approaches.map((a) => approachLabels[a]))}`,
@@ -173,6 +176,7 @@ export function programmeMarkdown(p: Programme): string {
       : []),
     ...(p.access === 'direct' && p.after_award ? [quoteLines(`${n}, after the award`, effortSignals(p)[3]!.why, p.evidence.after_award, 'after-award', p)] : []),
     ...(p.co_finance ? [quoteLines(`${n}, co-funding share`, effortSignals(p)[2]!.why, p.evidence.co_finance, factIds.co_finance_required, p)] : []),
+    ...(p.past_grants ? [quoteLines(`${n}, funded before (past grants, not a rule)`, [pastGrantsText(p.past_grants), pastGrantsNote(p.past_grants)].filter(Boolean).join('. ').replace(/\.\./g, '.'), p.evidence.past_grants, factIds.past_grants, p)] : []),
     ...(p.access === 'direct' && p.documents ? [quoteLines(`${n}, documents to have ready`, p.documents.join('; '), p.evidence.documents, factIds.documents, p)] : []),
   ]
   out.push(facts.join('\n\n'))
@@ -318,6 +322,7 @@ export function llmsTxt(listings: Listing[], pages: FinderPage[] = []): string {
     `- [data.csv](${absolute('/data.csv')}): one row per call, plus one row for each programme with no call, for spreadsheets`,
     `- [feed.xml](${absolute('/feed.xml')}): Atom feed of the calls of listed programmes, up to the 100 most recently updated; a call that opens, closes or changes its deadline date gets a new entry`,
     `- [health.json](${absolute('/health.json')}): the latest run of the daily checking job: how many sources were due, unchanged, changed or could not be read`,
+    `- MCP server, https://mcp.naturefunding.org (Streamable HTTP, no sign-in): search_grants filters the listings by country, region, approach, applicant type and status; get_grant returns one listing with its evidence`,
   ]
   if (pages.length) {
     out.push('', '## By place and project type', '')

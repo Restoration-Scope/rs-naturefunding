@@ -144,6 +144,21 @@ export function geographyFull(g: Programme['geography']): string | null {
 export const joinAnd = (xs: string[]) =>
   xs.length <= 1 ? (xs[0] ?? '') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`
 
+/** Who the funder says it funded before: "Kwale Mangrove Trust (Kenya) and Selva Viva (Peru)", else the count. Null when not found. */
+export function pastGrantsText(g: Programme['past_grants']): string | null {
+  if (!g) return null
+  if (g.examples) return joinAnd(g.examples.map((e) => (e.country ? `${e.name} (${countryName(e.country)})` : e.name)))
+  return g.total ? `${g.total.toLocaleString('en')} grants` : 'The funder lists them'
+}
+
+/** The line under it: how many and when, as the funder gives them. "Among 42 grants, 2024 round." */
+export function pastGrantsNote(g: Programme['past_grants']): string | null {
+  if (!g) return null
+  const count = g.examples && g.total ? `Among ${g.total.toLocaleString('en')} grants` : null
+  const parts = [count, g.period].filter(Boolean)
+  return parts.length ? `${parts.join(', ')}.` : null
+}
+
 /** "$5K", "€20M", "CA$7.5K": the sign where the currency has one, else its code ("CZK 50K"). */
 const compact = (currency: string, n: number, digits: number) =>
   new Intl.NumberFormat('en-US', { style: 'currency', currency, notation: 'compact', maximumSignificantDigits: digits }).format(n).replace(/\s/, ' ')
@@ -311,6 +326,20 @@ export function effortSignals(
     { key: 'after', label: 'After the award', ...after },
   ]
 }
+/** How each level is set, in words: the rules effortSignals applies. Keep the two in step. */
+export const signalRules: Record<Signal['key'], string> = {
+  qualify: 'Heavy with a rule on finances, such as a revenue range. Some work with a rule on track record or capacity, or a required consortium. Light with only legal, project or other rules.',
+  apply: 'Heavy at 3 or more steps, or 5 or more documents. Light at one step with at most 2 documents. Some work in between.',
+  cofund: 'Light when none is required. Heavy above 25% of the project. Some work otherwise.',
+  after: 'Heavy with quarterly reports or an audit. Light with one final report and nothing else. Some work otherwise.',
+}
+
+/** Whether anything is known about what a direct programme asks; without it every signal reads "not checked yet". */
+export const hasEffort = (p: Programme): boolean =>
+  p.access === 'direct' &&
+  (p.effort !== undefined || p.eligibility !== undefined || p.documents !== undefined || p.after_award !== undefined ||
+    effortSignals(p).some((s) => s.level !== 'unchecked'))
+
 const kindWords: Record<string, string> = { track_record: 'track-record', capacity: 'capacity', finances: 'finances' }
 const reportLabels = {
   final: 'one final report',

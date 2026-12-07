@@ -5,7 +5,7 @@ Every listing on naturefunding.org is a JSON file in this folder. The contract i
 ## Files
 
 - `programmes/<id>.json`: one funding programme per file. The file name is the programme's `id`.
-- `sponsors/<id>.json`: one fiscal sponsor per file, for `/fiscal-sponsors/` ([`src/data/sponsors.ts`](../src/data/sponsors.ts): what qualifies, and each field; `types` groups the page). Every value sits beside its quote, and `validate` refuses a quote that makes a neighbouring claim or a value that drops its limit; `bun run verify-sponsors` re-reads them. Not on the watch list, so a file not checked for 90 days drops off the page.
+- `sponsors/<id>.json`: one fiscal sponsor per file, for `/fiscal-sponsors/` ([`src/data/sponsors.ts`](../src/data/sponsors.ts): what qualifies, and each field; `types` groups the page). Every value sits beside its quote, and `validate` refuses a quote that makes a neighbouring claim or a value that drops its limit. The weekly refresh re-reads them (`scripts/refresh/sponsors.ts`); a file not checked for 90 days drops off the page.
 - `sources.json`: the watch list. Every page a fact cites, which the daily refresh job re-reads.
 
 ## A programme
@@ -34,6 +34,7 @@ Every listing on naturefunding.org is a JSON file in this folder. The contract i
 | `after_award` | What a grantee must do after the award, each key only when the page states it: `reports`, by the most frequent required report (`final`: one report at the end; `interim_and_final`: one or two interim reports and a final; `yearly`; `twice_yearly`: every six months; `quarterly`: quarterly or more often; `other`: a stated schedule none of these fit, such as at set milestones; `unspecified`: reports required, how often not stated), `audit: true` (an external or independent audit), `site_visits: true`, `training: true` (required training, a capacity programme or events). Up to 4 quotes. Keep the free-text `reporting` too. |
 | `requirements_checked` | The day you read the funder's pages, and the guidelines or call document they link, for `eligibility`, `documents`, `effort`, `co_finance` and `after_award`, set whether or not you found any. Set it only when you could read them all; if a page or PDF won't open, leave it out. Without it an absent fact reads "Not checked yet"; with it, "The funder's pages don't say". |
 | `documents` | What the funder asks applicants to submit at the first step, in our words, one item per type of document ("Registration certificate", "Audited accounts for the last 2 years" is one item). Not the application form itself. At most 10, with up to 3 quotes, or one per document when the list is spread over the page. |
+| `past_grants` | Who the funder says this programme funded before, from its own list of grants or grantees: `period` (the round or years, as the funder gives them), `total` (the count, only when stated) and up to 3 `examples` `{ name, country? }`, organisations only, never a private person. `evidence.past_grants[0]` quotes the list (it names the list, period or count); one quote per example follows, in order, naming the organisation and, when `country` is set, the country. A list for the funder at large is a lead for this programme only when it names it. A record of past rounds, never a rule. Found by `bun scripts/grantees/find.ts`. |
 | `calls` | Rounds of applications (below). |
 | `evidence` | One evidence record per stated fact above. |
 | `checked_at` | The oldest evidence date: every fact was read against the funder's pages on or after this day. |
@@ -88,8 +89,9 @@ Discovery only raises leads; a person (or an agent following this file) adds a p
 
 - **Daily, two APIs** (`scripts/refresh/discover.ts`): open or forecast nature calls in EU Funding & Tenders (`EU_SEARCH_API_KEY`) and grants.gov.
 - **Weekly, web search** (`scripts/refresh/discover-web.ts`): 22 Exa searches by region, theme and language (`EXA_API_KEY`, about $0.50 a run). One row per funder site not yet cited in `data/`; directories and news sites are dropped, and on government or platform sites (gov.uk, canada.ca, Submittable…) each page counts on its own.
+- **Weekly, directories** (`scripts/refresh/discover-directories.ts`): curated pages where others list calls (`DIRECTORIES`, first the Climate and Environment Charter's). Only a call's title and its link to the funder are read; one row per funder page not yet cited or raised.
 
-`--no-issue` on either prints the leads without filing an issue or recording them.
+`--no-issue` on any of them prints the leads without filing an issue or recording them.
 
 ## Scripts
 
@@ -97,7 +99,7 @@ Discovery only raises leads; a person (or an agent following this file) adds a p
 |---|---|
 | `bun run validate` | Schema, file name = id, unique ids, parents exist, every cited page is on the watch list. |
 | `bun run verify-quotes` | Fetches every cited page (cached for the day in `.cache/`) and checks every quote. `--fresh` refetches; pass ids to check only some programmes. |
-| `bun run verify-sponsors` | Reads every page a fiscal sponsor's file cites with the refresh job's polite fetcher and checks its quotes; pass ids to check only some. |
+| `bun run verify-sponsors` | The weekly re-read of the fiscal sponsors with nothing written; pass ids to check only some. |
 | `bun run sync-sources` | Adds a watch-list entry for every newly cited page and picks a main-text selector; keeps hand-written selectors and hints. |
 | `bun test` | Unit tests for the schema rules and quote matching, plus a check of the seeded data. |
 | `bun scripts/data/page-text.ts <url> [--grep word]` | Prints a page exactly as the quote checker sees it. Copy quotes from here. |

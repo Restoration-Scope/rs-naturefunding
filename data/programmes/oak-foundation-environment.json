@@ -22,21 +22,26 @@
   "access": "direct",
   "window": "unspecified",
   "amount": null,
-  "co_finance_required": true,
+  "co_finance_required": null,
   "reporting": null,
   "effort": {
     "steps": [
-      "Letter of Enquiry and initial screen",
+      "Enter through a Letter of Enquiry or direct invitation",
       "Concept note and summary (if invited)",
       "Full application (if invited)",
-      "Application review and due diligence"
+      "Application review and due diligence",
+      "Funding recommendation and decision"
     ]
   },
   "eligibility": [
     { "rule": "Be a registered not-for-profit organisation", "kind": "legal" },
     { "rule": "Not be a religious organisation applying for religious purposes", "kind": "legal" },
     {
-      "rule": "Not run election campaigns, political parties, or affiliated political activities",
+      "rule": "Do not seek support for election campaigns, political parties or party-affiliated activities",
+      "kind": "project"
+    },
+    {
+      "rule": "Do not seek funding for undergraduate or postgraduate scholarships or tuition",
       "kind": "project"
     }
   ],
@@ -52,7 +57,7 @@
         "status": {
           "source_url": "https://oakfnd.org/grant-making/",
           "quote": "Not-for-profit organisations that have not been invited to apply by a programme officer can submit unsolicited requests for funding through our letter of enquiry process.",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         }
       }
@@ -62,56 +67,50 @@
     "applicant_types": {
       "source_url": "https://oakfnd.org/grant-making/",
       "quote": "Not-for-profit organisations that have not been invited to apply by a programme officer can submit unsolicited requests for funding through our letter of enquiry process.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "geography": {
       "source_url": "https://oakfnd.org/programmes/environment/",
       "quote": "We support efforts in Africa, Asia, and Latin America, especially if there is a regional or global impact.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "access": {
       "source_url": "https://oakfnd.org/grant-making/",
       "quote": "Not-for-profit organisations that have not been invited to apply by a programme officer can submit unsolicited requests for funding through our letter of enquiry process.",
-      "checked_at": "2026-11-25",
-      "method": "page"
-    },
-    "co_finance_required": {
-      "source_url": "https://oakfnd.org/faq/",
-      "quote": "We expect that our grantees will seek and receive financial support from other sources for their projects and operations.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://oakfnd.org/grant-making/",
-        "quote": "the submission of a Letter of Enquiry",
-        "checked_at": "2026-11-25",
-        "method": "page"
-      },
-      {
-        "source_url": "https://oakfnd.org/grant-making/",
-        "quote": "Step 1 Idea exchange & initial screen",
-        "checked_at": "2026-11-25",
-        "method": "page"
-      },
-      {
-        "source_url": "https://oakfnd.org/grant-making/",
         "quote": "Step 2 Concept note & summary stage",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://oakfnd.org/grant-making/",
         "quote": "the submission of a formal application",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://oakfnd.org/grant-making/",
         "quote": "This will be followed by a due diligence phase, which may include:",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://oakfnd.org/grant-making/",
+        "quote": "Oak’s application process begins with entry through one of two pathways: an invitation from Oak; and the submission of a Letter of Enquiry.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://oakfnd.org/grant-making/",
+        "quote": "Recommendation and decision",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -119,22 +118,28 @@
       {
         "source_url": "https://oakfnd.org/faq/",
         "quote": "We support organisations that are registered not-for-profit organisations",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://oakfnd.org/grant-making/",
         "quote": "religious organisations for religious purposes",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://oakfnd.org/grant-making/",
         "quote": "election campaigns, political parties, or activities affiliated with political parties",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://oakfnd.org/grant-making/",
+        "quote": "scholarships or tuition assistance for undergraduate or postgraduate studies",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-25"
+  "checked_at": "2026-12-06"
 }

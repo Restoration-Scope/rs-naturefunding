@@ -21,25 +21,35 @@
   "amount": null,
   "co_finance_required": null,
   "reporting": null,
-  "effort": { "steps": ["Online application"] },
+  "effort": { "steps": ["Online application", "County review of the application"] },
   "eligibility": [
     {
       "rule": "The measure is not required as compensation, replacement or a formal-proceeding condition",
       "kind": "project"
     },
-    { "rule": "The measure has not already been implemented", "kind": "project" },
-    { "rule": "The measure is not already funded by another funding programme", "kind": "other" },
     {
-      "rule": "An orchard measure uses only listed fruit varieties, except for care of old established stands",
+      "rule": "The measure has not started and will begin only after county conservation authority approval.",
       "kind": "project"
     },
-    { "rule": "The project is not a single tree in a house or private garden", "kind": "project" },
+    { "rule": "The measure is not already funded by another funding programme", "kind": "other" },
     {
-      "rule": "A fruit-tree planting is in open countryside or mainly farmed green space at a village edge, not a house garden",
+      "rule": "New orchard plantings use listed fruit varieties or other species agreed with the county.",
+      "kind": "project"
+    },
+    {
+      "rule": "An orchard measure does not concern a single tree in a house or private garden.",
+      "kind": "project"
+    },
+    {
+      "rule": "Fruit-tree planting is agreed with the county and is in open countryside or mainly farmed village-edge green space.",
       "kind": "project"
     },
     {
       "rule": "A hedge or field-planting measure uses only listed woody plants, except for valuable old established stands",
+      "kind": "project"
+    },
+    {
+      "rule": "If applying as a landowner, obtain co-owners’ agreement to the measures.",
       "kind": "project"
     }
   ],
@@ -59,7 +69,7 @@
         "status": {
           "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/Projektfoerderung_Biodiversitaet.asp",
           "quote": "Alle dort beschriebenen Maßnahmen können Sie direkt online bei uns beantragen",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         }
       }
@@ -69,32 +79,38 @@
     "applicant_types": {
       "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
       "quote": "Zuwendungsempfänger (1) Privatpersonen (2) Vereine und Initiativen (3) Landwirte (4) Kreisgemeinden",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "geography": {
       "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
       "quote": "sowie die nachhaltige Entwicklung von Natur und Landschaft und deren Erhalt im Kreis Recklinghausen",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "access": {
       "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
       "quote": "Die in dieser Förderrichtlinie beschriebenen Zuwendungen werden auf schriftlichen Antrag gewährt.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "window": {
       "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/Projektfoerderung_Biodiversitaet.asp",
       "quote": "Alle dort beschriebenen Maßnahmen können Sie direkt online bei uns beantragen",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/Projektfoerderung_Biodiversitaet.asp",
         "quote": "Alle dort beschriebenen Maßnahmen können Sie direkt online bei uns beantragen: Förderantrag",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
+        "quote": "Der Kreis Recklinghausen erfasst alle Anträge nach Eingang und prüft diese auf Eignung zur Förderung der biologischen Vielfalt im Kreis Recklinghausen.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -102,43 +118,49 @@
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
         "quote": "Zuwendungen können nur bewilligt werden, wenn die Maßnahmen nicht als Ausgleichs- oder Ersatzmaßnahmen bei Eingriffen in Natur und Landschaft oder als Nebenbestimmung in einem förmlichen Verwaltungsverfahren gefordert sind.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
-        "quote": "Bereits umgesetzte Maßnahmen können nicht nachträglich gefördert werden.",
-        "checked_at": "2026-11-25",
+        "quote": "Maßnahmen dürfen erst nach Bewilligung durch die UNB des Kreises Recklinghausen umgesetzt werden. Bereits umgesetzte Maßnahmen können nicht nachträglich gefördert werden.",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
         "quote": "Die Antragstellerin / der Antragsteller versichert, dass die beantragte Maßnahme nicht bereits durch ein anderes Förderprogramm gefördert wird (Ausschluss von Doppelförderung)",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
-        "quote": "Es werden ausschließlich die im Anhang aufgeführten Obstsorten als Hochstamm gefördert. Eine Ausnahme besteht bei der Pflege alter bereits gut etablierter Bestände.",
-        "checked_at": "2026-11-25",
+        "quote": "Die Auswahl der im Rahmen dieser Richtlinie geförderten Sorten ist vorrangig auf die im Antrag aufgeführten Sorten beschränkt (siehe Anhang). Die Pflanzung weiterer Arten muss mit der UNB abgestimmt werden.",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
         "quote": "Nicht gefördert werden Einzelbäume in Haus- und Privatgärten.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
         "quote": "Förderfähig sind ausschließlich Maßnahmen, die nach Abstimmung mit der UNB Kreis Recklinghausen in der freien Landschaft (Außenbereich) oder auf überwiegend landwirtschaftlich genutzten Grünflächen im Ortsrandbereich durchgeführt werden. Hausgärten sind von der Förderung ausgenommen.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
         "quote": "Es werden ausschließlich die im Anhang aufgeführten Gehölze gefördert. Eine Ausnahme besteht bei der Pflege alter, bereits gut etablierter Bestände mit ökologisch hohem Wert.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
+        "quote": "Es obliegt der Antragstellerin / dem Antragssteller als Eigentümer/in das Einvernehmen der (Mit)eigentümer/innen über die Maßnahmen sicherzustellen.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -146,7 +168,7 @@
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
         "quote": "Der Antragsteller teilt den Abschluss der Maßnahmen mit und legt die zugehörigen Rechnungen/Zeitaufstellungen vor.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -154,10 +176,10 @@
       {
         "source_url": "https://www.kreis-re.de/inhalte/Buergerservice/Umwelt_und_Tiere/Umwelt/Untere_Naturschutzbehoerde/F-rderkatalog_HP.pdf",
         "quote": "Um Fördermittel für die lokale Vermarktung eigener Streuobstprodukte, bürgerschaftliche Projekte, Schnittkurse oder die den Zielen dieser Richtlinie dienenden Bildungs- und Öffentlichkeitsarbeit zu erhalten, reichen Sie bei der unteren Naturschutzbehörde eine Projektskizze mit einer möglichst detaillierten Finanzplanung ein.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-25"
+  "checked_at": "2026-12-06"
 }

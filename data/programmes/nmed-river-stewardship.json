@@ -5,10 +5,7 @@
     "name": "New Mexico Environment Department, Surface Water Quality Bureau",
     "url": "https://www.env.nm.gov/surface-water-quality/"
   },
-  "administered_by": {
-    "name": "New Mexico Environment Department, Surface Water Quality Bureau",
-    "url": "https://www.env.nm.gov/surface-water-quality/"
-  },
+  "administered_by": null,
   "parent": null,
   "url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
   "summary": "State funding, awarded through requests for proposals, for planning, design and construction of projects that improve surface water quality or river habitat on New Mexico streams and rivers. Nonprofits, businesses, local governments and Tribes can apply.",
@@ -19,11 +16,34 @@
   "access": "direct",
   "window": "fixed",
   "amount": null,
-  "co_finance_required": null,
+  "co_finance_required": false,
   "reporting": "Funded projects must submit project reports under NMED's reporting guidance.",
-  "effort": { "steps": ["Proposal under the state procurement RFP"], "due": ["2026-06-18"] },
-  "eligibility": [{ "rule": "Not a federal agency", "kind": "legal" }],
+  "effort": {
+    "steps": [
+      "Submit proposal through the state procurement system",
+      "Evaluation committee ranks proposals",
+      "Pre-award risk assessment"
+    ]
+  },
+  "eligibility": [
+    { "rule": "Not a federal agency", "kind": "legal" },
+    {
+      "rule": "Project delivers on-the-ground restoration, including if it seeks planning funds",
+      "kind": "project"
+    },
+    { "rule": "Project does more than standalone monitoring", "kind": "project" },
+    {
+      "rule": "Private-land project passes anti-donation review by the evaluation committee and State Board of Finance",
+      "kind": "project"
+    },
+    { "rule": "Has a public, active SAM.gov registration in good standing", "kind": "legal" },
+    {
+      "rule": "Is a New Mexico registered vendor and either a state-registered business or a government entity",
+      "kind": "legal"
+    }
+  ],
   "after_award": { "reports": "twice_yearly" },
+  "documents": ["Letter of support from the project landowner"],
   "calls": [
     {
       "id": "rfp-2026",
@@ -36,116 +56,78 @@
         "status": {
           "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
           "quote": "River Stewardship Program RFP - open March 19th- June 18th, 2026",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         },
         "opens": {
           "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
           "quote": "River Stewardship Program RFP - open March 19th- June 18th, 2026",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         },
         "deadline": {
           "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
           "quote": "River Stewardship Program RFP - open March 19th- June 18th, 2026",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         }
       }
-    },
-    {
-      "id": "section319-2027",
-      "label": "Clean Water Act Section 319 Watershed Implementation 2027",
-      "url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-      "status": "open",
-      "opens": null,
-      "deadline": {
-        "date": "2027-01-14",
-        "time": "17:00",
-        "timezone": "MST",
-        "text": "Applications must be received electronically no later than 5:00 pm MST on January 14, 2027"
-      },
-      "evidence": {
-        "status": {
-          "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-          "quote": "Funding cycles are open as funding becomes available.",
-          "checked_at": "2026-11-25",
-          "method": "page"
-        },
-        "deadline": {
-          "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-          "quote": "Applications must be received electronically no later than 5:00 pm MST on January 14, 2027",
-          "checked_at": "2026-11-25",
-          "method": "page"
-        }
-      }
-    },
-    {
-      "id": "watershed-protection-assistance",
-      "label": "Watershed Protection Assistance Program",
-      "url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-      "status": "open",
-      "opens": null,
-      "deadline": null,
-      "evidence": {
-        "status": {
-          "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-          "quote": "Applications accepted year-round and reviewed for funding March 15th and September 15th each year",
-          "checked_at": "2026-11-24",
-          "method": "page"
-        },
-        "recurring": {
-          "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-          "quote": "Applications accepted year-round and reviewed for funding March 15th and September 15th each year",
-          "checked_at": "2026-11-24",
-          "method": "page"
-        }
-      },
-      "recurring": "Applications accepted year-round and reviewed for funding March 15th and September 15th each year"
     }
   ],
   "evidence": {
-    "administered_by": {
-      "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-      "quote": "The New Mexico Environment Department Surface Water Quality Bureau, as a recipient of state funding and federal grants, will implement a risk assessment evaluation of all awardees",
-      "checked_at": "2026-11-25",
-      "method": "page"
-    },
     "applicant_types": {
       "source_url": "https://www.env.nm.gov/surface-water-quality/river-stewardship-program/",
       "quote": "Eligible applicants include: towns, cities, counties, soil and water conservation districts, irrigation districts, state agencies, non-profit and for-profit organizations, Indian Nations, Pueblos and Tribes.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "geography": {
       "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
       "quote": "to enhance the health of New Mexico streams and rivers by improving surface water quality or river habitat",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "access": {
       "source_url": "https://www.env.nm.gov/surface-water-quality/river-stewardship-program/",
       "quote": "Projects are selected through Requests for Proposals (RFP) using the state procurement system.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "window": {
       "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
       "quote": "River Stewardship Program RFP - open March 19th- June 18th, 2026",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+      "quote": "No, there is no match requirement for supplying, identifying and tracking matching funds.",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "reporting": {
       "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
       "quote": "All funding opportunities provided by NMED SWQB require project reports.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
       {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/river-stewardship-program/",
+        "quote": "Projects are selected through Requests for Proposals (RFP) using the state procurement system.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+        "quote": "An evaluation committee will rank proposals based on evaluation criteria stated within the RFP.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
         "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
-        "quote": "River Stewardship Program RFP - open March 19th- June 18th, 2026",
-        "checked_at": "2026-11-25",
+        "quote": "will implement a risk assessment evaluation of all awardees prior to making an award and after the project is complete.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -153,7 +135,37 @@
       {
         "source_url": "https://www.env.nm.gov/surface-water-quality/river-stewardship-program/",
         "quote": "Federal agencies are not eligible.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+        "quote": "Currently, funds can be used to pay for planning within the context of completing an on-the-ground restoration project but not for planning as the exclusive end-product (such as developing a watershed plan).",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+        "quote": "Although monitoring is important to improving surface water quality it is not the primary focus of the River Stewardship Program and cannot be funded as a standalone project.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+        "quote": "Projects on private lands may be eligible if they pass an anti-donation clause review by the Evaluation Committee and State Board of Finance.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+        "quote": "Entities must also be registered on SAM.gov and have a public, active profile in good standing.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+        "quote": "In order to establish a contract with the State of New Mexico, an Offeror must register as a vendor for the state with the New Mexico Department of Finance and Administration and either be a registered business with the New Mexico Taxation and Revenue Department or be a government entity.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -161,16 +173,24 @@
       {
         "source_url": "https://www.env.nm.gov/surface-water-quality/funding-opportunities/",
         "quote": "All funding opportunities provided by NMED SWQB require project reports.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/11/2025-RSP-and-319-Report-Guidance-1.pdf",
         "quote": "Progress reports are due July 31st and January 31st for the prior reporting period (January 1st - June 30th and July 1st - December 31st, respectively) for each year that the contract is valid.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      }
+    ],
+    "documents": [
+      {
+        "source_url": "https://www.env.nm.gov/surface-water-quality/wp-content/uploads/sites/18/2025/09/RSP-FAQs-09-29-2025.docx",
+        "quote": "Yes, letters of support must be included by the landowner where the project will occur.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-24"
+  "checked_at": "2026-12-06"
 }

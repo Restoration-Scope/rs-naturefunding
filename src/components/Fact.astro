@@ -3,6 +3,7 @@ import type { Evidence } from '../data/schema'
 import { keepAmountTogether } from '../lib/format'
 import Quote from './Quote.astro'
 import {
+  Award,
   Banknote,
   Building2,
   CalendarClock,
@@ -37,6 +38,7 @@ const icons: Record<string, typeof Banknote> = {
   'Consortium required': Network,
   'Fiscal sponsor': Handshake,
   'Run by': Building2,
+  'Funded before': Award,
   'Restoration approach': Sprout,
   Reporting: FileText,
   Status: CircleDot,

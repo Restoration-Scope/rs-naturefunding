@@ -18,7 +18,7 @@
   "amount": { "currency": "USD", "max": 20000 },
   "co_finance_required": null,
   "reporting": null,
-  "effort": { "steps": ["Online application"] },
+  "effort": { "steps": ["Online application", "Monthly rolling review"] },
   "eligibility": [
     {
       "rule": "Project supports sustainable fishing and/or marine protected areas",
@@ -33,6 +33,12 @@
     {
       "rule": "Maintaining affiliation with an academic institution or NGO throughout the grant project",
       "kind": "legal"
+    },
+    { "rule": "Apply through an organisation with public charity status.", "kind": "legal" },
+    { "rule": "The project is not a thesis project.", "kind": "project" },
+    {
+      "rule": "The project has not previously been approved for ROC funding.",
+      "kind": "track_record"
     }
   ],
   "documents": [
@@ -40,6 +46,13 @@
     "Project timeline",
     "Proof of non-profit status"
   ],
+  "past_grants": {
+    "examples": [
+      { "name": "Los Cabos Coastkeeper" },
+      { "name": "Sea Shepherd Legal", "country": "PE" },
+      { "name": "Chicago Zoological Society", "country": "PE" }
+    ]
+  },
   "calls": [
     {
       "id": "rolling",
@@ -52,7 +65,7 @@
         "status": {
           "source_url": "https://www.waittfoundation.org/roc-grants",
           "quote": "There are no deadlines for submitting an application.",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         }
       }
@@ -62,38 +75,44 @@
     "applicant_types": {
       "source_url": "https://www.waittfoundation.org/roc-grants",
       "quote": "Affiliation - Applicant must maintain affiliation with an academic institution or NGO for the duration of the grant project.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "geography": {
       "source_url": "https://www.waittfoundation.org/roc-grants",
       "quote": "Funding is currently restricted to projects in countries with Blue Prosperity Coalition partnerships.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "access": {
       "source_url": "https://www.waittfoundation.org/roc-grants",
       "quote": "Submit an application through our website by clicking the \"Apply Now\" button at the bottom of this page.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "window": {
       "source_url": "https://www.waittfoundation.org/roc-grants",
       "quote": "Proposals are reviewed monthly on a rolling basis, although some applications may take additional time to evaluate.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "amount": {
       "source_url": "https://www.waittfoundation.org/roc-grants-faq",
       "quote": "We will review proposals for grants up to $20,000.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "Submit an application through our website by clicking the \"Apply Now\" button at the bottom of this page.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.waittfoundation.org/roc-grants",
+        "quote": "Proposals are reviewed monthly on a rolling basis, although some applications may take additional time to evaluate.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -101,31 +120,49 @@
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "Project must support sustainable fishing and/or Marine Protected Areas.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "Funds cannot be used for event sponsorships.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "Project Duration - 6 months",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "Applicant must possess commensurate level of experience and expertise with respect to the proposed project.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "Applicant must maintain affiliation with an academic institution or NGO for the duration of the grant project.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.waittfoundation.org/roc-grants-faq",
+        "quote": "The ROC Grants program only provides grants to applicants that have a public charity status.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.waittfoundation.org/roc-grants-faq",
+        "quote": "No. We do not provide grants in support of thesis projects.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.waittfoundation.org/roc-grants-faq",
+        "quote": "No. We do not provide funding in support of previously approved grants and cannot provide continuous funding for any projects.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -133,22 +170,48 @@
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "a budget for how grant funds would be used",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "project timeline",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.waittfoundation.org/roc-grants",
         "quote": "proof of non-profit status as part of your application",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      }
+    ],
+    "past_grants": [
+      {
+        "source_url": "https://www.waittfoundation.org/projects",
+        "quote": "ROC GRANTS PROJECTS SPOTLIGHT",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.waittfoundation.org/projects",
+        "quote": "Los Cabos Coastkeeper: Flora and Fauna Protection Area Los Cabos Coastkeeper worked to complete a management plan for a Marine Protected Area.",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.waittfoundation.org/projects",
+        "quote": "Sea Shepherd Legal: Fighting Against IUU Fishing in Peru This project will enhance the capacity of Peru to address rampant illegal, unreported and unregulated fishing.",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.waittfoundation.org/projects",
+        "quote": "Chicago Zoological Society: Assessment of Fur Seals and Sea Lions The Chicago Zoological Society will develop new community engagement initiatives centered around the Punta San Juan marine reserve in Peru.",
+        "checked_at": "2026-12-04",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-25"
+  "checked_at": "2026-12-04"
 }

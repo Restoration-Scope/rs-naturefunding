@@ -18,10 +18,7 @@
   "eligibility": [
     { "rule": "Have a Danish CVR number or CPR number", "kind": "legal" },
     { "rule": "Apply for a project that has not started or ended", "kind": "project" },
-    {
-      "rule": "Submit a new project when applying again after previous support",
-      "kind": "track_record"
-    },
+    { "rule": "If previously funded, apply for a new project", "kind": "project" },
     {
       "rule": "No overhead, though reasonable running and admin support is allowed",
       "kind": "project"
@@ -30,9 +27,13 @@
       "rule": "Do not request study stays, study trips or congress participation",
       "kind": "project"
     },
-    { "rule": "Do not apply on grounds of poor health or poor finances", "kind": "other" }
+    { "rule": "Do not apply on grounds of poor health or poor finances", "kind": "other" },
+    {
+      "rule": "Project is outside the excluded areas of humanitarian and social work, hunting, opera and youth cultural capital",
+      "kind": "project"
+    }
   ],
-  "after_award": { "reports": "final" },
+  "after_award": { "reports": "final", "audit": true },
   "documents": ["Budget"],
   "calls": [
     {
@@ -46,7 +47,7 @@
         "status": {
           "source_url": "https://www.15junifonden.dk/ansøg",
           "quote": "Vi behandler løbende ansøgninger",
-          "checked_at": "2026-11-25",
+          "checked_at": "2026-12-06",
           "method": "page"
         }
       }
@@ -56,32 +57,32 @@
     "applicant_types": {
       "source_url": "https://www.15junifonden.dk/ansøg",
       "quote": "Alle organisationer, foreninger, virksomheder og lignende, som har et dansk CVR-nummer og dermed er registreret i Danmark. Desuden kan alle med dansk CPR-nummer søge.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "geography": {
       "source_url": "https://www.15junifonden.dk/vistoetter/natur-jagt",
       "quote": "Vi arbejder for mere og bedre natur i Danmark",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "access": {
       "source_url": "https://www.15junifonden.dk/ansøg",
       "quote": "Alle ansøgninger skal indsendes via vores digitale ansøgningssystem GrantOne.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "window": {
       "source_url": "https://www.15junifonden.dk/ansøg",
       "quote": "Er der en ansøgningsfrist? + Nej.",
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Alle ansøgninger skal indsendes via vores digitale ansøgningssystem GrantOne.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -89,37 +90,43 @@
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Alle organisationer, foreninger, virksomheder og lignende, som har et dansk CVR-nummer og dermed er registreret i Danmark. Desuden kan alle med dansk CPR-nummer søge.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Kan man søge penge til igangværende eller afsluttede projekter? + Nej.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Ja, så længe det er inden for Fondens støtteområder, og det drejer sig om et nyt projekt.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "15. Juni Fonden giver ikke tilskud til overhead, men anerkender behovet for en rimelig drifts- og administrationsstøtte.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Fonden støtter ikke studieophold, studierejser og kongresdeltagelse.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       },
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Fonden støtter ikke ansøgninger begrundet i dårligt helbred eller dårlig økonomi.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.15junifonden.dk/ansøg",
+        "quote": "Der kan ikke ansøges inden for: Humanitær og social, jagt, opera, kulturel kapital hos børn og unge.",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -127,7 +134,13 @@
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Når projektet er afsluttet, skal der indsendes en slutrapport og et projektregnskab.",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.15junifonden.dk/ansøg",
+        "quote": "Regnskabet skal være ledsaget af en revisorerklæring (gælder ikke institutioner, der er underlagt Rigsrevisionen).",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ],
@@ -135,10 +148,10 @@
       {
         "source_url": "https://www.15junifonden.dk/ansøg",
         "quote": "Budget er obligatorisk",
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-06",
         "method": "page"
       }
     ]
   },
-  "checked_at": "2026-11-25"
+  "checked_at": "2026-12-06"
 }
