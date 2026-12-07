@@ -4,7 +4,7 @@
 import type { Call, Evidence, Programme } from '../data/schema'
 import { AGING_DAYS, HIDDEN_DAYS, buildDate, listingFor, openPartners, programmeById, programmes, sortListings, stats, type Listing } from './data'
 import { effortWords } from './effort-tip'
-import { amountText, effortSignals, effortText, hasEffort, poolText, geographyFull, geographyText, joinAnd, longDate, nameWithFunder } from './format'
+import { amountText, effortSignals, effortText, hasEffort, poolText, geographyFull, geographyText, joinAnd, longDate, nameWithFunder, pastGrantsNote, pastGrantsText } from './format'
 import { accessHelp, accessLabels, applicantLabels, approachLabels, fiscalSponsorLabels } from './labels'
 import { RS_DESCRIPTOR, RS_URL, SITE_NAME, absolute, funderCorrectionUrl, reportProblemUrl } from './site'
 import { countryName, regionLabels, type Region } from './geo'
@@ -31,6 +31,7 @@ export const factIds = {
   effort: 'effort',
   eligibility: 'eligibility',
   documents: 'documents',
+  past_grants: 'past_grants',
 } as const
 export const callId = (c: Pick<Call, 'id'>) => `call-${c.id}`
 export const callFactId = (c: Pick<Call, 'id'>, field: 'status' | 'opens' | 'deadline' | 'recurring' | 'countries') => `call-${c.id}-${field}`
@@ -175,6 +176,7 @@ export function programmeMarkdown(p: Programme): string {
       : []),
     ...(p.access === 'direct' && p.after_award ? [quoteLines(`${n}, after the award`, effortSignals(p)[3]!.why, p.evidence.after_award, 'after-award', p)] : []),
     ...(p.co_finance ? [quoteLines(`${n}, co-funding share`, effortSignals(p)[2]!.why, p.evidence.co_finance, factIds.co_finance_required, p)] : []),
+    ...(p.past_grants ? [quoteLines(`${n}, funded before (past grants, not a rule)`, [pastGrantsText(p.past_grants), pastGrantsNote(p.past_grants)].filter(Boolean).join('. ').replace(/\.\./g, '.'), p.evidence.past_grants, factIds.past_grants, p)] : []),
     ...(p.access === 'direct' && p.documents ? [quoteLines(`${n}, documents to have ready`, p.documents.join('; '), p.evidence.documents, factIds.documents, p)] : []),
   ]
   out.push(facts.join('\n\n'))

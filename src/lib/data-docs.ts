@@ -33,6 +33,7 @@ export const fieldDocs = {
     after_award: 'What a grantee must do after the award, each key only when stated: how often it reports, an audit, site visits, required training or events.',
     requirements_checked: 'The day the funder’s pages were read for eligibility, documents, steps, co-funding share and after-award duties. Missing means not read for these yet: an absent fact is then unknown, not “none”.',
     odds: 'How many applications the funder says it funded, out of how many, and for which round. Missing when the funder doesn’t publish it.',
+    past_grants: 'Who the funder says this programme funded before, from its own list: the period, the count when stated, and up to three organisations (name, country). evidence.past_grants[0] is the list; one quote per example follows. A record of past rounds, never a rule. Missing when we haven’t found a list.',
     calls: 'The rounds of applications we found. Intermediary and invitation-only programmes list none.',
     evidence: 'For each stated programme-level fact, where it was read: the field name maps to an evidence object.',
     checked_at: 'The oldest evidence date: every fact in this programme was read on or after this day (YYYY-MM-DD).',
