@@ -5,16 +5,20 @@
     "name": "Fonds d'action québécois pour le développement durable (FAQDD)",
     "url": "https://faqdd.qc.ca/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Fonds d'action québécois pour le développement durable (FAQDD)",
+    "url": "https://faqdd.qc.ca"
+  },
   "parent": null,
   "url": "https://faqdd.qc.ca/programmes/psree/",
   "summary": "Quebec programme funded by the Fonds bleu that backs projects to protect and restore water environments and aquatic ecosystems, tied to regional water master plans. Each project must include fieldwork; non-profits can lead and get up to 75% of eligible costs.",
   "approaches": ["freshwater"],
-  "applicant_types": ["ngo", "government", "company", "research_institution"],
+  "applicant_types": ["company", "government", "research_institution"],
   "geography": { "scope": "countries", "countries": ["CA"], "label": "Quebec" },
   "access": "direct",
   "window": "fixed",
   "amount": { "currency": "CAD", "max": 250000 },
+  "pool": { "currency": "CAD", "value": 3000000, "period": "round" },
   "co_finance_required": true,
   "reporting": null,
   "effort": {
@@ -86,20 +90,27 @@
         },
         "opens": {
           "source_url": "https://faqdd.qc.ca/programmes/psree/",
-          "quote": "Le 6e appel de projets se déroule du 8 juin au 30 juillet 2026, à 17h",
-          "checked_at": "2026-11-20",
+          "quote": "Le 6 e appel de projets se déroule du 8 juin au 30 juillet 2026, à 17h",
+          "checked_at": "2026-12-07",
           "method": "page"
         },
         "deadline": {
           "source_url": "https://faqdd.qc.ca/programmes/psree/",
-          "quote": "Le 6e appel de projets se déroule du 8 juin au 30 juillet 2026, à 17h",
-          "checked_at": "2026-11-20",
+          "quote": "Le 6 e appel de projets se déroule du 8 juin au 30 juillet 2026, à 17h",
+          "checked_at": "2026-12-07",
           "method": "page"
         }
-      }
+      },
+      "note": "Il n'est plus possible de déposer une demande d'aide financière. L'enveloppe est maintenant écoulée."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://faqdd.qc.ca/programmes/psree/",
+      "quote": "Coordonné par le FAQDD, le Programme de soutien régional aux enjeux de l'eau est financé par le Fonds bleu",
+      "checked_at": "2026-12-07",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://faqdd.qc.ca/programmes/psree/",
       "quote": "Tous les organismes privés et publics, y compris les entités municipales, d'enseignement, de recherche et de santé",
@@ -120,14 +131,8 @@
     },
     "window": {
       "source_url": "https://faqdd.qc.ca/programmes/psree/",
-      "quote": "Le 6e appel de projets se déroule du 8 juin au 30 juillet 2026, à 17h",
-      "checked_at": "2026-11-20",
-      "method": "page"
-    },
-    "co_finance_required": {
-      "source_url": "https://faqdd.qc.ca/wp-content/uploads/2026/06/psree-guidededepotdeprojet.pdf",
-      "quote": "La part des dépenses non couverte par l'aide financière devra être assumée par le demandeur et ses partenaires, sous forme de contributions en espèces et/ou en nature.",
-      "checked_at": "2026-12-05",
+      "quote": "Le 6 e appel de projets se déroule du 8 juin au 30 juillet 2026, à 17h",
+      "checked_at": "2026-12-07",
       "method": "page"
     },
     "amount": {
@@ -140,6 +145,12 @@
       "source_url": "https://faqdd.qc.ca/programmes/psree/",
       "quote": "Une enveloppe de 3 M$ pour appuyer la réalisation d'actions en lien avec les problématiques prioritaires des bassins versants.",
       "checked_at": "2026-12-07",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://faqdd.qc.ca/wp-content/uploads/2026/06/psree-guidededepotdeprojet.pdf",
+      "quote": "La part des dépenses non couverte par l'aide financière devra être assumée par le demandeur et ses partenaires, sous forme de contributions en espèces et/ou en nature.",
+      "checked_at": "2026-12-05",
       "method": "page"
     },
     "effort": [
@@ -253,6 +264,5 @@
       }
     ]
   },
-  "checked_at": "2026-11-20",
-  "pool": { "currency": "CAD", "value": 3000000, "period": "round" }
+  "checked_at": "2026-12-05"
 }
