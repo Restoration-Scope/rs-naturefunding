@@ -11,7 +11,7 @@
   "geography": { "scope": "countries", "countries": ["PE"] },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "USD", "min": 25000, "max": 50000, "typical": true },
   "co_finance_required": true,
   "reporting": null,
   "effort": {
@@ -134,6 +134,12 @@
     "window": {
       "source_url": "https://www.ppdperu.org/convocatoria-gef8-2026-c3/",
       "quote": "Fecha de Fin 07/09/2026",
+      "checked_at": "2026-12-07",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.ppdperu.org/convocatoria-gef8-2026-c3/",
+      "quote": "PPD podrá otorgar hasta US$500,000 en proyectos de US$50,000 o US$25,000 cada uno, distribuidos en ambos paisajes.",
       "checked_at": "2026-12-07",
       "method": "page"
     },
