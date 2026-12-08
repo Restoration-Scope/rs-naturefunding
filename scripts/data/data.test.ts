@@ -1,9 +1,10 @@
 import { describe, expect, test } from 'bun:test'
-import { mkdtempSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { programme, statesDate, statesYear, type Programme } from '../../src/data/schema'
-import { checkData } from '../../src/data/load'
+import { checkData, evidenceOf } from '../../src/data/load'
+import { saveBrowserRead } from '../requirements/browser-reads'
 import { checkSponsors, sponsor, sponsorEvidence } from '../../src/data/sponsors'
 import { comparable, quoteOnPage } from '../../src/data/text'
 import { fetchPage, htmlToText } from './page-text'
@@ -558,6 +559,33 @@ describe('quote matching', () => {
       expect(error?.message).toBe('HTTP 202 empty response')
     } finally {
       globalThis.fetch = originalFetch
+    }
+  })
+
+  test('verify-quotes counts a bot-challenge page as inconclusive and checks the browser copy instead', async () => {
+    const challenge = '<html><body>Please wait while your request is being verified...</body></html>'
+    const server = Bun.serve({ port: 0, fetch: () => new Response(challenge, { status: 202, headers: { 'content-type': 'text/html' } }) })
+    const local = `http://localhost:${server.port}/call`
+    const root = mkdtempSync(join(tmpdir(), 'verify-challenge-'))
+    mkdirSync(join(root, 'programmes'))
+    writeFileSync(join(root, 'programmes', 'example-fund.json'), JSON.stringify(fixture()).replaceAll(URL, local))
+    const verify = async () => {
+      const run = Bun.spawn(['bun', join(import.meta.dir, 'verify-quotes.ts'), '--dir', join(root, 'programmes'), '--fresh'], { cwd: root, stdout: 'pipe', stderr: 'pipe' })
+      const [code, err] = await Promise.all([run.exited, new Response(run.stderr).text()])
+      return { code, err }
+    }
+    try {
+      const blocked = await verify()
+      expect(blocked.code).toBe(1)
+      expect(blocked.err).toContain('INCONCLUSIVE')
+      expect(blocked.err).toContain('bot challenge page')
+      expect(blocked.err).not.toContain('quote not on page')
+
+      const quotes = evidenceOf(fixture()).map((e) => `<p>${e.quote}</p>`).join('')
+      saveBrowserRead(join(root, '.cache', 'requirements', 'browser'), local, new TextEncoder().encode(`<html><body>${quotes}</body></html>`))
+      expect(await verify()).toEqual({ code: 0, err: '' })
+    } finally {
+      server.stop(true)
     }
   })
 

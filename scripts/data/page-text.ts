@@ -47,6 +47,11 @@ export function decodeEntities(s: string): string {
 
 export { comparable, normalise, quoteOnPage } from '../../src/data/text'
 
+const CHALLENGE = /<title>\s*(just a moment\.\.\.|attention required! \| cloudflare|access denied|are you a robot)|enable javascript and cookies to continue|cf-chl-|incapsula incident id|_incapsula_resource|request unsuccessful\. incapsula|please wait while your request is being verified|\/\.well-known\/sgcaptcha/i
+
+/** A bot-challenge page stands in for the real one; a real page is rarely this small, so long pages that mention one are read. */
+export const isChallengePage = (html: string) => html.length < 30_000 && CHALLENGE.test(html)
+
 const closesToken = /[\p{L}\p{N}%)]/u
 const opensToken = /[\p{L}\p{N}(]/u
 const needsSeparator = (before: string | undefined, after: string | undefined) =>
@@ -122,11 +127,13 @@ export async function fetchPage(url: string, opts: { selector?: string | null; f
   if (meta.status === 202 && bytes.length === 0) throw new Error('HTTP 202 empty response')
   // PDFs with OCR on image pages, and office files, read exactly as the gather and the refresh read them.
   const office = meta.contentType === 'application/pdf' ? null : officeText(new Uint8Array(bytes))
+  const html = meta.contentType === 'application/pdf' || office ? null : bytes.toString('utf8')
+  if (html !== null && isChallengePage(html)) throw new Error(`blocked: HTTP ${meta.status} bot challenge page`)
   const text = meta.contentType === 'application/pdf'
     ? normalise(readPdf(new Uint8Array(bytes)).pages.join('\n'))
     : office
       ? normalise(office.text)
-      : await htmlToText(bytes.toString('utf8'), opts.selector ?? null)
+      : await htmlToText(html!, opts.selector ?? null)
   if (!text && meta.status === 202) throw new Error('HTTP 202 empty response')
   return { url, status: meta.status, contentType: meta.contentType, text, fetchedAt: meta.fetchedAt }
 }
