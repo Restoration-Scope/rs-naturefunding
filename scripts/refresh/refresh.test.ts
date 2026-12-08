@@ -249,6 +249,24 @@ describe('blocked fetch', () => {
     expect(classifyResponse(404, '')?.kind).toBe('http')
     expect(classifyResponse(200, '<html><body>Request unsuccessful. Incapsula incident ID: 123</body></html>')?.kind).toBe('blocked')
     expect(classifyResponse(200, '<form>protected by reCAPTCHA</form>')).toBeNull()
+    expect(classifyResponse(202, '<html><body>Please wait while your request is being verified...</body></html>')?.kind).toBe('blocked')
+  })
+  test('a "request is being verified" page is read as blocked, not as a changed page', async () => {
+    const server = Bun.serve({
+      port: 0,
+      fetch(req) {
+        if (new URL(req.url).pathname === '/robots.txt') return new Response('', { status: 404 })
+        return new Response(
+          '<!DOCTYPE html><html><head><script src="/.well-known/sgcaptcha/?r=%2Fgrants"></script></head><body>Please wait while your request is being verified...</body></html>',
+          { status: 202, headers: { 'content-type': 'text/html' } },
+        )
+      },
+    })
+    try {
+      expect(await fetchRaw(`http://localhost:${server.port}/grants`, [1, 1])).toMatchObject({ ok: false, kind: 'blocked' })
+    } finally {
+      server.stop(true)
+    }
   })
   test('dropped connections, timeouts and 5xx are transient; blocks, robots and 404 are not', () => {
     expect(isTransient({ kind: 'network', message: 'ECONNRESET' })).toBe(true)

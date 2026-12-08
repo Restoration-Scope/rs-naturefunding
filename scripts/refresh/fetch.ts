@@ -5,7 +5,7 @@
  */
 import { createHash } from 'node:crypto'
 import { officeText } from '../data/convert'
-import { htmlToText, normalise } from '../data/page-text'
+import { htmlToText, isChallengePage, normalise } from '../data/page-text'
 import { readPdf, withoutOcr } from '../data/pdf'
 import { fetchCompletingChain } from '../data/tls-chain'
 
@@ -25,11 +25,9 @@ export type Fetched =
 /** The page's hash, over its text layer: OCR text is left out, so the tesseract a run has never reads as a change. */
 export const hashText = (text: string) => `sha256:${createHash('sha256').update(normalise(withoutOcr(text))).digest('hex')}`
 
-const CHALLENGE = /<title>\s*(just a moment\.\.\.|attention required! \| cloudflare|access denied|are you a robot)|enable javascript and cookies to continue|cf-chl-|incapsula incident id|_incapsula_resource|request unsuccessful\. incapsula/i
-
 /** A failed response or a bot-challenge page, or null when the page can be read. */
 export function classifyResponse(status: number, body: string): { kind: FailureKind; message: string } | null {
-  const challenge = body.length < 30_000 && CHALLENGE.test(body)
+  const challenge = isChallengePage(body)
   if ([401, 403, 429, 451].includes(status)) return { kind: 'blocked', message: `HTTP ${status}` }
   if (status === 503 && challenge) return { kind: 'blocked', message: 'HTTP 503 bot challenge' }
   if (status >= 400) return { kind: 'http', message: `HTTP ${status}` }
