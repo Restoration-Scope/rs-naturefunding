@@ -10,8 +10,8 @@
   "url": "https://www.z-u-g.org/1000-moore/",
   "summary": "German federal grants for rewetting and restoring small, non-farmed peatlands of conservation value, 5 to 200 hectares per project. The next funding window runs from 1 March to 31 May 2027.",
   "approaches": ["peatlands", "wetlands"],
-  "applicant_types": null,
-  "geography": null,
+  "applicant_types": ["individual", "company", "government", "community_group"],
+  "geography": { "scope": "countries", "countries": ["DE"] },
   "access": "direct",
   "window": "fixed",
   "amount": { "currency": "EUR", "max": 600000 },
@@ -95,6 +95,18 @@
     }
   ],
   "evidence": {
+    "applicant_types": {
+      "source_url": "https://www.z-u-g.org/1000-moore/foerderrichtlinie-1000-moore/",
+      "quote": "Antragsberechtigt sind natürliche und juristische Personen des privaten oder öffentlichen Rechts sowie Personenvereinigungen (wie zum Beispiel Privateigentümer*innen, Kommunen, Verbände, Vereine, Stiftungen und Unternehmen).",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
+    "geography": {
+      "source_url": "https://www.z-u-g.org/1000-moore/foerderrichtlinie-1000-moore/",
+      "quote": "Die Vorhaben müssen grundsätzlich in der Bundesrepublik Deutschland durchgeführt werden.",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
     "access": {
       "source_url": "https://www.z-u-g.org/1000-moore/",
       "quote": "Vom 1. März bis einschließlich 31. Mai 2027 können wieder Förderanträge eingereicht werden.",
@@ -104,6 +116,12 @@
     "window": {
       "source_url": "https://www.z-u-g.org/1000-moore/",
       "quote": "Vom 1. März bis einschließlich 31. Mai 2027 können wieder Förderanträge eingereicht werden.",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.z-u-g.org/1000-moore/foerderrichtlinie-1000-moore/",
+      "quote": "Die maximale Fördersumme für Projekte in den Förderschwerpunkten 2.1 und 2.2 beträgt 600.000 Euro pro Antrag.",
       "checked_at": "2026-12-09",
       "method": "page"
     },
@@ -252,13 +270,7 @@
         "checked_at": "2026-11-26",
         "method": "page"
       }
-    ],
-    "amount": {
-      "source_url": "https://www.z-u-g.org/1000-moore/foerderrichtlinie-1000-moore/",
-      "quote": "Die maximale Fördersumme für Projekte in den Förderschwerpunkten 2.1 und 2.2 beträgt 600.000 Euro pro Antrag.",
-      "checked_at": "2026-12-09",
-      "method": "page"
-    }
+    ]
   },
   "checked_at": "2026-11-26"
 }
