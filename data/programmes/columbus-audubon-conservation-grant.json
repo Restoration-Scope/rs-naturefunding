@@ -2,7 +2,7 @@
   "id": "columbus-audubon-conservation-grant",
   "name": "Conservation Grant",
   "funder": { "name": "Columbus Audubon", "url": "https://columbusaudubon.org/" },
-  "administered_by": null,
+  "administered_by": { "name": "Columbus Audubon", "url": "https://columbusaudubon.org" },
   "parent": null,
   "url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
   "summary": "Annual conservation grants for projects supporting Ohio's native bird species, including habitat management, habitat protection and scientific research. The programme prefers central Ohio projects with outreach components.",
@@ -14,60 +14,79 @@
   "amount": {
     "currency": "USD",
     "max": 5000,
-    "note": "Up to USD 5,000 for 501(c)(3) nonprofits and educational institutions; up to USD 2,500 for businesses, clubs, other organizations and individuals."
+    "note": "Up to $5000 for 501(c)(3) nonprofits and educational institutions; up to $2500 for businesses, clubs, other organizations and individuals."
   },
   "co_finance_required": null,
   "reporting": null,
   "calls": [
     {
       "id": "next-round",
-      "label": "Next round",
+      "label": "2027 Grant Round",
       "url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
-      "status": "upcoming",
+      "status": "open",
       "opens": null,
-      "deadline": null,
-      "expected": "fall 2026",
+      "deadline": { "date": "2026-12-18", "text": "December 18, 2026" },
       "evidence": {
         "status": {
           "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
-          "quote": "Our conservation grant application is available annually and will open again in the fall of 2026.",
-          "checked_at": "2026-12-07",
-          "method": "human"
+          "quote": "Grant proposals are now being accepted for 2027 projects.",
+          "checked_at": "2026-12-09",
+          "method": "page"
+        },
+        "deadline": {
+          "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
+          "quote": "The deadline to submit is December 18, 2026.",
+          "checked_at": "2026-12-09",
+          "method": "page"
+        },
+        "recurring": {
+          "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
+          "quote": "Columbus Audubon accepts a new round of competitive grant applications every fall.",
+          "checked_at": "2026-12-09",
+          "method": "page"
         }
-      }
+      },
+      "recurring": "every fall",
+      "note": "Preference will be given to projects that occur within central Ohio, have an outreach component, and support National Audubon Society's Bird-Friendly Communities initiative."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
+      "quote": "Columbus Audubon offers a Conservation Grant program to support the conservation of Ohio's native bird species.",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
       "quote": "Eligible applicants include 501(c)(3) non-profit organizations, businesses, clubs and organizations not registered as 501(c)(3), educational institutions, and individuals.",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-09",
       "method": "human"
     },
     "geography": {
       "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
       "quote": "The purpose of these grants is to support the conservation of Ohio's native bird species through habitat management efforts, habitat protection (through easements or acquisition) and scientific research.",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-09",
       "method": "human"
     },
     "access": {
       "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
       "quote": "Columbus Audubon accepts a new round of competitive grant applications every fall. Those wishing to apply for a grant need to fill out a grant application.",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-09",
       "method": "human"
     },
     "window": {
       "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
       "quote": "Columbus Audubon accepts a new round of competitive grant applications every fall.",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-09",
       "method": "human"
     },
     "amount": {
       "source_url": "https://columbusaudubon.org/conservation-pages/conservation-grants/",
       "quote": "Grant requests can be made for up to $5000 for 501(c)(3)non-profit organizations and educational institutions, and up to $2500 for businesses, clubs and organizations not registered as 501(c)(3), and individuals.",
-      "checked_at": "2026-12-07",
-      "method": "human"
+      "checked_at": "2026-12-09",
+      "method": "page"
     }
   },
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-09"
 }
