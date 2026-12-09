@@ -18,8 +18,8 @@
   "access": "direct",
   "window": "fixed",
   "amount": { "currency": "EUR", "max": 30000 },
-  "co_finance_required": null,
-  "reporting": null,
+  "co_finance_required": false,
+  "reporting": "Applicants must submit an interim report and financial statement at the halfway point and a final report and financial statement at project completion to receive the remaining payments.",
   "effort": {
     "steps": [
       "Short application form",
@@ -109,6 +109,18 @@
     "amount": {
       "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/who-can-apply/",
       "quote": "Non-profit organisations can apply to EOCA for grants of up to €30,000",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/frequently-asked-questions/",
+      "quote": "The total project budget may be higher if there are other sources of funding.",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/frequently-asked-questions/",
+      "quote": "Yes, this is a requirement of all projects EOCA supports. EOCA typically funds projects in three stages: 50% first payment, 30% approximately half way through and only after an interim report and financial statement has been submitted and accepted, and the final 20% after project completion and acceptance of the final report and financial statement.",
       "checked_at": "2026-12-09",
       "method": "page"
     },
