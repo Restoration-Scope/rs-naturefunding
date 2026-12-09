@@ -2,7 +2,7 @@
   "id": "california-tahoe-conservancy-grants",
   "name": "California Tahoe Conservancy Grants",
   "funder": { "name": "California Tahoe Conservancy", "url": "https://tahoe.ca.gov/" },
-  "administered_by": null,
+  "administered_by": { "name": "California Tahoe Conservancy", "url": "https://tahoe.ca.gov" },
   "parent": null,
   "url": "https://tahoe.ca.gov/grants/",
   "summary": "Rolling state grants for land acquisition, planning, implementation and monitoring that protect and restore natural lands in the California side of the Lake Tahoe Basin. Applicants submit a short pre-application, then a full application if invited.",
@@ -16,8 +16,8 @@
   "access": "direct",
   "window": "rolling",
   "amount": { "currency": "USD", "min": 50000, "max": 5000000, "typical": true },
-  "co_finance_required": null,
-  "reporting": null,
+  "co_finance_required": false,
+  "reporting": "grantees are required to submit regular progress reports and invoices on an active grant per the schedule specified in the grant agreement",
   "effort": {
     "steps": [
       "Short pre-application",
@@ -55,6 +55,7 @@
       "kind": "project"
     }
   ],
+  "after_award": { "reports": "unspecified" },
   "calls": [
     {
       "id": "rolling",
@@ -74,6 +75,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://tahoe.ca.gov/grant-guidelines/",
+      "quote": "The California Tahoe Conservancy (Conservancy) is a state agency that leads California's efforts to restore and enhance the extraordinary natural and recreational resources of the Lake Tahoe Basin (Basin).",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://tahoe.ca.gov/grants/",
       "quote": "Local public agencies including cities, counties, special districts, and joint powers authorities; state agencies; federal agencies; and the Tahoe Transportation District. Federally recognized Native American tribes. Nonprofit organizations registered to do business in California",
@@ -101,6 +108,18 @@
     "amount": {
       "source_url": "https://tahoe.ca.gov/grants/",
       "quote": "Historically, Conservancy grant awards range between $50,000 and $5 million, with an average of $450,000.",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://tahoe.ca.gov/grant-guidelines/",
+      "quote": "The Conservancy encourages applicants to provide match but does not require it on a project basis.",
+      "checked_at": "2026-12-09",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://tahoe.ca.gov/grant-guidelines/",
+      "quote": "grantees are required to submit regular progress reports and invoices on an active grant per the schedule specified in the grant agreement.",
       "checked_at": "2026-12-09",
       "method": "page"
     },
@@ -201,6 +220,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-09",
-  "after_award": { "reports": "unspecified" }
+  "checked_at": "2026-12-09"
 }
