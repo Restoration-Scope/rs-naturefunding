@@ -2,7 +2,10 @@
   "id": "future-woodlands-urban-forestry-challenge-fund",
   "name": "Urban Forestry Challenge Fund",
   "funder": { "name": "Future Woodlands Scotland", "url": "https://futurewoodlands.org.uk/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Future Woodlands Scotland",
+    "url": "https://futurewoodlands.org.uk"
+  },
   "parent": null,
   "url": "https://futurewoodlands.org.uk/urban-forestry/",
   "summary": "Grants of GBP 2,000 to 100,000 for urban tree planting, urban woodland creation and greening projects in Scotland, run by community groups, charities and local authorities. The next round is expected in early 2027.",
@@ -10,9 +13,14 @@
   "applicant_types": ["community_group", "ngo", "government", "social_enterprise"],
   "geography": { "scope": "countries", "countries": ["GB"], "label": "Urban areas in Scotland" },
   "access": "direct",
-  "window": "unspecified",
-  "amount": { "currency": "GBP", "min": 2000, "max": 100000 },
-  "co_finance_required": null,
+  "window": "fixed",
+  "amount": {
+    "currency": "GBP",
+    "min": 2000,
+    "max": 100000,
+    "note": "Overhead costs are capped at 15%."
+  },
+  "co_finance_required": false,
   "reporting": null,
   "eligibility": [{ "rule": "Project runs for no more than three years", "kind": "project" }],
   "past_grants": {
@@ -31,7 +39,6 @@
       "status": "upcoming",
       "opens": null,
       "deadline": null,
-      "expected": "early 2027",
       "evidence": {
         "status": {
           "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
@@ -39,10 +46,40 @@
           "checked_at": "2026-12-10",
           "method": "page"
         }
-      }
+      },
+      "expected": "early 2027"
+    },
+    {
+      "id": "2025",
+      "label": "2025 round",
+      "url": "https://futurewoodlands.org.uk/urban-forestry/",
+      "status": "closed",
+      "opens": "2025-11-24",
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+          "quote": "The Urban Forestry Challenge Fund opened on 24 November 2025.",
+          "checked_at": "2026-12-10",
+          "method": "page"
+        },
+        "opens": {
+          "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+          "quote": "The Urban Forestry Challenge Fund opened on 24 November 2025.",
+          "checked_at": "2026-12-10",
+          "method": "page"
+        }
+      },
+      "note": "Projects can run for up to three years."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+      "quote": "Future Woodlands Scotland is a charity governed by a Board of Trustees.",
+      "checked_at": "2026-12-10",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
       "quote": "Community groups and development trusts State-funded schools and education providers Local authorities Registered charities and community interest companies",
@@ -61,9 +98,21 @@
       "checked_at": "2026-12-10",
       "method": "page"
     },
+    "window": {
+      "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+      "quote": "Applications reopen in early 2027.",
+      "checked_at": "2026-12-10",
+      "method": "page"
+    },
     "amount": {
       "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
       "quote": "Small projects: £2,000 to £20,000 for local tree planting or green space improvements Larger projects: £20,000 to £100,000 for more ambitious urban forestry or woodland projects",
+      "checked_at": "2026-12-10",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://futurewoodlands.org.uk/urban-forestry/",
+      "quote": "We will consider funding up to 100% of your project costs for small projects but encourage you to include match funding or in-kind contributions where possible.",
       "checked_at": "2026-12-10",
       "method": "page"
     },
