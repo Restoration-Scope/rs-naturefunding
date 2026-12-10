@@ -11,12 +11,16 @@
   "summary": "Annual competitive grants for restoring, enhancing or protecting salmon and steelhead habitat in coastal California watersheds. Nonprofits, Tribes and public agencies can apply; the programme also covers environmental permitting for funded projects.",
   "approaches": ["freshwater", "species_conservation"],
   "applicant_types": ["ngo", "government", "indigenous_organization"],
-  "geography": { "scope": "countries", "countries": ["US"], "label": "Coastal California" },
+  "geography": { "scope": "countries", "countries": ["US"], "label": "California" },
   "access": "direct",
   "window": "fixed",
   "amount": null,
   "co_finance_required": false,
   "reporting": null,
+  "effort": {
+    "steps": ["Concept proposal (required for requests over $2M)", "Full application"],
+    "due": ["2026-03-02", "2026-06-04"]
+  },
   "eligibility": [
     { "rule": "Project is not required for, or used as, regulatory mitigation", "kind": "project" },
     { "rule": "Project is not under enforcement action by a regulatory agency", "kind": "project" }
@@ -75,6 +79,26 @@
       "checked_at": "2026-12-06",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239603&inline",
+        "quote": "Proposals requesting more than $2,000,000 are required to submit a concept proposal to be eligible for funding under the full application.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239603&inline",
+        "quote": "Concept Proposal Phase Open: January 13 to March 2, 2026",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      },
+      {
+        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239603&inline",
+        "quote": "Full Application Phase Open: May 4 to June 4, 2026",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239603&inline",
@@ -110,31 +134,7 @@
         "checked_at": "2026-12-06",
         "method": "page"
       }
-    ],
-    "effort": [
-      {
-        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239603&inline",
-        "quote": "Proposals requesting more than $2,000,000 are required to submit a concept proposal to be eligible for funding under the full application.",
-        "checked_at": "2026-12-06",
-        "method": "page"
-      },
-      {
-        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239603&inline",
-        "quote": "Concept Proposal Phase Open: January 13 to March 2, 2026",
-        "checked_at": "2026-12-06",
-        "method": "page"
-      },
-      {
-        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239603&inline",
-        "quote": "Full Application Phase Open: May 4 to June 4, 2026",
-        "checked_at": "2026-12-06",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-11-09",
-  "effort": {
-    "steps": ["Concept proposal (required for requests over $2M)", "Full application"],
-    "due": ["2026-03-02", "2026-06-04"]
-  }
+  "checked_at": "2026-11-09"
 }
