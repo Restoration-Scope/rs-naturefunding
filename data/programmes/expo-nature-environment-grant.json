@@ -21,6 +21,12 @@
   },
   "co_finance_required": true,
   "reporting": null,
+  "effort": {
+    "steps": [
+      "Application form and attachments by email",
+      "Online presentation, if shortlisted (not for grants up to ¥250,000)"
+    ]
+  },
   "eligibility": [
     { "rule": "Be the implementing organisation for the proposed project", "kind": "project" },
     { "rule": "Operate without profit and carry out a public-interest project", "kind": "legal" },
@@ -40,6 +46,7 @@
       "kind": "project"
     }
   ],
+  "co_finance": { "min_share": 25 },
   "after_award": { "reports": "final" },
   "documents": [
     "Bylaws or governing rules",
@@ -120,6 +127,26 @@
       "checked_at": "2026-12-04",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
+        "quote": "提出書類にもとづく一次審査を行い、二次審査対象団体を選出します。",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
+        "quote": "オンラインにてプレゼンテーションによる二次審査を行い",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
+        "quote": "25万円以下の少額助成(調査研究、活動・行催事とも)は、プレゼンテーションによ る二次審査は行わず",
+        "checked_at": "2026-12-04",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://www.expo-cosmos.or.jp/main/zyosei/invitation_09.html",
@@ -170,6 +197,12 @@
         "method": "page"
       }
     ],
+    "co_finance": {
+      "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
+      "quote": "4 分の 1 は自己資金等の準備が必要です",
+      "checked_at": "2026-12-04",
+      "method": "page"
+    },
     "after_award": [
       {
         "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
@@ -197,40 +230,7 @@
         "checked_at": "2026-12-04",
         "method": "page"
       }
-    ],
-    "co_finance": {
-      "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
-      "quote": "4 分の 1 は自己資金等の準備が必要です",
-      "checked_at": "2026-12-04",
-      "method": "page"
-    },
-    "effort": [
-      {
-        "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
-        "quote": "提出書類にもとづく一次審査を行い、二次審査対象団体を選出します。",
-        "checked_at": "2026-12-04",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
-        "quote": "オンラインにてプレゼンテーションによる二次審査を行い",
-        "checked_at": "2026-12-04",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.expo-cosmos.or.jp/uploads/ouboyoukou-09.pdf",
-        "quote": "25万円以下の少額助成(調査研究、活動・行催事とも)は、プレゼンテーションによ る二次審査は行わず",
-        "checked_at": "2026-12-04",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-11-20",
-  "co_finance": { "min_share": 25 },
-  "effort": {
-    "steps": [
-      "Application form and attachments by email",
-      "Online presentation, if shortlisted (not for grants up to ¥250,000)"
-    ]
-  }
+  "checked_at": "2026-11-20"
 }
