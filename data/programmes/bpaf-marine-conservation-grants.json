@@ -5,7 +5,10 @@
     "name": "Bahamas Protected Areas Fund (BPAF)",
     "url": "https://bahamasprotected.com/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Bahamas Protected Areas Fund (BPAF)",
+    "url": "https://bahamasprotected.com"
+  },
   "parent": null,
   "url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
   "summary": "Grants of up to USD 50,000 from the Bahamas Protected Areas Fund, financed through the Bahamas marine debt conversion, for community marine protected areas, mangrove work, coastal resilience and blue economy projects. Concepts are invited in calls, then shortlisted for full proposals.",
@@ -14,9 +17,17 @@
   "geography": { "scope": "countries", "countries": ["BS"] },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "max": 50000 },
+  "amount": {
+    "currency": "USD",
+    "max": 50000,
+    "note": "Additional funding consideration will be given to special strategic projects."
+  },
   "co_finance_required": null,
   "reporting": "Periodic progress reports (narrative and financial) and final narrative and financial reports, with lessons learned and a financial audit or report for the whole project.",
+  "effort": {
+    "steps": ["Concept application in the online portal", "Full proposal, if invited"],
+    "due": ["2026-09-30", null]
+  },
   "eligibility": [
     {
       "rule": "Is an NGO/CBO registered 1+ year before Sept 2026, a local academic or research body, or a government agency",
@@ -31,6 +42,7 @@
       "kind": "project"
     }
   ],
+  "after_award": { "reports": "quarterly" },
   "documents": ["Letter of approval signed by senior management or the Chair/President"],
   "calls": [
     {
@@ -68,6 +80,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
+      "quote": "Bahamas Protected Areas Fund is pleased to announce a Call for Project Concepts for grants supporting marine conservation",
+      "checked_at": "2026-12-10",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
       "quote": "Legally registered NGOs or CBOs with the Registrar General Office and must have been registered for at least one year prior to September 2026. Local academic institutions and research organizations Government Agencies and departments",
@@ -104,6 +122,20 @@
       "checked_at": "2026-12-10",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
+        "quote": "Interested organizations should complete the concept application through the BPAF online portal no later than 11:59 pm EST on September 30th, 2026.",
+        "checked_at": "2026-12-10",
+        "method": "page"
+      },
+      {
+        "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
+        "quote": "Only applications that meet the basic criteria will be invited to submit a full proposal in Phase II.",
+        "checked_at": "2026-12-10",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
@@ -124,28 +156,6 @@
         "method": "page"
       }
     ],
-    "documents": [
-      {
-        "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
-        "quote": "All proposals must be signed by the most senior management of the organization or the Chair/President (letter of approval).",
-        "checked_at": "2026-12-10",
-        "method": "page"
-      }
-    ],
-    "effort": [
-      {
-        "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
-        "quote": "Interested organizations should complete the concept application through the BPAF online portal no later than 11:59 pm EST on September 30th, 2026.",
-        "checked_at": "2026-12-10",
-        "method": "page"
-      },
-      {
-        "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
-        "quote": "Only applications that meet the basic criteria will be invited to submit a full proposal in Phase II.",
-        "checked_at": "2026-12-10",
-        "method": "page"
-      }
-    ],
     "after_award": [
       {
         "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
@@ -159,12 +169,15 @@
         "checked_at": "2026-12-10",
         "method": "page"
       }
+    ],
+    "documents": [
+      {
+        "source_url": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
+        "quote": "All proposals must be signed by the most senior management of the organization or the Chair/President (letter of approval).",
+        "checked_at": "2026-12-10",
+        "method": "page"
+      }
     ]
   },
-  "checked_at": "2026-12-10",
-  "effort": {
-    "steps": ["Concept application in the online portal", "Full proposal, if invited"],
-    "due": ["2026-09-30", null]
-  },
-  "after_award": { "reports": "quarterly" }
+  "checked_at": "2026-12-10"
 }
