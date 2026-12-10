@@ -14,9 +14,9 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "CHNEP 10-county region" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "min": 500, "max": 9999 },
+  "amount": { "currency": "USD", "min": 500, "max": 9999, "note": "reimbursement-based" },
   "co_finance_required": false,
-  "reporting": null,
+  "reporting": "Projects must conclude before September 1, 2027 and submit all deliverables and an invoice by close of business that day.",
   "effort": {
     "steps": ["Application by email", "CHNEP evaluates application"],
     "due": ["2026-12-01", null]
@@ -74,6 +74,29 @@
         }
       },
       "note": "First round due before December 1, 2026; later applications until April 1, 2027 get a May 2027 award notice."
+    },
+    {
+      "id": "fy28",
+      "label": "FY28 Conservation Grants",
+      "url": "https://www.chnep.org/chnep-conservation-grants",
+      "status": "upcoming",
+      "opens": "2027-10-01",
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://www.chnep.org/chnep-conservation-grants",
+          "quote": "Please come back October 1, 2027 when 2028 CHNEP Conservation Grants become available.",
+          "checked_at": "2026-12-10",
+          "method": "page"
+        },
+        "opens": {
+          "source_url": "https://www.chnep.org/chnep-conservation-grants",
+          "quote": "Please come back October 1, 2027 when 2028 CHNEP Conservation Grants become available.",
+          "checked_at": "2026-12-10",
+          "method": "page"
+        }
+      },
+      "note": "CHNEP Conservation Grants will become available again on October 1, 2027."
     }
   ],
   "evidence": {
@@ -97,8 +120,8 @@
     },
     "window": {
       "source_url": "https://www.chnep.org/chnep-conservation-grants",
-      "quote": "After April 1, 2027, CHNEP Conservation Grants will be closed until October 1, 2028.",
-      "checked_at": "2026-12-01",
+      "quote": "After April 1, 2027, CHNEP Conservation Grants will be closed until October 1, 2027.",
+      "checked_at": "2026-12-10",
       "method": "page"
     },
     "amount": {
@@ -110,6 +133,12 @@
     "co_finance_required": {
       "source_url": "https://www.chnep.org/_files/ugd/252fd8_77974166fd224bae90d9d164a953830f.docx?dn=9.25.26%20CHNEP%20Conservation%20Grant%20Application%20FY2027.docx",
       "quote": "Match is not required, but proposals showing matching fund commitment through in-kind services (such as volunteer hours), or direct funding from other sources will receive special consideration.",
+      "checked_at": "2026-12-10",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.chnep.org/chnep-conservation-grants",
+      "quote": "FY27 awarded projects should conclude before September 1, 2027 with all deliverables and an invoice turned in by close of business that day.",
       "checked_at": "2026-12-10",
       "method": "page"
     },
