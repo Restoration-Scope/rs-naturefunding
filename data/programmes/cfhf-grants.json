@@ -18,8 +18,8 @@
   "applicant_types": ["ngo", "community_group", "research_institution"],
   "geography": {
     "scope": "regions",
-    "regions": ["africa", "asia", "latin_america_caribbean", "middle_east"],
-    "label": "Africa, Asia, the Caribbean, Latin America, and the Middle East",
+    "regions": ["africa", "asia", "latin_america_caribbean", "middle_east", "oceania"],
+    "label": "Africa, Asia, the Caribbean, Latin America, Oceania, and the Middle East",
     "whole": true
   },
   "access": "direct",
@@ -37,7 +37,7 @@
     "stance": "discouraged",
     "note": "Doesn’t make up for limited experience and accomplishments"
   },
-  "reporting": "Grantees submit a final report; multi-year grantees also submit an interim progress report, an interim financial report and a second-year work plan before the end of the first grant period.",
+  "reporting": "Final reports are due within one year following the initial application or the beginning of the last year of funding, whichever is later. Interim progress reports, interim financial reports and second-year work plans for multi-year grants are due 30 days before the end of the recipient's first grant period.",
   "effort": { "steps": ["Concept application", "Full proposal, if invited"] },
   "eligibility": [
     {
@@ -87,7 +87,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "15 October to 22 December, and 1 May to 15 June",
       "evidence": {
         "status": {
           "source_url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
@@ -101,7 +100,31 @@
           "checked_at": "2026-12-10",
           "method": "page"
         }
-      }
+      },
+      "recurring": "15 October to 22 December, and 1 May to 15 June"
+    },
+    {
+      "id": "twice-yearly",
+      "label": "Grant applications, twice a year (spring and fall)",
+      "url": "https://cfhfoundation.grantsmanagement08.com/",
+      "status": "unknown",
+      "opens": null,
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+          "quote": "Grant awards are made twice a year, once in the spring and once in the fall, with applications due several months prior.",
+          "checked_at": "2026-12-10",
+          "method": "page"
+        },
+        "recurring": {
+          "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+          "quote": "Grant awards are made twice a year, once in the spring and once in the fall, with applications due several months prior.",
+          "checked_at": "2026-12-10",
+          "method": "page"
+        }
+      },
+      "recurring": "spring and fall application windows each year"
     }
   ],
   "evidence": {
@@ -119,14 +142,8 @@
     },
     "geography": {
       "source_url": "https://cfhfoundation.grantsmanagement08.com/",
-      "quote": "The Foundation supports local, state, and regional organizations in Africa, Asia, the Caribbean, Latin America, and the Middle East, where the projects are based.",
-      "checked_at": "2026-12-04",
-      "method": "page"
-    },
-    "amount": {
-      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
-      "quote": "There is no minimum or maximum grant size. It is anticipated that most grants will fall in the $25,000-$50,000 per year range.",
-      "checked_at": "2026-12-04",
+      "quote": "The Foundation supports local, state, and regional organizations in Africa, Asia, the Caribbean, Latin America, Oceania, and the Middle East, where the projects are based.",
+      "checked_at": "2026-12-10",
       "method": "page"
     },
     "access": {
@@ -141,6 +158,12 @@
       "checked_at": "2026-12-10",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://cfhfoundation.grantsmanagement08.com/",
+      "quote": "There is no minimum or maximum grant size. It is anticipated that most grants will fall in the $25,000-$50,000 per year range.",
+      "checked_at": "2026-12-04",
+      "method": "page"
+    },
     "fiscal_sponsor": {
       "source_url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
       "quote": "The Foundation does not fund organizations with limited experience and accomplishments, even if they use a well-established organization as a fiscal agent.",
@@ -149,7 +172,7 @@
     },
     "reporting": {
       "source_url": "https://cfhfoundation.grantsmanagement08.com/",
-      "quote": "Interim progress reports, interim financial reports and second-year work plans for multi-year grants are due 30 days before the end of the recipient's first grant period.",
+      "quote": "Final reports are due within one year following the initial application or the beginning of the last year of funding, whichever is later. Interim progress reports, interim financial reports and second-year work plans for multi-year grants are due 30 days before the end of the recipient's first grant period.",
       "checked_at": "2026-12-10",
       "method": "page"
     },
