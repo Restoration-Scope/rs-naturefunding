@@ -2,6 +2,7 @@
 
 What a visitor to naturefunding.org can see or do that they couldn't before, newest first. One line per merged change, added in the same PR (AGENTS.md). The naturefunding.org LinkedIn Page drafts its update posts from this list. Emails count once `DIGEST_SENDING` is `live`.
 
+- 2026-12-11 · The Land Trusts Conservation Fund shows its application window extended to 8:00 pm ET 18 December 2026, and seven calls that closed on 10–11 December show as closed: Alberta Conservation Association's community and education grants and MSL resident draw grants, Connecticut's aquatic invasive species grants, Living Cities Canada's Demonstrate Stream, WA Community Rivercare round 10, Musashino Bank's Midori Fund and Saga's citizen forest creation grant · https://naturefunding.org/p/whc-nhcp-land-trusts-conservation-fund/ · #1796
 - 2026-12-04 · The Austrian Development Agency's 2027 call is listed for its Uganda wetland restoration lot (€1.6–1.8 million) and its Sub-Saharan Africa shared-waters lot (€1.2–1.4 million per project), both closing 1 March 2027 · https://naturefunding.org/p/ada-country-regional-strategies/ · #1530
 - 2026-12-03 · 104 more programme pages show who the funder funded before, from the funder's own list of past grants · https://naturefunding.org/p/castle-foundation-nearshore-marine/#past_grants · #1477
 - 2026-12-01 · Programme pages show who the funder funded before, named from its own list of past grants with its words and a link to the full list · https://naturefunding.org/p/rose-california-watershed-protection-fund/#past_grants · #1365
