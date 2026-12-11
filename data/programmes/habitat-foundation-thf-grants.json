@@ -2,12 +2,15 @@
   "id": "habitat-foundation-thf-grants",
   "name": "THF Grants (The Habitat Foundation)",
   "funder": { "name": "The Habitat Foundation", "url": "https://www.habitatfoundation.org.my/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "The Habitat Foundation",
+    "url": "https://www.habitatfoundation.org.my"
+  },
   "parent": null,
   "url": "https://www.habitatfoundation.org.my/grants/apply/",
   "summary": "Annual grants from a Malaysian foundation for conservation, research, education, sustainability and training projects, including species protection and protected area management. The 2026 round is closed; the next cycle is not yet announced.",
   "approaches": ["species_conservation", "protected_areas", "community_conservation"],
-  "applicant_types": ["individual", "ngo", "community_group", "research_institution"],
+  "applicant_types": ["individual"],
   "geography": { "scope": "countries", "countries": ["MY"], "label": "Malaysia" },
   "access": "direct",
   "window": "fixed",
@@ -55,9 +58,15 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.habitatfoundation.org.my/grants/apply/",
+      "quote": "The Habitat Foundation is now calling for applications for its THF Grants.",
+      "checked_at": "2026-12-11",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.habitatfoundation.org.my/grants/apply/",
-      "quote": "The THF Grants are intended for individuals and organisations",
+      "quote": "The THF Grants are intended for individuals and organisations that understand this urgency and are committed to the pursuit of knowledge, insights, and innovation and their application to advance conservation and sustainability.",
       "checked_at": "2026-12-11",
       "method": "page"
     },
