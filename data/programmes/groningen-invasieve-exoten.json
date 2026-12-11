@@ -2,7 +2,7 @@
   "id": "groningen-invasieve-exoten",
   "name": "Provincie Groningen Subsidieregeling Invasieve Exoten 2026",
   "funder": { "name": "Provincie Groningen", "url": "https://www.provinciegroningen.nl/" },
-  "administered_by": null,
+  "administered_by": { "name": "Provincie Groningen", "url": "https://www.provinciegroningen.nl" },
   "parent": null,
   "url": "https://www.provinciegroningen.nl/subsidies/natuur-en-landschap/invasieve-exoten/",
   "summary": "Province of Groningen subsidy to control invasive alien species: nature and land-managing organisations can get full cost cover for control projects, and foundations, non-profit associations and individuals a small grant to equip volunteer control groups.",
@@ -18,6 +18,12 @@
   },
   "co_finance_required": false,
   "reporting": null,
+  "effort": {
+    "steps": [
+      "Application form with required attachments",
+      "Quality tender review (control projects)"
+    ]
+  },
   "eligibility": [
     {
       "rule": "Targets invasive exotics on the EU list or the provincial action plan",
@@ -41,6 +47,7 @@
       "kind": "project"
     }
   ],
+  "after_award": { "reports": "final" },
   "documents": [
     "Project budget",
     "Project plan",
@@ -75,6 +82,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.provinciegroningen.nl/subsidies/natuur-en-landschap/invasieve-exoten/",
+      "quote": "Provincie Groningen",
+      "checked_at": "2026-12-11",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://lokaleregelgeving.overheid.nl/CVDR763350",
       "quote": "kan alleen worden verstrekt aan gemeenten, waterschappen en natuur- en terrein beherende organisaties",
@@ -111,6 +124,20 @@
       "checked_at": "2026-12-10",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://lokaleregelgeving.overheid.nl/CVDR763350",
+        "quote": "Een aanvraag wordt ingediend met behulp van een door Gedeputeerde Staten vastgesteld aanvraagformulier en gaat vergezeld van de daarin genoemde verplichte bijlagen.",
+        "checked_at": "2026-12-10",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.provinciegroningen.nl/subsidies/natuur-en-landschap/invasieve-exoten/",
+        "quote": "Bestrijdingsprojecten: via een tenderprocedure, waarbij aanvragen worden vergeleken op kwaliteit.",
+        "checked_at": "2026-12-11",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://www.provinciegroningen.nl/subsidies/natuur-en-landschap/invasieve-exoten/",
@@ -149,6 +176,14 @@
         "method": "page"
       }
     ],
+    "after_award": [
+      {
+        "source_url": "https://lokaleregelgeving.overheid.nl/CVDR763350",
+        "quote": "ter afsluiting van het project een resultaatmeting uit te voeren van de invasieve exoten die nog aanwezig zijn in het gebied waar de bestrijdingsmaatregelen zich op gericht hebben en deze te overleggen aan Gedeputeerde Staten.",
+        "checked_at": "2026-12-10",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://www.provinciegroningen.nl/subsidies/natuur-en-landschap/invasieve-exoten/",
@@ -168,36 +203,7 @@
         "checked_at": "2026-12-10",
         "method": "page"
       }
-    ],
-    "effort": [
-      {
-        "source_url": "https://lokaleregelgeving.overheid.nl/CVDR763350",
-        "quote": "Een aanvraag wordt ingediend met behulp van een door Gedeputeerde Staten vastgesteld aanvraagformulier en gaat vergezeld van de daarin genoemde verplichte bijlagen.",
-        "checked_at": "2026-12-10",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.provinciegroningen.nl/subsidies/natuur-en-landschap/invasieve-exoten/",
-        "quote": "Bestrijdingsprojecten: via een tenderprocedure, waarbij aanvragen worden vergeleken op kwaliteit.",
-        "checked_at": "2026-12-11",
-        "method": "page"
-      }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://lokaleregelgeving.overheid.nl/CVDR763350",
-        "quote": "ter afsluiting van het project een resultaatmeting uit te voeren van de invasieve exoten die nog aanwezig zijn in het gebied waar de bestrijdingsmaatregelen zich op gericht hebben en deze te overleggen aan Gedeputeerde Staten.",
-        "checked_at": "2026-12-10",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-10",
-  "effort": {
-    "steps": [
-      "Application form with required attachments",
-      "Quality tender review (control projects)"
-    ]
-  },
-  "after_award": { "reports": "final" }
+  "checked_at": "2026-12-10"
 }
