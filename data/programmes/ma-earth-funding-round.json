@@ -2,7 +2,7 @@
   "id": "ma-earth-funding-round",
   "name": "Ma Earth Funding Rounds",
   "funder": { "name": "Ma Earth Foundation", "url": "https://maearth.com/" },
-  "administered_by": null,
+  "administered_by": { "name": "Ma Earth Foundation", "url": "https://maearth.com" },
   "parent": null,
   "url": "https://maearth.com/fundraise",
   "summary": "Matched crowdfunding rounds for established, community-led nature projects anywhere. Accepted projects raise donations from their own supporters, which unlock a share of a matching pool; the more individual donors a project has, the more matching money it gets, so the total is not fixed in advance.",
@@ -14,7 +14,7 @@
     "freshwater",
     "species_conservation"
   ],
-  "applicant_types": ["ngo", "community_group", "indigenous_organization"],
+  "applicant_types": ["ngo"],
   "geography": { "scope": "global" },
   "access": "direct",
   "window": "fixed",
@@ -67,6 +67,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://maearth.com/host-partner",
+      "quote": "Two funding streams flow to you: crowdfunding donations and matching grants from Ma Earth Foundation.",
+      "checked_at": "2026-12-12",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://maearth.com/host-partner",
       "quote": "Projects without nonprofit status Communities, indigenous groups, or other projects without formal status.",
