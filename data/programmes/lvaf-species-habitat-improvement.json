@@ -6,14 +6,14 @@
     "url": "https://www.varam.gov.lv/"
   },
   "administered_by": {
-    "name": "Ministry of Smart Administration and Regional Development (VARAM)",
+    "name": "Viedās administrācijas un reģionālās attīstības ministrija (VARAM)",
     "url": "https://www.varam.gov.lv/"
   },
   "parent": null,
   "url": "https://www.daba.gov.lv/lv/jaunums/aicinam-iesniegt-projektus-sugu-un-biotopu-stavokla-uzlabosanai",
   "summary": "Competitive call for Latvian projects that improve the state of species and habitats: care of veteran trees and tree avenues, invasive alien species control, artificial nest sites for declining birds, and habitat management infrastructure such as grazing enclosures.",
   "approaches": ["species_conservation", "protected_areas"],
-  "applicant_types": null,
+  "applicant_types": ["individual", "company"],
   "geography": { "scope": "countries", "countries": ["LV"] },
   "access": "direct",
   "window": "fixed",
@@ -22,6 +22,32 @@
   "co_finance_required": false,
   "reporting": null,
   "effort": { "steps": ["Project application"] },
+  "eligibility": [
+    { "rule": "Legal or natural person registered in Latvia", "kind": "legal" },
+    {
+      "rule": "Owns or holds the land for the work; associations, municipalities and institutes may instead have the owner agreement",
+      "kind": "project"
+    },
+    {
+      "rule": "Work not started before the Fund council decides to support the project",
+      "kind": "project"
+    },
+    { "rule": "Project carried out by 1 November 2026", "kind": "project" },
+    { "rule": "Same costs not funded from any other public source", "kind": "other" },
+    {
+      "rule": "No unpaid tax or social-insurance debts on the deadline day, unless a payment deal is agreed",
+      "kind": "legal"
+    },
+    {
+      "rule": "Not insolvent, in liquidation, or with business activity suspended",
+      "kind": "legal"
+    }
+  ],
+  "after_award": { "reports": "final" },
+  "documents": [
+    "Project budget (Excel template)",
+    "Landowner agreement, or proof of ownership or possession of the land"
+  ],
   "calls": [
     {
       "id": "2026",
@@ -47,6 +73,18 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.daba.gov.lv/lv/jaunums/aicinam-iesniegt-projektus-sugu-un-biotopu-stavokla-uzlabosanai",
+      "quote": "Viedās administrācijas un reģionālās attīstības ministrija (VARAM), kā Latvijas vides aizsardzības fonda (LVAF) dabas aizsardzības pasākumu un projektu administrēšanas funkciju izpildītājs",
+      "checked_at": "2026-12-12",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://www.daba.gov.lv/lv/jaunums/aicinam-iesniegt-projektus-sugu-un-biotopu-stavokla-uzlabosanai",
+      "quote": "Projektu var iesniegt Latvijā reģistrēta juridiska vai fiziska persona.",
+      "checked_at": "2026-12-12",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.daba.gov.lv/lv/jaunums/aicinam-iesniegt-projektus-sugu-un-biotopu-stavokla-uzlabosanai",
       "quote": "Projektu var iesniegt Latvijā reģistrēta juridiska vai fiziska persona.",
@@ -77,10 +115,10 @@
       "checked_at": "2026-12-12",
       "method": "page"
     },
-    "administered_by": {
-      "source_url": "https://www.daba.gov.lv/lv/jaunums/aicinam-iesniegt-projektus-sugu-un-biotopu-stavokla-uzlabosanai",
-      "quote": "kā Latvijas vides aizsardzības fonda (LVAF) dabas aizsardzības pasākumu un projektu administrēšanas funkciju izpildītājs",
-      "checked_at": "2026-12-12",
+    "co_finance_required": {
+      "source_url": "https://www.varam.gov.lv/lv/media/49583/download?attachment",
+      "quote": "Latvijas vides aizsardzības fonda atbalsta intensitāte 100%.",
+      "checked_at": "2026-12-06",
       "method": "page"
     },
     "effort": [
@@ -135,20 +173,6 @@
         "method": "page"
       }
     ],
-    "documents": [
-      {
-        "source_url": "https://www.varam.gov.lv/lv/media/49583/download?attachment",
-        "quote": "projekta tāme Excel dokumenta formā (Nolikuma pielikums Nr.2); vienošanās ar zemes īpašnieku (vai īpašniekiem) (Nolikuma pielikums Nr.3) par plānotiem darbiem un pasākumiem uz zemes, kas nav projekta iesniedzēja īpašumā vai valdījumā, vai īpašuma vai valdījuma tiesības apliecinoši dokumenti.",
-        "checked_at": "2026-12-06",
-        "method": "page"
-      }
-    ],
-    "co_finance_required": {
-      "source_url": "https://www.varam.gov.lv/lv/media/49583/download?attachment",
-      "quote": "Latvijas vides aizsardzības fonda atbalsta intensitāte 100%.",
-      "checked_at": "2026-12-06",
-      "method": "page"
-    },
     "after_award": [
       {
         "source_url": "https://www.varam.gov.lv/lv/media/49583/download?attachment",
@@ -156,33 +180,15 @@
         "checked_at": "2026-12-06",
         "method": "page"
       }
+    ],
+    "documents": [
+      {
+        "source_url": "https://www.varam.gov.lv/lv/media/49583/download?attachment",
+        "quote": "projekta tāme Excel dokumenta formā (Nolikuma pielikums Nr.2); vienošanās ar zemes īpašnieku (vai īpašniekiem) (Nolikuma pielikums Nr.3) par plānotiem darbiem un pasākumiem uz zemes, kas nav projekta iesniedzēja īpašumā vai valdījumā, vai īpašuma vai valdījuma tiesības apliecinoši dokumenti.",
+        "checked_at": "2026-12-06",
+        "method": "page"
+      }
     ]
   },
-  "checked_at": "2026-12-06",
-  "eligibility": [
-    { "rule": "Legal or natural person registered in Latvia", "kind": "legal" },
-    {
-      "rule": "Owns or holds the land for the work; associations, municipalities and institutes may instead have the owner agreement",
-      "kind": "project"
-    },
-    {
-      "rule": "Work not started before the Fund council decides to support the project",
-      "kind": "project"
-    },
-    { "rule": "Project carried out by 1 November 2026", "kind": "project" },
-    { "rule": "Same costs not funded from any other public source", "kind": "other" },
-    {
-      "rule": "No unpaid tax or social-insurance debts on the deadline day, unless a payment deal is agreed",
-      "kind": "legal"
-    },
-    {
-      "rule": "Not insolvent, in liquidation, or with business activity suspended",
-      "kind": "legal"
-    }
-  ],
-  "documents": [
-    "Project budget (Excel template)",
-    "Landowner agreement, or proof of ownership or possession of the land"
-  ],
-  "after_award": { "reports": "final" }
+  "checked_at": "2026-12-06"
 }
