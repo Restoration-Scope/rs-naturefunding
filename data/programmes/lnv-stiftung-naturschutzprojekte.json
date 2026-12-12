@@ -5,7 +5,10 @@
     "name": "LNV-Stiftung (Landesnaturschutzverband Baden-Württemberg)",
     "url": "https://lnv-stiftung.de/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Landesnaturschutzverband Baden-Württemberg",
+    "url": "https://lnv-stiftung.de/"
+  },
   "parent": null,
   "url": "https://lnv-stiftung.de/bewerbung-foerderung-naturschutz-projektes/",
   "summary": "Small grants from a Baden-Württemberg foundation to volunteers and groups doing nature conservation, such as habitat protection, species protection and landscape care; staff costs are not covered.",
@@ -15,7 +18,7 @@
   "access": "direct",
   "window": "fixed",
   "amount": { "currency": "EUR", "min": 500, "max": 2000, "typical": true },
-  "co_finance_required": null,
+  "co_finance_required": false,
   "reporting": "Grantees submit a final report after the project, and the approved funding is released against it.",
   "effort": { "steps": ["Application"], "due": ["2026-04-30"] },
   "eligibility": [
@@ -56,9 +59,38 @@
           "method": "page"
         }
       }
+    },
+    {
+      "id": "2027",
+      "label": "2027 round",
+      "url": "https://lnv-stiftung.de/",
+      "status": "open",
+      "opens": null,
+      "deadline": { "date": "2027-04-30", "text": "30. April 2027" },
+      "evidence": {
+        "status": {
+          "source_url": "https://lnv-stiftung.de/",
+          "quote": "Anträge können bis zum 30. April 2027 gestellt werden",
+          "checked_at": "2026-12-12",
+          "method": "page"
+        },
+        "deadline": {
+          "source_url": "https://lnv-stiftung.de/",
+          "quote": "30. April 2027",
+          "checked_at": "2026-12-12",
+          "method": "page"
+        }
+      },
+      "note": "Decision by the board is expected in June 2027; retroactive funding may be possible; personnel costs cannot be funded."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://lnv-stiftung.de/",
+      "quote": "LNV-Stiftung ist eine Stiftung des Landesnaturschutzverbandes Baden-Württemberg",
+      "checked_at": "2026-12-12",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://lnv-stiftung.de/",
       "quote": "Anträge stellen können Personen oder Gruppen, die sich ehrenamtlich im Natur- und Umweltschutz engagieren.",
@@ -79,13 +111,19 @@
     },
     "window": {
       "source_url": "https://lnv-stiftung.de/",
-      "quote": "Anträge können bis zum 30. April 2026 gestellt werden",
-      "checked_at": "2026-12-07",
+      "quote": "Anträge können bis zum 30. April 2027 gestellt werden",
+      "checked_at": "2026-12-12",
       "method": "page"
     },
     "amount": {
       "source_url": "https://lnv-stiftung.de/",
       "quote": "Die Unterstützung liegt meist zwischen 500 - 2.000 Euro, in Einzelfällen auch etwas höher.",
+      "checked_at": "2026-12-12",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://lnv-stiftung.de/",
+      "quote": "Personalkosten können nicht gefördert werden.",
       "checked_at": "2026-12-12",
       "method": "page"
     },
