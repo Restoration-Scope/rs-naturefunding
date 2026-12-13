@@ -16,8 +16,12 @@
   "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["DE"], "label": "Bavaria" },
   "access": "direct",
-  "window": "unspecified",
-  "amount": null,
+  "window": "fixed",
+  "amount": {
+    "currency": "EUR",
+    "max": 20000,
+    "note": "capped at 20,000 € per inclusion measure application; other caps are lower"
+  },
   "co_finance_required": true,
   "reporting": "Proof of use within four weeks of completing the measure, and by 15 November of each year at the latest.",
   "effort": {
@@ -117,10 +121,22 @@
       "checked_at": "2026-12-11",
       "method": "page"
     },
+    "window": {
+      "source_url": "https://www.lfvbayern.de/_files/ugd/dedae4_af8ab645143f49d9a6df44027f8803ea.pdf",
+      "quote": "Ab Beginn der Antragsphase für das Haushaltsjahr 2026 hat eine Beantragung der Fördermittel grundsätzlich über das Online-Förderportal der Förderstelle im Landesfischereiverband Bayern e. V. zu erfolgen.",
+      "checked_at": "2026-12-11",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.lfvbayern.de/_files/ugd/dedae4_af8ab645143f49d9a6df44027f8803ea.pdf",
+      "quote": "Die Förderung von Inklusionsmaßnahmen wird mit sofortiger Wirkung auf 20.000 € pro Förderantrag gedeckelt.",
+      "checked_at": "2026-12-11",
+      "method": "page"
+    },
     "co_finance_required": {
       "source_url": "https://www.lfvbayern.de/_files/ugd/dedae4_af8ab645143f49d9a6df44027f8803ea.pdf",
       "quote": "Eine im Finanzierungsplan des Antrags ausgewiesene Beteiligung Dritter an diesen Vorhaben ist förderunschädlich, solange ein Eigenanteil des Antragstellers von mind. 5% erbracht wird.",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-11",
       "method": "page"
     },
     "reporting": {
@@ -165,7 +181,7 @@
       {
         "source_url": "https://www.lfvbayern.de/_files/ugd/dedae4_af8ab645143f49d9a6df44027f8803ea.pdf",
         "quote": "Antragsberechtigt sind nur rechtsfähige Personen und Organisationen.",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-12-11",
         "method": "page"
       },
       {
