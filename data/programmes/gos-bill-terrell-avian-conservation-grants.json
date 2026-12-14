@@ -2,7 +2,7 @@
   "id": "gos-bill-terrell-avian-conservation-grants",
   "name": "Bill Terrell Avian Conservation Grants",
   "funder": { "name": "Georgia Ornithological Society", "url": "https://www.gos.org/" },
-  "administered_by": null,
+  "administered_by": { "name": "Georgia Ornithological Society", "url": "https://www.gos.org" },
   "parent": null,
   "url": "https://www.gos.org/bt_conservationgrants",
   "summary": "Grants for on-the-ground bird habitat work in Georgia, such as prescribed burns, invasive species control and habitat planting, open to non-profits and government agencies. Research projects are excluded.",
@@ -14,7 +14,9 @@
   "amount": {
     "currency": "USD",
     "min": 15000,
-    "note": "Applications should request at least $15,000."
+    "max": 50000,
+    "typical": true,
+    "note": "The total amount available from this grant source in a typical year is $35,000-50,000."
   },
   "co_finance_required": null,
   "reporting": "A detailed report of project results and spending at the end of the grant period, plus a presentation of results at a GOS meeting.",
@@ -44,7 +46,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Applications are due on 31 December each year.",
       "evidence": {
         "status": {
           "source_url": "https://www.gos.org/bt_conservationgrants",
@@ -58,10 +59,17 @@
           "checked_at": "2026-12-14",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Applications are due on 31 December each year."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.gos.org/bt_conservationgrants",
+      "quote": "Georgia Ornithological Society GOS Donate Browse Home About Mission Executive Committee Bylaws History Renew or Join Us!",
+      "checked_at": "2026-12-14",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.gos.org/bt_conservationgrants",
       "quote": "This grant source is available only to government agencies and non-profit organizations.",
