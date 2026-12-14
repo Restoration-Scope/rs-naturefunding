@@ -11,9 +11,9 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "Pennsylvania" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "USD", "min": 5000, "max": 50000, "note": "average $20,000" },
   "co_finance_required": true,
-  "reporting": "Final reporting is mandatory for every grant.",
+  "reporting": "Final reporting is mandatory for all grants.",
   "effort": {
     "steps": ["Letter of Intent", "Full proposal, if LOI is accepted"],
     "due": ["2026-09-18", "2026-10-16"]
@@ -68,6 +68,12 @@
       "source_url": "https://thefpw.org/grant-programs",
       "quote": "Letters of Intent due Friday, Sept. 18, 2026",
       "checked_at": "2026-11-30",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://thefpw.org/grant-programs",
+      "quote": "FPW conservation grant award amounts average $20,000.",
+      "checked_at": "2026-12-14",
       "method": "page"
     },
     "co_finance_required": {
