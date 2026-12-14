@@ -5,12 +5,15 @@
     "name": "Stiftung NaturSchutzFonds Brandenburg",
     "url": "https://www.naturschutzfonds.de/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Stiftung NaturSchutzFonds Brandenburg",
+    "url": "https://www.naturschutzfonds.de"
+  },
   "parent": null,
   "url": "https://www.naturschutzfonds.de/was-wir-foerdern",
   "summary": "Project funding in Brandenburg, Germany, for nature and landscape conservation, care and development measures, open to any legal or natural person. Applications up to EUR 150,000 can be filed at any time.",
   "approaches": ["protected_areas", "freshwater", "sustainable_land_use"],
-  "applicant_types": ["ngo", "government", "individual"],
+  "applicant_types": ["ngo", "government", "individual", "company"],
   "geography": { "scope": "countries", "countries": ["DE"], "label": "Brandenburg" },
   "access": "direct",
   "window": "rolling",
@@ -66,7 +69,6 @@
       "status": "open",
       "opens": null,
       "deadline": null,
-      "note": "Applications above EUR 150,000 are due by 1 November for decision the following year",
       "evidence": {
         "status": {
           "source_url": "https://www.naturschutzfonds.de/was-wir-foerdern",
@@ -74,13 +76,20 @@
           "checked_at": "2026-12-14",
           "method": "page"
         }
-      }
+      },
+      "note": "Applications above EUR 150,000 are due by 1 November for decision the following year"
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.naturschutzfonds.de/was-wir-foerdern",
+      "quote": "Stiftung NaturSchutzFonds Brandenburg",
+      "checked_at": "2026-12-14",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.naturschutzfonds.de/was-wir-foerdern",
-      "quote": "Egal ob Landkreis oder Kommune, Privatperson, Verband oder Verein - jede juristische oder natürliche Person kann einen Projektantrag stellen.",
+      "quote": "Landkreisen und Kommunen, Verbänden und Vereinen, Landwirtschaftsbetrieben, Kirchengemeinden oder Privatpersonen.",
       "checked_at": "2026-12-14",
       "method": "page"
     },
