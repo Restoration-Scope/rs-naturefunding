@@ -2,7 +2,7 @@
   "id": "foundation-north-regenerative-environment",
   "name": "Quick Response and Community Grants (Regenerative Environment)",
   "funder": { "name": "Foundation North", "url": "https://www.foundationnorth.org.nz/" },
-  "administered_by": null,
+  "administered_by": { "name": "Foundation North", "url": "https://www.foundationnorth.org.nz" },
   "parent": null,
   "url": "https://www.foundationnorth.org.nz/funding",
   "summary": "Auckland and Northland community funder whose Regenerative Environment focus area backs conservation and restoration of the environment, with priority for projects led by tangata whenua. Quick Response grants go up to NZD 25,000 and Community Grants cover larger requests.",
@@ -15,7 +15,7 @@
   },
   "access": "direct",
   "window": "rolling",
-  "amount": null,
+  "amount": { "currency": "NZD", "max": 199999, "note": "QRG up to $25,000; CG up to $199,999" },
   "co_finance_required": null,
   "reporting": "Submit an impact report within 12 months of the grant.",
   "effort": {
@@ -74,6 +74,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.foundationnorth.org.nz/funding/faqs",
+      "quote": "To be eligible for Foundation North funding, the proposed project must demonstrate a clear charitable purpose",
+      "checked_at": "2026-12-14",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.foundationnorth.org.nz/funding",
       "quote": "Our funding is for not-for-profit groups and impact-led organisations doing charitable work",
@@ -95,6 +101,12 @@
     "window": {
       "source_url": "https://www.foundationnorth.org.nz/funding",
       "quote": "We have two funding pathways that are open all year, and that you can apply for online at any time",
+      "checked_at": "2026-12-14",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.foundationnorth.org.nz/funding/faqs",
+      "quote": "QRG - For applications up to $25,000 we aim to provide a decision within two months of receiving a complete application. CG - For applications up to $199,999 we aim to provide a decision within four months of receiving a complete application",
       "checked_at": "2026-12-14",
       "method": "page"
     },
