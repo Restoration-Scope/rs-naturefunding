@@ -16,7 +16,7 @@
   "access": "direct",
   "window": "rolling",
   "amount": { "currency": "USD", "min": 50000, "max": 5000000, "typical": true },
-  "co_finance_required": null,
+  "co_finance_required": false,
   "reporting": null,
   "effort": {
     "steps": [
@@ -102,6 +102,12 @@
       "source_url": "https://tahoe.ca.gov/grants/",
       "quote": "Historically, Conservancy grant awards range between $50,000 and $5 million, with an average of $450,000.",
       "checked_at": "2026-12-14",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://tahoe.ca.gov/grant-guidelines/",
+      "quote": "The Conservancy encourages applicants to provide match but does not require it on a project basis.",
+      "checked_at": "2026-12-15",
       "method": "page"
     },
     "effort": [
