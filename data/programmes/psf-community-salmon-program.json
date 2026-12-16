@@ -11,9 +11,13 @@
   "geography": { "scope": "countries", "countries": ["CA"], "label": "British Columbia and Yukon" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": {
+    "currency": "CAD",
+    "min": 2500,
+    "note": "Short Form grants up to $2,500; Standard Form grants over $2,500"
+  },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "Submit the Final Report for any previous CSP projects if required.",
   "effort": { "steps": ["Online application", "Application assessment"] },
   "eligibility": [
     { "rule": "Be community-based and take place in B.C. or the Yukon", "kind": "project" },
@@ -41,7 +45,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Fall intake opens early September with an October 15 deadline; spring intake opens early January with a February 15 deadline.",
       "evidence": {
         "status": {
           "source_url": "https://psf.ca/work/community/community-salmon-program/community-grants/",
@@ -55,7 +58,8 @@
           "checked_at": "2026-12-16",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Fall intake opens early September with an October 15 deadline; spring intake opens early January with a February 15 deadline."
     }
   ],
   "evidence": {
@@ -83,9 +87,21 @@
       "checked_at": "2026-12-16",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://psf.ca/work/community/community-salmon-program/community-grants/",
+      "quote": "You can apply for one Short Form grant (up to $2,500) per round, and multiple Standard Form grants (over $2,500).",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "co_finance_required": {
       "source_url": "https://psf.ca/work/community/community-salmon-program/community-grants/",
       "quote": "PSF will pay up to 50% of the total value of each project, and the rest must be matched by other funds and in-kind donations or work.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://psf.ca/work/community/community-salmon-program/community-grants/",
+      "quote": "Submit the Final Report for any previous CSP projects if required.",
       "checked_at": "2026-12-16",
       "method": "page"
     },
