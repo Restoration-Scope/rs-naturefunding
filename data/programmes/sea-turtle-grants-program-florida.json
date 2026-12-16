@@ -11,9 +11,9 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "Florida" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "USD", "min": 1000, "max": 1000, "note": "non-competitive Mini-Grant" },
   "co_finance_required": false,
-  "reporting": null,
+  "reporting": "Recipients must submit 6‑month progress reports and a final report; payments are tied to approval of these reports.",
   "effort": {
     "steps": [
       "Digital application and mailed signed hard copy",
@@ -109,10 +109,22 @@
       "checked_at": "2026-12-16",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://helpingseaturtles.org/faq/",
+      "quote": "This is awarded as a non-competitive Mini-Grant of $1,000 specifically in support of these activities.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "co_finance_required": {
       "source_url": "https://helpingseaturtles.org/forms/SeaTurtleGrantGuidelinesApplication.pdf",
       "quote": "Neither Indirect Costs nor Match are required, though showing some level of Match is desirable.",
       "checked_at": "2026-12-12",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://helpingseaturtles.org/faq/",
+      "quote": "projects will receive 50% of the awarded funds upon contract execution, 25% upon approval of 6-month reports, and the final 25% upon approval of final reports",
+      "checked_at": "2026-12-16",
       "method": "page"
     },
     "effort": [
