@@ -349,7 +349,10 @@
   },
   "dbu-meeresnaturschutzfonds": { "reason": null, "failing_sources": [] },
   "dbu-projektfoerderung": { "reason": null, "failing_sources": [] },
-  "dcna-key-habitats-program": { "reason": null, "failing_sources": [] },
+  "dcna-key-habitats-program": {
+    "reason": "http",
+    "failing_sources": ["dcna-key-habitats-program-1", "dcna-key-habitats-program-2"]
+  },
   "defra-peatland-sector-capacity": { "reason": null, "failing_sources": [] },
   "delaware-audubon-conservation-grant": { "reason": null, "failing_sources": [] },
   "desert-fish-habitat-partnership-nfhp": { "reason": null, "failing_sources": [] },
@@ -710,8 +713,11 @@
       "idea-wild-equipment-grants-3"
     ]
   },
-  "idf-1000-mares": { "reason": null, "failing_sources": [] },
-  "idf-reconquete-biodiversite": { "reason": null, "failing_sources": [] },
+  "idf-1000-mares": { "reason": "blocked", "failing_sources": ["idf-1000-mares-1"] },
+  "idf-reconquete-biodiversite": {
+    "reason": "blocked",
+    "failing_sources": ["idf-reconquete-biodiversite-1"]
+  },
   "ief-conservation-grant": {
     "reason": "blocked",
     "failing_sources": ["ief-conservation-grant-1"]
@@ -867,7 +873,14 @@
   "lanu-naturschutzfonds-sachsen": { "reason": null, "failing_sources": [] },
   "lanzarote-biosfera-sostenibilidad": { "reason": null, "failing_sources": [] },
   "last-chance-audubon-habitat-protection": { "reason": null, "failing_sources": [] },
-  "lawpro-community-water-development-fund": { "reason": null, "failing_sources": [] },
+  "lawpro-community-water-development-fund": {
+    "reason": "http",
+    "failing_sources": [
+      "lawpro-community-water-development-fund-1",
+      "lawpro-community-water-development-fund-2",
+      "lawpro-community-water-development-fund-3"
+    ]
+  },
   "lcbp-healthy-ecosystems-habitat-grants": { "reason": null, "failing_sources": [] },
   "lchip-land-conservation-grants": {
     "reason": "blocked",
@@ -1102,16 +1115,10 @@
   "niedersachsen-neog-surface-water-restoration": { "reason": null, "failing_sources": [] },
   "nievre-ens-aides-departementales": { "reason": null, "failing_sources": [] },
   "nipsco-environmental-action-grant": { "reason": null, "failing_sources": [] },
-  "nl-hydro-wetland-conservation-rehabilitation-funding": {
-    "reason": "selector",
-    "failing_sources": ["nl-hydro-wetland-conservation-rehabilitation-funding-1"]
-  },
+  "nl-hydro-wetland-conservation-rehabilitation-funding": { "reason": null, "failing_sources": [] },
   "nlcf-awards-for-all-england-environment": { "reason": null, "failing_sources": [] },
   "nlhf-landscape-connections": { "reason": null, "failing_sources": [] },
-  "nmed-river-stewardship": {
-    "reason": "http",
-    "failing_sources": ["nmed-river-stewardship-1", "nmed-river-stewardship-2"]
-  },
+  "nmed-river-stewardship": { "reason": null, "failing_sources": [] },
   "noaa-darrp-restoration-implementation": { "reason": null, "failing_sources": [] },
   "noaa-great-lakes-fish-habitat": { "reason": null, "failing_sources": [] },
   "noe-lfv-foerderrichtlinie": { "reason": null, "failing_sources": [] },
@@ -1148,10 +1155,7 @@
     "failing_sources": ["nsw-protecting-our-places-2", "nsw-protecting-our-places-3"]
   },
   "nue-stiftung-projektfoerderung": { "reason": null, "failing_sources": [] },
-  "nwmf-omdahl-conservation-fund": {
-    "reason": "selector",
-    "failing_sources": ["nwmf-omdahl-conservation-fund-2"]
-  },
+  "nwmf-omdahl-conservation-fund": { "reason": null, "failing_sources": [] },
   "nwt-species-conservation-recovery-fund": { "reason": null, "failing_sources": [] },
   "nwtf-waterways-for-wildlife": { "reason": null, "failing_sources": [] },
   "nyct-long-island-sound-stewardship-fund": { "reason": null, "failing_sources": [] },
@@ -1231,7 +1235,10 @@
   "peak-district-community-nature-fund": { "reason": null, "failing_sources": [] },
   "pei-wildlife-conservation-fund": { "reason": null, "failing_sources": [] },
   "perth-nrm-swan-alcoa-landcare-program": { "reason": null, "failing_sources": [] },
-  "pfbc-york-lancaster-habitat-improvement-grant": { "reason": null, "failing_sources": [] },
+  "pfbc-york-lancaster-habitat-improvement-grant": {
+    "reason": "selector",
+    "failing_sources": ["pfbc-york-lancaster-habitat-improvement-grant-1"]
+  },
   "pge-pacific-lamprey-fund": { "reason": null, "failing_sources": [] },
   "phsacf-little-traverse-bay-fund": { "reason": null, "failing_sources": [] },
   "piensa-verde-fondos-concursables": {
@@ -1649,7 +1656,10 @@
   "waimakariri-biodiversity-contestable-fund-community": { "reason": null, "failing_sources": [] },
   "waitt-roc-grants": { "reason": null, "failing_sources": [] },
   "wales-landfill-disposals-tax-communities-scheme": { "reason": null, "failing_sources": [] },
-  "wallonia-intervention-355-restoration": { "reason": null, "failing_sources": [] },
+  "wallonia-intervention-355-restoration": {
+    "reason": "timeout",
+    "failing_sources": ["wallonia-intervention-355-restoration-1"]
+  },
   "wasop3-marine-coastal-call": {
     "reason": "robots",
     "failing_sources": [
@@ -1728,7 +1738,10 @@
     "reason": "http",
     "failing_sources": ["wood-pawcatuck-wild-scenic-community-grants-2"]
   },
-  "worcestershire-natural-networks-lnrs-delivery-fund": { "reason": null, "failing_sources": [] },
+  "worcestershire-natural-networks-lnrs-delivery-fund": {
+    "reason": "blocked",
+    "failing_sources": ["worcestershire-natural-networks-lnrs-delivery-fund-1"]
+  },
   "world-female-ranger-week-grants": { "reason": null, "failing_sources": [] },
   "wos-project-grants": { "reason": null, "failing_sources": [] },
   "wvdep-stream-partners": { "reason": null, "failing_sources": [] },
