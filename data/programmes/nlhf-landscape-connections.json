@@ -5,7 +5,10 @@
     "name": "The National Lottery Heritage Fund",
     "url": "https://www.heritagefund.org.uk/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "National Lottery Heritage Fund",
+    "url": "https://www.heritagefund.org.uk"
+  },
   "parent": null,
   "url": "https://www.heritagefund.org.uk/funding/strategic-initiatives/landscape-connections",
   "summary": "A GBP 150 million initiative for about 20 long-term nature-recovery projects in UK Protected Landscapes, led by not-for-profits or partnerships they lead, with grants up to GBP 10 million.",
@@ -13,7 +16,7 @@
   "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["GB"], "label": "United Kingdom" },
   "access": "direct",
-  "window": "unspecified",
+  "window": "rolling",
   "amount": { "currency": "GBP", "min": 250000, "max": 10000000 },
   "co_finance_required": true,
   "reporting": "Grantees must measure the project's impact on nature recovery and on engaging people, using government outcomes frameworks where they exist.",
@@ -41,6 +44,7 @@
     },
     { "rule": "Project delivery phase lasts no more than eight years", "kind": "project" }
   ],
+  "co_finance": { "min_share": 5, "applies_to": "Both phases: 5% below £1m, 10% above £1m" },
   "after_award": { "reports": "quarterly" },
   "calls": [
     {
@@ -61,6 +65,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.heritagefund.org.uk/funding/how-to-apply",
+      "quote": "This guide only applies to our National Lottery Heritage Grants programme.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.heritagefund.org.uk/funding/strategic-initiatives/landscape-connections",
       "quote": "Applications are open to not-for-profit organisations, and partnerships led by not-for-profit organisations, from across the UK.",
@@ -76,6 +86,12 @@
     "access": {
       "source_url": "https://www.heritagefund.org.uk/funding/strategic-initiatives/landscape-connections",
       "quote": "For grants over £250,000 you must first submit an Expression of Interest.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://www.heritagefund.org.uk/funding/how-to-apply",
+      "quote": "£10,000 to £250,000: open all year round",
       "checked_at": "2026-12-16",
       "method": "page"
     },
@@ -170,6 +186,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-16",
-  "co_finance": { "min_share": 5, "applies_to": "Both phases: 5% below £1m, 10% above £1m" }
+  "checked_at": "2026-12-16"
 }
