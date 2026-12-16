@@ -5,12 +5,21 @@
     "name": "Oregon Department of Fish and Wildlife",
     "url": "https://www.dfw.state.or.us/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Oregon Department of Fish and Wildlife",
+    "url": "https://www.dfw.state.or.us"
+  },
   "parent": null,
   "url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
   "summary": "Oregon grants of up to $50,000 for conservation and outdoor recreation projects, including restoration, monitoring and community engagement, with a stated aim of supporting smaller and newer organisations.",
   "approaches": ["community_conservation", "species_conservation", "research"],
-  "applicant_types": ["ngo", "indigenous_organization", "government", "research_institution"],
+  "applicant_types": [
+    "ngo",
+    "indigenous_organization",
+    "government",
+    "research_institution",
+    "community_group"
+  ],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Oregon, USA" },
   "access": "direct",
   "window": "fixed",
@@ -22,7 +31,7 @@
       "id": "winter-2026-27",
       "label": "Winter 2026/2027 call",
       "url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
-      "status": "upcoming",
+      "status": "open",
       "opens": "2026-12-15",
       "deadline": {
         "date": "2027-02-09",
@@ -33,8 +42,8 @@
       "evidence": {
         "status": {
           "source_url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
-          "quote": "It will open Dec 15, 2026 - Feb 9, 2027.",
-          "checked_at": "2026-12-14",
+          "quote": "The application period opens on December 15, 2026 and closes on February 9, 2027.",
+          "checked_at": "2026-12-16",
           "method": "page"
         },
         "opens": {
@@ -49,20 +58,27 @@
           "checked_at": "2026-12-16",
           "method": "page"
         }
-      }
+      },
+      "note": "The OCRF has capped the allowable overhead/indirect costs at up to 20% of the requested project budget."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
+      "quote": "Oregon Department of Fish and Wildlife ODFW About Us",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
-      "quote": "Eligible entities include any tribe, watershed council, soil and water conservation district, not-for-profit corporation, school, institution of higher education, state agency, federal agency, local government",
+      "quote": "Eligible entities include any tribe, watershed council, soil and water conservation district, not-for-profit corporation, school, institution of higher education, state agency, federal agency, local government, or private not-for-profit institution of higher education.",
       "checked_at": "2026-12-16",
       "method": "page"
     },
     "geography": {
       "source_url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
-      "quote": "The OCRF will prioritize projects that implement the State Wildlife Action Plan (formerly known as the Oregon Conservation Strategy), a blueprint for conserving Oregon's fish and wildlife and their habitats",
-      "checked_at": "2026-12-14",
+      "quote": "The OCRF will prioritize projects that implement the State Wildlife Action Plan, a blueprint for conserving Oregon's fish and wildlife and their habitats",
+      "checked_at": "2026-12-16",
       "method": "page"
     },
     "access": {
@@ -90,5 +106,5 @@
       "method": "human"
     }
   },
-  "checked_at": "2026-12-14"
+  "checked_at": "2026-12-16"
 }
