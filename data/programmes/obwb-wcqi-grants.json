@@ -2,7 +2,7 @@
   "id": "obwb-wcqi-grants",
   "name": "Okanagan Basin Water Board Water Conservation and Quality Improvement Grant",
   "funder": { "name": "Okanagan Basin Water Board", "url": "https://obwb.ca/" },
-  "administered_by": null,
+  "administered_by": { "name": "Okanagan Basin Water Board", "url": "https://obwb.ca" },
   "parent": null,
   "url": "https://obwb.ca/overview-grants/wcqi/",
   "summary": "Grants of $3,000 to $30,000 for Okanagan watershed projects that conserve and protect water, including stream restoration for fish and ecosystem improvement. Applicants need a local-government letter of support.",
@@ -18,7 +18,7 @@
   "amount": { "currency": "CAD", "min": 3000, "max": 30000 },
   "pool": { "currency": "CAD", "value": 350000, "period": "round", "label": "2027" },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "mid‑point report, payment request, final report",
   "effort": { "steps": ["Online grant application"] },
   "eligibility": [
     {
@@ -60,9 +60,9 @@
     }
   ],
   "evidence": {
-    "pool": {
+    "administered_by": {
       "source_url": "https://obwb.ca/overview-grants/wcqi/application-information/",
-      "quote": "Total available funding for 2027 is $350,000.",
+      "quote": "Water Conservation and Quality Improvement (WCQI) grant program, as a component of the Water Management Initiative of the OBWB",
       "checked_at": "2026-12-16",
       "method": "page"
     },
@@ -93,6 +93,18 @@
     "amount": {
       "source_url": "https://obwb.ca/overview-grants/wcqi/",
       "quote": "Individual grants are $3,000 minimum and $30,000 maximum.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "pool": {
+      "source_url": "https://obwb.ca/overview-grants/wcqi/application-information/",
+      "quote": "Total available funding for 2027 is $350,000.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://obwb.ca/overview-grants/wcqi/application-information/",
+      "quote": "Mid-point Report Form Payment Request Form Final Report Form",
       "checked_at": "2026-12-16",
       "method": "page"
     },
