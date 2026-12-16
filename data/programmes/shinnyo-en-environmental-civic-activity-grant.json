@@ -14,7 +14,7 @@
   "geography": { "scope": "countries", "countries": ["JP"] },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "JPY", "max": 1000000 },
+  "amount": { "currency": "JPY", "max": 1000000, "note": "人件費(職員、アルバイト)は申請額の1/3まで含めることが可能" },
   "co_finance_required": null,
   "reporting": null,
   "effort": { "steps": ["Email application", "Selection committee review"] },
@@ -82,6 +82,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://epc.or.jp/pp_dept/grant/shinnyoen_josei_koubo_2026",
+      "quote": "一般社団法人環境パートナーシップ会議(EPC)は、真如苑より、環境保全・生物保護 市民活動助成 \"地球・自然・いのちへ\"助成金事務局を受託しております。",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://epc.or.jp/pp_dept/grant/shinnyoen_josei_koubo_2026",
       "quote": "民間非営利団体。法人格の有無を問わないが、1年以上の活動実績を有している団体。",
@@ -109,12 +115,6 @@
     "amount": {
       "source_url": "https://epc.or.jp/pp_dept/grant/shinnyoen_josei_koubo_2026",
       "quote": "1 団体で申請できる上限は 100 万円",
-      "checked_at": "2026-12-16",
-      "method": "page"
-    },
-    "administered_by": {
-      "source_url": "https://epc.or.jp/pp_dept/grant/shinnyoen_josei_koubo_2026",
-      "quote": "一般社団法人環境パートナーシップ会議(EPC)は、真如苑より、環境保全・生物保護 市民活動助成 \"地球・自然・いのちへ\"助成金事務局を受託しております。",
       "checked_at": "2026-12-16",
       "method": "page"
     },
