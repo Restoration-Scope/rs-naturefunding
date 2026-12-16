@@ -13,8 +13,8 @@
   "window": "fixed",
   "amount": { "currency": "JPY", "max": 1000000 },
   "pool": { "currency": "JPY", "value": 3000000, "period": "year" },
-  "co_finance_required": null,
-  "reporting": null,
+  "co_finance_required": false,
+  "reporting": "Submit final report, expense breakdown, deliverables, and photos within 30 days after project end (by 2028-04-30).",
   "effort": { "steps": ["Application through Google Form"] },
   "eligibility": [
     { "rule": "Project activities are in the Seto Inland Sea area", "kind": "project" },
@@ -101,6 +101,18 @@
     "pool": {
       "source_url": "https://www.olive-foundation.org/news/activity-418/",
       "quote": "助成枠 1活動あたり上限:100万円 助成総額:300万円/年",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://www.olive-foundation.org/news/news-1440/",
+      "quote": "事務局人件費(助成対象事業実施に必要な、事務局の人件費やパート、アルバイトへの時給など※ 応募金額(助成決定額)総額の2割まで)",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.olive-foundation.org/news/news-1440/",
+      "quote": "提出締め切りは 事業終了後30日以内(2028/4/30まで)です。",
       "checked_at": "2026-12-16",
       "method": "page"
     },
