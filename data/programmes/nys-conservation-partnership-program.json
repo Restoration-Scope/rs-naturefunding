@@ -14,7 +14,7 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "New York State" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "USD", "max": 2700000 },
   "pool": { "currency": "USD", "value": 2700000, "period": "round", "label": "2027 round" },
   "co_finance_required": true,
   "reporting": null,
@@ -35,6 +35,8 @@
       "kind": "project"
     }
   ],
+  "co_finance": { "min_share": 25, "in_kind": true },
+  "after_award": { "reports": "interim_and_final" },
   "documents": ["Partner letters of support, for Conservation Catalyst Grants"],
   "calls": [
     {
@@ -63,6 +65,23 @@
           "method": "page"
         }
       }
+    },
+    {
+      "id": "2026-funding",
+      "label": "2026 funding announcement",
+      "url": "https://dec.ny.gov/news/press-releases/2026/11/dec-announces-27-million-now-available-for-the-conservation-partnership-program",
+      "status": "open",
+      "opens": null,
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://dec.ny.gov/news/press-releases/2026/11/dec-announces-27-million-now-available-for-the-conservation-partnership-program",
+          "quote": "DEC Announces $2.7 Million Now Available for the Conservation Partnership Program",
+          "checked_at": "2026-12-16",
+          "method": "page"
+        }
+      },
+      "note": "Funding of $2.7 million now available"
     }
   ],
   "evidence": {
@@ -95,6 +114,12 @@
       "quote": "The 2027 grant round is now open! Applications are due by 5:00 p.m. EST on Monday, January 11, 2027.",
       "checked_at": "2026-11-09",
       "method": "human"
+    },
+    "amount": {
+      "source_url": "https://dec.ny.gov/news/press-releases/2026/11/dec-announces-27-million-now-available-for-the-conservation-partnership-program",
+      "quote": "$2.7 million is now available through DEC's Conservation Partnership Program (CPP)",
+      "checked_at": "2026-12-16",
+      "method": "page"
     },
     "pool": {
       "source_url": "https://dec.ny.gov/news/press-releases/2026/11/dec-announces-27-million-now-available-for-the-conservation-partnership-program",
@@ -177,7 +202,5 @@
       }
     ]
   },
-  "checked_at": "2026-11-09",
-  "co_finance": { "min_share": 25, "in_kind": true },
-  "after_award": { "reports": "interim_and_final" }
+  "checked_at": "2026-11-09"
 }
