@@ -4,6 +4,7 @@
  * quote checks use (scripts/data/page-text.ts); only its hash is kept.
  */
 import { createHash } from 'node:crypto'
+import { BodyTooLarge, readCapped, readCappedText } from '../data/capped-body'
 import { officeText } from '../data/convert'
 import { htmlToText, normalise } from '../data/page-text'
 import { readPdf, withoutOcr } from '../data/pdf'
@@ -14,6 +15,8 @@ const ROBOTS_TOKEN = 'naturefunding-refresh'
 const TIMEOUT_MS = 30_000
 export const HOST_GAP_MS = 4_000
 const PARALLEL_HOSTS = 4
+/** RFC 9309 asks crawlers to parse at least the first 500 KiB of robots.txt; the rest is never read. */
+const ROBOTS_MAX_BYTES = 512 * 1024
 
 export type FailureKind = 'blocked' | 'robots' | 'http' | 'timeout' | 'network' | 'selector' | 'unreadable'
 
@@ -82,7 +85,7 @@ function robotsFor(origin: string): Promise<string> {
   let p = robotsCache.get(origin)
   if (!p) {
     p = get(`${origin}/robots.txt`)
-      .then((r) => (r.ok ? r.text() : ''))
+      .then((r) => (r.ok ? readCappedText(r, ROBOTS_MAX_BYTES, { truncate: true }) : ''))
       .catch(() => '')
     robotsCache.set(origin, p)
   }
@@ -131,9 +134,10 @@ async function fetchOnce(url: string): Promise<Raw> {
   let bytes: Uint8Array
   try {
     res = await get(url)
-    bytes = new Uint8Array(await res.arrayBuffer())
+    bytes = await readCapped(res)
   } catch (e) {
     const err = e as Error
+    if (err instanceof BodyTooLarge) return { ok: false, url, kind: 'unreadable', message: err.message }
     const timeout = err.name === 'TimeoutError' || err.name === 'AbortError'
     return { ok: false, url, kind: timeout ? 'timeout' : 'network', message: timeout ? `no answer in ${TIMEOUT_MS / 1000}s` : err.message }
   }
