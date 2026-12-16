@@ -2,7 +2,10 @@
   "id": "ontario-community-environment-fund",
   "name": "Ontario Community Environment Fund",
   "funder": { "name": "Government of Ontario", "url": "https://www.ontario.ca/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Ministry of the Environment, Conservation and Parks",
+    "url": "https://www.ontario.ca/page/ontario-community-environment-fund-application-guide"
+  },
   "parent": null,
   "url": "https://www.ontario.ca/page/ontario-community-environment-fund",
   "summary": "Ontario government grants, funded by environmental penalties, for local projects such as habitat restoration, native planting, stream bank stabilisation and fish habitat, with regional funding pools. The latest round is closed and no next date is stated.",
@@ -28,8 +31,8 @@
   "access": "direct",
   "window": "fixed",
   "amount": { "currency": "CAD", "min": 5000, "note": "Minimum request in the last round" },
-  "co_finance_required": null,
-  "reporting": null,
+  "co_finance_required": false,
+  "reporting": "Recipients must prepare a yearly report summarising project success, environmental and community benefits, and provide expenditure reports; the ministry may also conduct site visits.",
   "effort": { "steps": ["TPON application", "Administrative review", "Application review"] },
   "eligibility": [
     { "rule": "Is a legal entity with valid TPON compliance attestations", "kind": "legal" },
@@ -93,6 +96,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.ontario.ca/page/ontario-community-environment-fund-application-guide",
+      "quote": "The Ministry of the Environment, Conservation and Parks works to protect and sustain the quality of Ontario's air, land, and water.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.ontario.ca/page/ontario-community-environment-fund",
       "quote": "Indigenous communities and organizations schools, colleges and universities municipalities incorporated not-for-profit organizations incorporated community-based groups",
@@ -121,6 +130,18 @@
       "source_url": "https://www.ontario.ca/page/ontario-community-environment-fund",
       "quote": "The minimum funding request was $5,000.",
       "checked_at": "2026-12-10",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://www.ontario.ca/page/ontario-community-environment-fund-application-guide",
+      "quote": "Projects may also be funded by other sources (refer to the disclosure of other funding sources below for more information).",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.ontario.ca/page/ontario-community-environment-fund-application-guide",
+      "quote": "At a minimum, recipients will be required to prepare a report on a yearly basis that summarizes how the project has been successful in achieving its objectives and how it has benefited the environment and local community.",
+      "checked_at": "2026-12-16",
       "method": "page"
     },
     "effort": [
