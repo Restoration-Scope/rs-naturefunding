@@ -14,7 +14,7 @@
   "amount": { "currency": "EUR", "max": 50000 },
   "pool": { "currency": "EUR", "value": 200000, "period": "round", "label": "the 2026 scheme" },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "grantees must submit final accountability (eindverantwoording)",
   "effort": {
     "steps": [
       "Application with all attachments, via the portal or by post",
@@ -42,6 +42,7 @@
     },
     { "rule": "Requests at least €5,000 in grant funding", "kind": "finances" }
   ],
+  "co_finance": { "min_share": 15, "applies_to": "Physical measures only" },
   "after_award": { "reports": "final" },
   "documents": [
     "Budget",
@@ -127,6 +128,12 @@
       "checked_at": "2026-12-16",
       "method": "page"
     },
+    "reporting": {
+      "source_url": "https://www.noord-holland.nl/Producten_op_alfabet/Actieve_soortenbescherming_Noord_Holland_2026_subsidie",
+      "quote": "Eindverantwoording indienen",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "effort": [
       {
         "source_url": "https://www.noord-holland.nl/Producten_op_alfabet/Actieve_soortenbescherming_Noord_Holland_2026_subsidie",
@@ -179,6 +186,12 @@
         "method": "page"
       }
     ],
+    "co_finance": {
+      "source_url": "https://zoek.officielebekendmakingen.nl/prb-2026-11381.html",
+      "quote": "De subsidie voor activiteiten bedoeld in artikel 3, eerste lid, onder b, bedraagt 85% van de subsidiabele kosten tot maximaal € 50.000,-.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "after_award": [
       {
         "source_url": "https://www.noord-holland.nl/Loket/Subsidies/Eindverantwoording_indienen",
@@ -230,14 +243,7 @@
         "checked_at": "2026-12-16",
         "method": "page"
       }
-    ],
-    "co_finance": {
-      "source_url": "https://zoek.officielebekendmakingen.nl/prb-2026-11381.html",
-      "quote": "De subsidie voor activiteiten bedoeld in artikel 3, eerste lid, onder b, bedraagt 85% van de subsidiabele kosten tot maximaal € 50.000,-.",
-      "checked_at": "2026-12-16",
-      "method": "page"
-    }
+    ]
   },
-  "checked_at": "2026-12-16",
-  "co_finance": { "min_share": 15, "applies_to": "Physical measures only" }
+  "checked_at": "2026-12-16"
 }
