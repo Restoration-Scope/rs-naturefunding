@@ -2,7 +2,10 @@
   "id": "oregon-dsl-submerged-lands-enhancement-fund",
   "name": "Oregon DSL Submerged Lands Enhancement Fund",
   "funder": { "name": "Oregon Department of State Lands", "url": "https://www.oregon.gov/dsl" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Oregon Department of State Lands",
+    "url": "https://www.oregon.gov/dsl"
+  },
   "parent": null,
   "url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
   "summary": "Biennial grants for projects that restore, enhance or protect the beds and banks of Oregon-owned waterways, including fish and wildlife habitat, water quality and removal of derelict structures and marine debris. Nonprofits, watershed councils, Tribes and public bodies can apply, with a 25% match.",
@@ -47,19 +50,50 @@
       "url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
       "status": "closed",
       "opens": null,
-      "deadline": null,
-      "note": "The funder says applications for 2027-29 will be announced later; no date is stated.",
+      "deadline": {
+        "date": "2026-04-30",
+        "text": "Applications for the 2025-27 grant cycle closed on April 30, 2026."
+      },
       "evidence": {
         "status": {
           "source_url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
           "quote": "Applications for the 2025-27 grant cycle closed on April 30, 2026.",
           "checked_at": "2026-12-16",
           "method": "page"
+        },
+        "deadline": {
+          "source_url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
+          "quote": "Applications for the 2025-27 grant cycle closed on April 30, 2026.",
+          "checked_at": "2026-12-16",
+          "method": "page"
         }
       }
+    },
+    {
+      "id": "2027-29",
+      "label": "2027-29 grant cycle",
+      "url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
+      "status": "upcoming",
+      "opens": null,
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
+          "quote": "Subscribe to our \"Waterways and Wetlands\" list to be notified when applications open for 2027-29!",
+          "checked_at": "2026-12-16",
+          "method": "page"
+        }
+      },
+      "note": "The funder says applications for 2027-29 will be announced later; no date is stated."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
+      "quote": "In 2017, DSL worked with the state legislature to establish the Submerged Lands Enhancement Fund",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.oregon.gov/dsl/waterways/Pages/SLEF.aspx",
       "quote": "State agencies, city or county governments, federally recognized Tribes, water improvement districts, watershed councils, park and recreation districts, ports, and non-profit organizations.",
