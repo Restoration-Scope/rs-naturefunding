@@ -4,19 +4,32 @@
 // needs for its daily visitor hash and then discards (the project anonymizes IPs).
 const API_HOST = 'us.i.posthog.com'
 const ASSET_HOST = 'us-assets.i.posthog.com'
+const ALLOWED_ORIGINS = new Set([`https://${API_HOST}`, `https://${ASSET_HOST}`])
 
+// The path is set on a URL that already has the PostHog host; parsing it as a relative URL instead
+// would let a path like //evil.example/ pick the host.
 export function upstream(url: URL): URL {
   const assets = url.pathname.startsWith('/static/') || url.pathname.startsWith('/array/')
-  return new URL(url.pathname + url.search, `https://${assets ? ASSET_HOST : API_HOST}`)
+  const target = new URL(`https://${assets ? ASSET_HOST : API_HOST}/`)
+  target.pathname = url.pathname
+  target.search = url.search
+  if (!ALLOWED_ORIGINS.has(target.origin)) throw new Error('off-site upstream')
+  return target
 }
 
 export default {
   async fetch(request: Request): Promise<Response> {
+    let target: URL
+    try {
+      target = upstream(new URL(request.url))
+    } catch {
+      return new Response('Bad request', { status: 400 })
+    }
     const headers = new Headers(request.headers)
     headers.delete('cookie')
     const ip = request.headers.get('cf-connecting-ip')
     if (ip) headers.set('x-forwarded-for', ip)
-    return fetch(upstream(new URL(request.url)), {
+    return fetch(target, {
       method: request.method,
       headers,
       body: request.method === 'GET' || request.method === 'HEAD' ? undefined : request.body,
