@@ -7,16 +7,11 @@
   "url": "https://oomi.fi/luontorahasto",
   "summary": "Small grants from a Finnish energy company for associations, organisations and individuals whose local work supports biodiversity and slows nature loss. The 2026 round has closed; no next round is stated.",
   "approaches": ["species_conservation", "community_conservation"],
-  "applicant_types": ["ngo", "community_group", "individual"],
+  "applicant_types": ["ngo", "individual"],
   "geography": { "scope": "countries", "countries": ["FI"], "label": "Finland" },
   "access": "direct",
   "window": "fixed",
-  "amount": {
-    "currency": "EUR",
-    "min": 500,
-    "max": 5000,
-    "note": "Per applicant, depending on scope of cooperation"
-  },
+  "amount": { "currency": "EUR", "min": 500, "max": 5000, "note": "per applicant" },
   "co_finance_required": null,
   "reporting": "Grantees report to Oomi on the impact and visibility of the cooperation as agreed in the contract.",
   "effort": { "steps": ["Online application"], "due": ["2026-04-09"] },
@@ -49,13 +44,14 @@
           "checked_at": "2026-12-16",
           "method": "page"
         }
-      }
+      },
+      "note": "Emme tue monivuotisia osahankkeita (esim. EU-hankkeita); emme tue poliittisia tai uskonnollisia organisaatioita; Oomi voi harkintansa mukaan pidättäytyä kokonaan tuen antamisesta."
     }
   ],
   "evidence": {
     "applicant_types": {
       "source_url": "https://oomi.fi/luontorahasto",
-      "quote": "Luontorahaston avulla tuemme yhdistyksiä, järjestöjä ja yksityisiä toimijoita, joiden tekemä arvokas työ tukee luonnon monimuotoisuutta ja ehkäisee luontokatoa ruohonjuuritasolla.",
+      "quote": "tuemme yhdistyksiä, järjestöjä ja yksityisiä toimijoita, joiden tekemä arvokas työ tukee luonnon monimuotoisuutta",
       "checked_at": "2026-12-16",
       "method": "page"
     },
