@@ -5,7 +5,10 @@
     "name": "The National Lottery Heritage Fund",
     "url": "https://www.heritagefund.org.uk/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "The National Lottery Heritage Fund",
+    "url": "https://www.heritagefund.org.uk"
+  },
   "parent": null,
   "url": "https://www.heritagefund.org.uk/funding/strategic-initiatives/landscape-connections",
   "summary": "A GBP 150 million initiative for about 20 long-term nature-recovery projects in UK Protected Landscapes, led by not-for-profits or partnerships they lead, with grants up to GBP 10 million.",
@@ -41,6 +44,7 @@
     },
     { "rule": "Project delivery phase lasts no more than eight years", "kind": "project" }
   ],
+  "co_finance": { "min_share": 5, "applies_to": "Both phases: 5% below £1m, 10% above £1m" },
   "after_award": { "reports": "quarterly" },
   "calls": [
     {
@@ -61,6 +65,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.heritagefund.org.uk/funding/national-lottery-heritage-grants-250k-10m",
+      "quote": "National Lottery Heritage Grants is our funding programme for all types of heritage projects in the UK.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.heritagefund.org.uk/funding/strategic-initiatives/landscape-connections",
       "quote": "Applications are open to not-for-profit organisations, and partnerships led by not-for-profit organisations, from across the UK.",
@@ -170,6 +180,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-16",
-  "co_finance": { "min_share": 5, "applies_to": "Both phases: 5% below £1m, 10% above £1m" }
+  "checked_at": "2026-12-16"
 }
