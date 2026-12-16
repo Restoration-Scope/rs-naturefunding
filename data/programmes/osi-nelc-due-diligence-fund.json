@@ -2,7 +2,10 @@
   "id": "osi-nelc-due-diligence-fund",
   "name": "Open Space Institute New England Land Conservation Due Diligence Fund",
   "funder": { "name": "Open Space Institute", "url": "https://www.openspaceinstitute.org/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Open Space Institute",
+    "url": "https://www.openspaceinstitute.org"
+  },
   "parent": null,
   "url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
   "summary": "Grants for small and mid-sized New England land trusts to cover early-stage costs of fee-acquisition conservation projects, up to the contract stage. Awarded quarterly through fall 2027 while funds last.",
@@ -10,7 +13,7 @@
   "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "New England" },
   "access": "direct",
-  "window": "fixed",
+  "window": "rolling",
   "amount": { "currency": "USD", "max": 25000 },
   "co_finance_required": null,
   "reporting": null,
@@ -31,7 +34,7 @@
   "calls": [
     {
       "id": "quarterly-through-fall-2027",
-      "label": "Later quarterly cycles",
+      "label": "Quarterly cycles through Fall 2027",
       "url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
       "status": "open",
       "opens": null,
@@ -39,15 +42,27 @@
       "evidence": {
         "status": {
           "source_url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
-          "quote": "Proposals are accepted on a rolling basis. Please see the Fund's Request for Proposals for quarterly deadlines through Fall 2027.",
+          "quote": "Proposals are accepted on a rolling basis.",
           "checked_at": "2026-12-16",
           "method": "page"
         }
       },
-      "note": "Proposals are accepted on a rolling basis; the Request for Proposals has quarterly deadlines through Fall 2027."
+      "note": "Proposals are accepted on a rolling basis; quarterly deadlines through Fall 2027."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
+      "quote": "Open Space Institute is a 501(c)(3) non-profit organization.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
+      "quote": "supports small and mid-sized land trusts in early-stage project development expenses",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
       "quote": "New England Land Conservation Due Diligence Fund supports small and mid-sized land trusts in early-stage project development expenses",
@@ -69,12 +84,6 @@
     "amount": {
       "source_url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
       "quote": "Grants up to $25,000 will be awarded quarterly through the fall of 2027, while funds are available.",
-      "checked_at": "2026-12-16",
-      "method": "page"
-    },
-    "applicant_types": {
-      "source_url": "https://www.openspaceinstitute.org/new-england-land-conservation-due-diligence-fund",
-      "quote": "supports small and mid-sized land trusts in early-stage project development expenses",
       "checked_at": "2026-12-16",
       "method": "page"
     },
