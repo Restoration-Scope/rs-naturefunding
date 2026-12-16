@@ -11,7 +11,7 @@
   "geography": { "scope": "countries", "countries": ["CA"], "label": "Newfoundland and Labrador" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "CAD", "max": 100000, "per": "year" },
   "pool": { "currency": "CAD", "value": 100000, "period": "year", "qualifier": "up_to" },
   "co_finance_required": null,
   "reporting": null,
@@ -62,6 +62,12 @@
     "window": {
       "source_url": "https://nlhydro.com/community",
       "quote": "If you are interested in applying please complete our application form and return to wetlandproposal@nlh.nl.ca by March 31, 2027 for consideration for the 2027 funding allocation period.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://nlhydro.com/community",
+      "quote": "Hydro will provide up to $100,000 per year in funding to groups and organizations to support wetland conservation and rehabilitation in Newfoundland and Labrador over a 10-year period, from 2024 to 2033.",
       "checked_at": "2026-12-16",
       "method": "page"
     },
