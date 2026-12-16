@@ -7,7 +7,7 @@
   "url": "https://iucnsos.org/initiative/fondation-segre/",
   "summary": "Grants from the Fondation Segré Conservation Action Fund, run by IUCN Save Our Species, for local and national civil society groups doing practical conservation of threatened animal species in Asia, the Pacific, Latin America and the Caribbean, Africa and the Middle East.",
   "approaches": ["species_conservation", "community_conservation"],
-  "applicant_types": ["ngo"],
+  "applicant_types": ["ngo", "indigenous_organization", "community_group", "research_institution"],
   "geography": {
     "scope": "regions",
     "regions": ["asia", "oceania", "latin_america_caribbean", "africa", "middle_east"],
@@ -17,7 +17,11 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "EUR", "max": 50000 },
+  "amount": {
+    "currency": "EUR",
+    "max": 50000,
+    "note": "Up to EUR 7,000 for research support grants"
+  },
   "co_finance_required": null,
   "reporting": null,
   "calls": [],
@@ -30,7 +34,7 @@
     },
     "applicant_types": {
       "source_url": "https://iucnsos.org/initiative/fondation-segre/",
-      "quote": "Up to EUR 50,000 for local and national civil society organisations delivering practical conservation action for Vulnerable, Endangered, or Critically Endangered species.",
+      "quote": "Through targeted calls for proposals aligned with global conservation priorities, the Fund backs local civil society organisations, Indigenous and community groups, and early-career researchers",
       "checked_at": "2026-12-16",
       "method": "page"
     },
