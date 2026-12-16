@@ -23,10 +23,14 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "max": 25000 },
+  "amount": {
+    "currency": "USD",
+    "max": 25000,
+    "note": "based on funding availability, award amounts could be less than requested"
+  },
   "co_finance_required": null,
   "fiscal_sponsor": { "stance": "accepted", "note": "The sponsor is a 501(c)(3)" },
-  "reporting": null,
+  "reporting": "Reporting requirement will be noted in the award letter.",
   "effort": { "steps": ["SmartSimple grant application"] },
   "eligibility": [
     {
@@ -119,13 +123,19 @@
     },
     "amount": {
       "source_url": "https://sbfoundation.org/?p=18200",
-      "quote": "The maximum award for Conservation, Environment and Public Trails grants is $25,000.",
+      "quote": "The maximum award for Conservation, Environment and Public Trails grants is $25,000. Please note that based on funding availability, award amounts could be less than requested.",
       "checked_at": "2026-12-16",
       "method": "page"
     },
     "fiscal_sponsor": {
       "source_url": "https://sbfoundation.org/?p=18200",
       "quote": "Organizations must be certified as tax exempt under Section 501(c)(3) of the Internal Revenue Code or use a fiscal sponsor with 501(c)(3) tax status.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://sbfoundation.org/?p=18200",
+      "quote": "The grant period is up to one year from the award date and reporting requirement will be noted in the award letter.",
       "checked_at": "2026-12-16",
       "method": "page"
     },
