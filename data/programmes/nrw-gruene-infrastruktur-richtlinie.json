@@ -2,7 +2,10 @@
   "id": "nrw-gruene-infrastruktur-richtlinie",
   "name": "Förderung gemäß der Grüne-Infrastruktur-Richtlinie (GI RL)",
   "funder": { "name": "Land Nordrhein-Westfalen", "url": "https://www.land.nrw/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Ministerium für Umwelt, Naturschutz und Verkehr",
+    "url": "https://recht.nrw.de/lrmb/verwaltungsvorschrift/28072023-richtlinien-ueber-die-gewaehrung-von-zuwendung-zur-schaffung"
+  },
   "parent": null,
   "url": "https://www.bra.nrw.de/umwelt-gesundheit-arbeitsschutz/umwelt/natur-und-landschaftsschutz-fischerei/foerderungen-im-natur-und-landschaftsschutz/foerderung-gemaess-der-gruene-infrastruktur-richtlinie",
   "summary": "North Rhine-Westphalia funds creating and restoring green infrastructure: open habitats, near-natural waters, floodplains and wetland rewetting, de-sealing and biodiversity measures. Recognised conservation associations and foundations can apply; usually 80% of costs.",
@@ -11,9 +14,13 @@
   "geography": { "scope": "countries", "countries": ["DE"], "label": "Nordrhein-Westfalen" },
   "access": "direct",
   "window": "rolling",
-  "amount": { "currency": "EUR", "min": 10000, "note": "Minimum EUR 50,000 for municipalities" },
+  "amount": {
+    "currency": "EUR",
+    "min": 10000,
+    "note": "Bagatellgrenze 10 000 Euro, 50 000 Euro for municipalities"
+  },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "Recipients must submit a usage report (Verwendungsnachweis) using the prescribed forms, including financial statements and a progress report.",
   "effort": { "steps": ["Application", "Administrative and nature conservation review"] },
   "eligibility": [
     {
@@ -71,6 +78,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://recht.nrw.de/lrmb/verwaltungsvorschrift/28072023-richtlinien-ueber-die-gewaehrung-von-zuwendung-zur-schaffung",
+      "quote": "Runderlass des Ministeriums für Umwelt, Naturschutz und Verkehr Vom 28. Juni 2023",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.bra.nrw.de/umwelt-gesundheit-arbeitsschutz/umwelt/natur-und-landschaftsschutz-fischerei/foerderungen-im-natur-und-landschaftsschutz/foerderung-gemaess-der-gruene-infrastruktur-richtlinie",
       "quote": "Gemeinden, Gemeindeverbände aus Nordrhein-Westfalen Trägervereine von biologischen Stationen, Träger von Naturparken, Stiftungen mit dem Satzungszweck Naturschutz",
@@ -95,9 +108,21 @@
       "checked_at": "2026-12-16",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://recht.nrw.de/lrmb/verwaltungsvorschrift/28072023-richtlinien-ueber-die-gewaehrung-von-zuwendung-zur-schaffung",
+      "quote": "Die Bagatellgrenze für eine Zuwendung beträgt bei Gemeinden, Gemeindeverbänden und anderen Gebietskörperschaften des öffentlichen Rechts 50 000 Euro und im Übrigen 10 000 Euro.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "co_finance_required": {
       "source_url": "https://recht.nrw.de/lrmb/verwaltungsvorschrift/28072023-richtlinien-ueber-die-gewaehrung-von-zuwendung-zur-schaffung",
       "quote": "Die Höhe der Zuwendung beträgt grundsätzlich 80 Prozent der zuwendungsfähigen Ausgaben.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://recht.nrw.de/lrmb/verwaltungsvorschrift/28072023-richtlinien-ueber-die-gewaehrung-von-zuwendung-zur-schaffung",
+      "quote": "Der Nachweis der verwendeten Mittel ist unter Verwendung der Anlage 4 zu Nummer 10 VVG zu § 44 LHO gegenüber der bewilligenden Stelle zu führen.",
       "checked_at": "2026-12-16",
       "method": "page"
     },
@@ -186,13 +211,7 @@
         "checked_at": "2026-12-16",
         "method": "page"
       }
-    ],
-    "amount": {
-      "source_url": "https://recht.nrw.de/lrmb/verwaltungsvorschrift/28072023-richtlinien-ueber-die-gewaehrung-von-zuwendung-zur-schaffung",
-      "quote": "Die Bagatellgrenze für eine Zuwendung beträgt bei Gemeinden, Gemeindeverbänden und anderen Gebietskörperschaften des öffentlichen Rechts 50 000 Euro und im Übrigen 10 000 Euro.",
-      "checked_at": "2026-12-16",
-      "method": "page"
-    }
+    ]
   },
   "checked_at": "2026-12-16"
 }
