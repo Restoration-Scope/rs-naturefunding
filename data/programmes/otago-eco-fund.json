@@ -2,7 +2,7 @@
   "id": "otago-eco-fund",
   "name": "ECO Fund (Environment Community Otago Funding)",
   "funder": { "name": "Otago Regional Council", "url": "https://www.orc.govt.nz/" },
-  "administered_by": null,
+  "administered_by": { "name": "Otago Regional Council", "url": "https://www.orc.govt.nz" },
   "parent": null,
   "url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund",
   "summary": "Annual contestable grants from Otago Regional Council for community-led projects that protect, enhance or promote the environment in Otago, including biodiversity scaling-up, weed removal and revegetation. The 2026 round has closed.",
@@ -44,6 +44,11 @@
     },
     { "rule": "Project is not for commercial or private gain", "kind": "project" }
   ],
+  "after_award": { "reports": "interim_and_final" },
+  "documents": [
+    "Management agreements or landowner written permissions",
+    "Supplier quotes for expenses over $500 (two over $2,000)"
+  ],
   "calls": [
     {
       "id": "2026",
@@ -75,6 +80,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/terms-conditions",
+      "quote": "The Otago Regional Council may, at its discretion, include an additional amount to cover GST within the approved grant funding, provided sufficient information has been supplied to support and verify the GST component claimed.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/eligibility",
       "quote": "Registered charitable trusts Yes Yes Yes Yes Yes Yes Resident and ratepayer groups No Yes No Yes No Yes Unincorporated groups No Yes No Yes No Yes Iwi / hapū",
@@ -169,6 +180,14 @@
         "method": "page"
       }
     ],
+    "after_award": [
+      {
+        "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/terms-conditions",
+        "quote": "Submitting progress reports (where applicable) and a final report on project outcomes to ORC within a specified timeframe, accounting for how funds were spent",
+        "checked_at": "2026-12-03",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/eco-fund-faqs",
@@ -182,20 +201,7 @@
         "checked_at": "2026-12-03",
         "method": "page"
       }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/terms-conditions",
-        "quote": "Submitting progress reports (where applicable) and a final report on project outcomes to ORC within a specified timeframe, accounting for how funds were spent",
-        "checked_at": "2026-12-03",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-03",
-  "documents": [
-    "Management agreements or landowner written permissions",
-    "Supplier quotes for expenses over $500 (two over $2,000)"
-  ],
-  "after_award": { "reports": "interim_and_final" }
+  "checked_at": "2026-12-03"
 }
