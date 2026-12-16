@@ -2,7 +2,10 @@
   "id": "oekofonds-energie-thun",
   "name": "Ökofonds Energie Thun",
   "funder": { "name": "Energie Thun AG", "url": "https://energiethun.ch/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Energie Thun AG",
+    "url": "https://energiethun.ch/unser-engagement/oekofonds/"
+  },
   "parent": null,
   "url": "https://energiethun.ch/unser-engagement/oekofonds/",
   "summary": "Environmental fund of a Thun utility that pays for projects in the Thun region such as habitat for endangered species and river improvements. Applications are sent by form ahead of twice-yearly committee meetings.",
@@ -11,7 +14,7 @@
   "geography": { "scope": "countries", "countries": ["CH"], "label": "Region Thun" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "CHF", "max": 3000 },
   "co_finance_required": false,
   "reporting": null,
   "effort": { "steps": ["Completed application form sent by email"] },
@@ -75,6 +78,18 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://energiethun.ch/unser-engagement/oekofonds/",
+      "quote": "Möglich machen es unter anderem die Ökofonds der Energie Thun AG und der BKW AG in Zusammenarbeit mit der Kraftwerk Augand AG.",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://energiethun.ch/app/uploads/2026/05/2026-04-01_Reglement-Oekofonds.pdf",
+      "quote": "Projekte der öffentlichen Hand und Organisationen im Umfeld des Kraftwerks (siehe Wirkungsraum) ökologisch unterstützt bzw. finanziert werden",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://energiethun.ch/unser-engagement/oekofonds/",
       "quote": "Sie haben vor, die Region Thun ökologischer zu machen?",
@@ -93,9 +108,9 @@
       "checked_at": "2026-12-16",
       "method": "page"
     },
-    "applicant_types": {
-      "source_url": "https://energiethun.ch/app/uploads/2026/05/2026-04-01_Reglement-Oekofonds.pdf",
-      "quote": "Projekte der öffentlichen Hand und Organisationen im Umfeld des Kraftwerks (siehe Wirkungsraum) ökologisch unterstützt bzw. finanziert werden",
+    "amount": {
+      "source_url": "https://energiethun.ch/unser-engagement/oekofonds/",
+      "quote": "Beitragsgesuch Ökofonds bis CHF 3'000.00",
       "checked_at": "2026-12-16",
       "method": "page"
     },
