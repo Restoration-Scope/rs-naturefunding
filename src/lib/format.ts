@@ -152,6 +152,12 @@ export function pastGrantsText(g: Programme['past_grants']): string | null {
 }
 
 /** The line under it: how many and when, as the funder gives them. "Among 42 grants, 2024 round." */
+/** "about 1 in 10 (12 of 116, 2026/2027)", from the funder's own count. */
+export function oddsText(o: Programme['odds']): string | null {
+  if (!o) return null
+  return `about 1 in ${Math.round(o.applied / o.funded)} (${o.funded.toLocaleString('en')} of ${o.applied.toLocaleString('en')}, ${o.period})`
+}
+
 export function pastGrantsNote(g: Programme['past_grants']): string | null {
   if (!g) return null
   const count = g.examples && g.total ? `Among ${g.total.toLocaleString('en')} grants` : null
