@@ -11,9 +11,9 @@
   "geography": { "scope": "countries", "countries": ["NO"], "label": "Eastern Norway (Østlandet)" },
   "access": "direct",
   "window": "rolling",
-  "amount": null,
+  "amount": { "currency": "NOK", "max": 50000 },
   "co_finance_required": null,
-  "reporting": "Grantees submit a final report on use of funds; it must be filed before applying again",
+  "reporting": "Grantees must submit a final report before they can apply again.",
   "effort": {
     "steps": [
       "Contact funder first for national projects outside Eastern Norway",
@@ -111,9 +111,15 @@
       "checked_at": "2026-12-17",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://sparebankstiftelsen.no/soke-og-rapportere/",
+      "quote": "Beløp inntil 50.000 kroner har løpende søknadsfrist.",
+      "checked_at": "2026-12-17",
+      "method": "page"
+    },
     "reporting": {
       "source_url": "https://sparebankstiftelsen.no/soke-og-rapportere/",
-      "quote": "dersom tidligere søknad ble innvilget må dere ha sendt inn sluttrapport før dere kan søke igjen",
+      "quote": "dersom tidligere søknad ble innvilget må dere ha sendt inn sluttrapport før dere kan søke igjen.",
       "checked_at": "2026-12-17",
       "method": "page"
     },
