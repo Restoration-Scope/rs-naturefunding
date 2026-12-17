@@ -11,7 +11,7 @@
   "geography": { "scope": "countries", "countries": ["NO"], "label": "Eastern Norway (Østlandet)" },
   "access": "direct",
   "window": "rolling",
-  "amount": null,
+  "amount": { "currency": "NOK", "max": 50000 },
   "co_finance_required": null,
   "reporting": "Grantees submit a final report on use of funds; it must be filed before applying again",
   "effort": {
@@ -108,6 +108,12 @@
     "window": {
       "source_url": "https://sparebankstiftelsen.no/soke-og-rapportere/",
       "quote": "Beløp inntil 50.000 kroner har løpende søknadsfrist. Du kan sende inn søknaden når som helst, bortsett fra i perioden 21. november til 31. desember.",
+      "checked_at": "2026-12-17",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://sparebankstiftelsen.no/om-oss/om-soknadsprosessen-og-oppfolging-av-mottakerne/",
+      "quote": "For søknadsbeløp til og med 50 000 kroner",
       "checked_at": "2026-12-17",
       "method": "page"
     },
