@@ -14,7 +14,13 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "Oregon" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "min": 1000, "max": 5000, "typical": true },
+  "amount": {
+    "currency": "USD",
+    "min": 1000,
+    "max": 5000,
+    "typical": true,
+    "note": "larger grants may be considered for unique or special applications."
+  },
   "co_finance_required": null,
   "fiscal_sponsor": {
     "stance": "accepted",
@@ -73,6 +79,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://oregoncf.org/grants-and-scholarships/grants/oregon-parks-foundation-fund",
+      "quote": "the Oregon Parks Foundation became the Oregon Parks Foundation Fund (OPFF), a community advised fund of the Oregon Community Foundation (OCF).",
+      "checked_at": "2026-12-17",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://oregoncf.org/grants-and-scholarships/grants/oregon-parks-foundation-fund",
       "quote": "The committee accepts applications from private, tax-exempt nonprofits and public agencies within the state of Oregon",
@@ -112,12 +124,6 @@
     "reporting": {
       "source_url": "https://oregoncf.org/grants-and-scholarships/grants/oregon-parks-foundation-fund",
       "quote": "will be expected to report on the use of the funds nine months following the award date.",
-      "checked_at": "2026-12-17",
-      "method": "page"
-    },
-    "administered_by": {
-      "source_url": "https://oregoncf.org/grants-and-scholarships/grants/oregon-parks-foundation-fund",
-      "quote": "the Oregon Parks Foundation became the Oregon Parks Foundation Fund (OPFF), a community advised fund of the Oregon Community Foundation (OCF).",
       "checked_at": "2026-12-17",
       "method": "page"
     },
