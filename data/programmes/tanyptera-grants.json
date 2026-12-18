@@ -18,9 +18,15 @@
   },
   "access": "direct",
   "window": "rolling",
-  "amount": { "currency": "GBP", "max": 1000, "typical": true },
+  "amount": {
+    "currency": "GBP",
+    "max": 1000,
+    "typical": true,
+    "note": "but more ambitious projects will be considered"
+  },
+  "pool": { "currency": "GBP", "value": 10000, "period": "year", "label": "available this year" },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "Successful applicants must provide a short written report or a blog about their findings, published on the website; an annual update is required for projects spanning more than one year.",
   "effort": { "steps": ["Application", "Steering group review and decision"] },
   "eligibility": [
     {
@@ -54,6 +60,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
+      "quote": "This site is a product of the Tanyptera Project at National Museums Liverpool. The project is funded externally by Tanyptera Trust.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
       "quote": "Individuals, recording groups and conservation organisations",
@@ -63,6 +75,12 @@
     "geography": {
       "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
       "quote": "This should relate to Cheshire, Lancashire, Merseyside and Greater Manchester.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "access": {
+      "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
+      "quote": "Individuals, groups and not-for-profit recording organisations are encouraged to apply.",
       "checked_at": "2026-12-18",
       "method": "page"
     },
@@ -78,21 +96,15 @@
       "checked_at": "2026-12-18",
       "method": "page"
     },
-    "access": {
-      "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
-      "quote": "Individuals, groups and not-for-profit recording organisations are encouraged to apply.",
-      "checked_at": "2026-12-18",
-      "method": "page"
-    },
-    "administered_by": {
-      "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
-      "quote": "This site is a product of the Tanyptera Project at National Museums Liverpool. The project is funded externally by Tanyptera Trust.",
-      "checked_at": "2026-12-18",
-      "method": "page"
-    },
     "pool": {
       "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
       "quote": "We have £10,000 available this year",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.northwestinvertebrates.org.uk/grants/",
+      "quote": "We would like successful applicants to provide a short written report or a blog about their findings and all reports will be published on this website.",
       "checked_at": "2026-12-18",
       "method": "page"
     },
@@ -153,6 +165,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-04",
-  "pool": { "currency": "GBP", "value": 10000, "period": "year", "label": "available this year" }
+  "checked_at": "2026-12-04"
 }
