@@ -5,17 +5,20 @@
     "name": "Washington Recreation and Conservation Office (Salmon Recovery Funding Board)",
     "url": "https://rco.wa.gov/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Washington Recreation and Conservation Office (Salmon Recovery Funding Board)",
+    "url": "https://rco.wa.gov"
+  },
   "parent": null,
   "url": "https://rco.wa.gov/grant/salmon-recovery/",
   "summary": "Annual Washington State grants to restore degraded salmon habitat and protect high-quality habitat, open to nonprofits, regional fisheries enhancement groups, tribes and others, ranked through local lead entities.",
   "approaches": ["freshwater", "coastal_marine", "species_conservation"],
   "applicant_types": [
-    "ngo",
-    "community_group",
-    "indigenous_organization",
     "government",
-    "individual"
+    "indigenous_organization",
+    "individual",
+    "ngo",
+    "community_group"
   ],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Washington State" },
   "access": "direct",
@@ -23,10 +26,18 @@
   "amount": {
     "currency": "USD",
     "min": 5000,
-    "note": "Applicants may request any amount above $5,000; design-only projects without match are capped at $350,000"
+    "note": "Applicants may request any amount greater than $5,000; design-only projects without match are capped at $350,000"
   },
   "co_finance_required": true,
   "reporting": null,
+  "effort": {
+    "steps": [
+      "Contact the local lead entity coordinator",
+      "Application materials, before the site visit",
+      "Site visit, on the lead entity schedule",
+      "Final application in PRISM"
+    ]
+  },
   "eligibility": [
     {
       "rule": "Project addresses goals and actions in a regional recovery plan or lead entity strategy",
@@ -42,6 +53,7 @@
     "min_share": 15,
     "applies_to": "Riparian planting projects below minimum riparian buffer widths"
   },
+  "after_award": { "reports": "twice_yearly" },
   "documents": [
     "Project cost estimate",
     "Landowner acknowledgement, for land the applicant does not own",
@@ -81,9 +93,15 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
+      "quote": "The Salmon Recovery Funding Board approves the grants.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
-      "quote": "Native American tribes Private landowners Nonprofit organizations",
+      "quote": "Who May Apply? Local agencies Special purpose districts, such as port, park and recreation, conservation, and school districts State agencies Native American tribes Private landowners Nonprofit organizations Regional fisheries enhancement groups",
       "checked_at": "2026-12-18",
       "method": "page"
     },
@@ -117,6 +135,32 @@
       "checked_at": "2026-12-18",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
+        "quote": "Contact the local lead entity coordinator to learn about application deadlines and requirements.",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      },
+      {
+        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
+        "quote": "Application Materials Due Before Site Visit",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      },
+      {
+        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
+        "quote": "Lead entities establish their own schedules not on this website for required grant cycle steps including site visits, rating, and ranking.",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      },
+      {
+        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
+        "quote": "Applications Due June 22, 2026 Applications Due by Noon.",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
@@ -143,6 +187,14 @@
       "checked_at": "2026-12-18",
       "method": "page"
     },
+    "after_award": [
+      {
+        "source_url": "https://rco.wa.gov/wp-content/uploads/2019/05/SAL-Manual18.pdf",
+        "quote": "Sponsors are required to enter two progress reports a year for all funded projects using the PRISM online progress reporting tool.",
+        "checked_at": "2026-12-13",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://rco.wa.gov/wp-content/uploads/2026/01/SAL-AppA-ApplicationChecklist.pdf",
@@ -192,50 +244,7 @@
         "checked_at": "2026-12-13",
         "method": "page"
       }
-    ],
-    "effort": [
-      {
-        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
-        "quote": "Contact the local lead entity coordinator to learn about application deadlines and requirements.",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      },
-      {
-        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
-        "quote": "Application Materials Due Before Site Visit",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      },
-      {
-        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
-        "quote": "Lead entities establish their own schedules not on this website for required grant cycle steps including site visits, rating, and ranking.",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      },
-      {
-        "source_url": "https://rco.wa.gov/grant/salmon-recovery/",
-        "quote": "Applications Due June 22, 2026 Applications Due by Noon.",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://rco.wa.gov/wp-content/uploads/2019/05/SAL-Manual18.pdf",
-        "quote": "Sponsors are required to enter two progress reports a year for all funded projects using the PRISM online progress reporting tool.",
-        "checked_at": "2026-12-13",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-12",
-  "effort": {
-    "steps": [
-      "Contact the local lead entity coordinator",
-      "Application materials, before the site visit",
-      "Site visit, on the lead entity schedule",
-      "Final application in PRISM"
-    ]
-  },
-  "after_award": { "reports": "twice_yearly" }
+  "checked_at": "2026-12-12"
 }
