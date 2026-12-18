@@ -14,6 +14,14 @@
   "amount": null,
   "co_finance_required": false,
   "reporting": null,
+  "effort": {
+    "steps": [
+      "Pre-application",
+      "Full application, if invited",
+      "Technical review and scoring of eligible full applications",
+      "WCB board funding decision"
+    ]
+  },
   "eligibility": [
     {
       "rule": "Project provides biodiversity, climate action or public access benefits",
@@ -62,6 +70,22 @@
           "method": "page"
         }
       }
+    },
+    {
+      "id": "grant-opportunities",
+      "label": "WCB Grant Opportunities",
+      "url": "https://wcb.ca.gov/Grants",
+      "status": "unknown",
+      "opens": null,
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://wcb.ca.gov/Programs/Stream-Flow-Enhancement",
+          "quote": "Information about applying for grants can be found on the WCB Grant Opportunities page.",
+          "checked_at": "2026-12-18",
+          "method": "page"
+        }
+      }
     }
   ],
   "evidence": {
@@ -83,6 +107,32 @@
       "checked_at": "2026-12-18",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
+        "quote": "Applicants will first submit a Pre-application.",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      },
+      {
+        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
+        "quote": "WCB staff will select Pre-applications to move forward and will invite the selected applicants to submit Full Applications.",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      },
+      {
+        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
+        "quote": "All eligible and complete Full Applications will be evaluated and scored by technical reviewers, which will include representatives from WCB, CDFW, and others as appropriate.",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      },
+      {
+        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
+        "quote": "The final funding decisions will be made by the WCB voting board.",
+        "checked_at": "2026-12-18",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
@@ -141,32 +191,6 @@
         "method": "page"
       }
     ],
-    "effort": [
-      {
-        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
-        "quote": "Applicants will first submit a Pre-application.",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      },
-      {
-        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
-        "quote": "WCB staff will select Pre-applications to move forward and will invite the selected applicants to submit Full Applications.",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      },
-      {
-        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
-        "quote": "All eligible and complete Full Applications will be evaluated and scored by technical reviewers, which will include representatives from WCB, CDFW, and others as appropriate.",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      },
-      {
-        "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=199421&inline",
-        "quote": "The final funding decisions will be made by the WCB voting board.",
-        "checked_at": "2026-12-18",
-        "method": "page"
-      }
-    ],
     "documents": [
       {
         "source_url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200790&inline",
@@ -176,13 +200,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18",
-  "effort": {
-    "steps": [
-      "Pre-application",
-      "Full application, if invited",
-      "Technical review and scoring of eligible full applications",
-      "WCB board funding decision"
-    ]
-  }
+  "checked_at": "2026-12-18"
 }
