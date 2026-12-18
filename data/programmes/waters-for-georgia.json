@@ -21,7 +21,11 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": {
+    "currency": "USD",
+    "max": 1500000,
+    "note": "Total funding for this cycle is expected to be $1,500,000."
+  },
   "pool": {
     "currency": "USD",
     "value": 1500000,
@@ -59,7 +63,6 @@
       "status": "closed",
       "opens": null,
       "deadline": null,
-      "note": "Concept stage was scheduled for August to October 2026; the page states no concept deadline",
       "evidence": {
         "status": {
           "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants/waters-for-georgia.html",
@@ -67,16 +70,11 @@
           "checked_at": "2026-12-18",
           "method": "page"
         }
-      }
+      },
+      "note": "Concept stage was scheduled for August to October 2026; the page states no concept deadline"
     }
   ],
   "evidence": {
-    "pool": {
-      "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants/waters-for-georgia.html",
-      "quote": "Total funding for this cycle is expected to be $1,500,000.",
-      "checked_at": "2026-12-18",
-      "method": "page"
-    },
     "administered_by": {
       "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants/waters-for-georgia.html",
       "quote": "The program is administered on behalf of the Georgia Power Foundation by the Bonneville Environmental Foundation (BEF)",
@@ -104,6 +102,18 @@
     "window": {
       "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants/waters-for-georgia.html",
       "quote": "Grant cycles occur every other year (odd years), and focuses on two-three regions within the state.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants/waters-for-georgia.html",
+      "quote": "Total funding for this cycle is expected to be $1,500,000.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "pool": {
+      "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants/waters-for-georgia.html",
+      "quote": "Total funding for this cycle is expected to be $1,500,000.",
       "checked_at": "2026-12-18",
       "method": "page"
     },
