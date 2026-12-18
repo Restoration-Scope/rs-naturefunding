@@ -10,8 +10,8 @@
   "applicant_types": ["ngo", "government", "indigenous_organization"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "California" },
   "access": "direct",
-  "window": "unspecified",
-  "amount": null,
+  "window": "fixed",
+  "amount": { "currency": "USD", "max": 1300000, "note": "Total estimated available funding" },
   "co_finance_required": false,
   "reporting": null,
   "effort": {
@@ -80,6 +80,18 @@
     "access": {
       "source_url": "https://wcb.ca.gov/Grants",
       "quote": "WCB is now accepting pre-applications through the new WCB Project Portal.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://www.grants.ca.gov/grants/forest-conservation",
+      "quote": "Open Date: 5/10/22 00:00",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.grants.ca.gov/grants/forest-conservation",
+      "quote": "Total estimated available funding The total projected dollar amount of the grant. $1,300,000.00",
       "checked_at": "2026-12-18",
       "method": "page"
     },
