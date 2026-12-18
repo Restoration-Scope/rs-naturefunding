@@ -2,7 +2,10 @@
   "id": "truckee-river-fund",
   "name": "Truckee River Fund (Community Foundation of Northern Nevada)",
   "funder": { "name": "Community Foundation of Northern Nevada", "url": "https://nevadafund.org/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Community Foundation of Northern Nevada",
+    "url": "https://nevadafund.org"
+  },
   "parent": null,
   "url": "https://nevadafund.org/nonprofits/request-proposals/",
   "summary": "Grants for projects that protect and improve water quality in the Truckee River watershed, such as invasive species control, erosion reduction, revegetation after fire and creek rehabilitation. Registered nonprofits and government entities apply.",
@@ -18,7 +21,7 @@
   "amount": { "currency": "USD", "min": 5000, "max": 100000, "typical": true },
   "pool": { "currency": "USD", "value": 400000, "period": "round", "qualifier": "about" },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "Grantees must sign a grant agreement and comply with the reporting requirements stipulated in that agreement.",
   "effort": { "steps": ["Proposal submission"] },
   "eligibility": [
     {
@@ -68,9 +71,9 @@
     }
   ],
   "evidence": {
-    "pool": {
+    "administered_by": {
       "source_url": "https://nevadafund.org/nonprofits/request-proposals/",
-      "quote": "The funding available for this RFP cycle is approximately $400,000",
+      "quote": "The Community Foundation of Northern Nevada is accepting proposals for grants from the Truckee River Fund.",
       "checked_at": "2026-12-18",
       "method": "page"
     },
@@ -104,9 +107,21 @@
       "checked_at": "2026-12-18",
       "method": "page"
     },
+    "pool": {
+      "source_url": "https://nevadafund.org/nonprofits/request-proposals/",
+      "quote": "The funding available for this RFP cycle is approximately $400,000",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
     "co_finance_required": {
       "source_url": "https://nevadafund.org/nonprofits/request-proposals/",
       "quote": "All applicants must provide a match of at least 25% for the dollars requested.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://nevadafund.org/nonprofits/request-proposals/",
+      "quote": "All grantees will be required to sign a grant agreement stipulating their agreement to all applicable terms, conditions, and reporting requirements.",
       "checked_at": "2026-12-18",
       "method": "page"
     },
