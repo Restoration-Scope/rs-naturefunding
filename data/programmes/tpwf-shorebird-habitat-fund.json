@@ -2,12 +2,15 @@
   "id": "tpwf-shorebird-habitat-fund",
   "name": "TPWF Shorebird Habitat Management and Restoration Fund",
   "funder": { "name": "Texas Parks and Wildlife Foundation", "url": "https://www.tpwf.org/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Texas Parks and Wildlife Foundation",
+    "url": "https://www.tpwf.org"
+  },
   "parent": null,
   "url": "https://www.tpwf.org/projects/shmrf/",
   "summary": "Grants to restore and enhance shorebird habitat on Texas public lands, funded by the Knobloch Family Foundation. NGOs and government-sponsored partners working with public land managers can apply.",
   "approaches": ["species_conservation", "coastal_marine", "wetlands"],
-  "applicant_types": ["ngo"],
+  "applicant_types": ["ngo", "government"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "Texas" },
   "access": "direct",
   "window": "rolling",
@@ -55,6 +58,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.tpwf.org/projects/shmrf/",
+      "quote": "TPWF has launched the Shorebird Habitat Management and Restoration Fund (SHMRF) with generous funding from the Knobloch Family Foundation.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.tpwf.org/projects/shmrf/",
       "quote": "eligible applicants include non-governmental organizations or government-sponsored partners working alongside city, county, state, or federal land managers",
@@ -73,15 +82,15 @@
       "checked_at": "2026-12-18",
       "method": "page"
     },
-    "amount": {
-      "source_url": "https://www.tpwf.org/projects/shmrf/",
-      "quote": "The fund offers targeted grants ranging from $5,000 to $30,000 per project",
-      "checked_at": "2026-12-18",
-      "method": "page"
-    },
     "window": {
       "source_url": "https://www.tpwf.org/wp-content/uploads/2026/08/SHMRF-Application_July-2026.pdf",
       "quote": "Applications are accepted on a rolling basis. Grants will be available until funds are expended.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.tpwf.org/projects/shmrf/",
+      "quote": "The fund offers targeted grants ranging from $5,000 to $30,000 per project",
       "checked_at": "2026-12-18",
       "method": "page"
     },
