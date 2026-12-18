@@ -2,7 +2,7 @@
   "id": "svensk-vatmarksfond",
   "name": "Svensk Våtmarksfond grants",
   "funder": { "name": "Stiftelsen Svensk Våtmarksfond", "url": "https://vatmarksfonden.se/" },
-  "administered_by": null,
+  "administered_by": { "name": "Våtmarksfonden", "url": "https://vatmarksfonden.se" },
   "parent": null,
   "url": "https://vatmarksfonden.se/bidrag/",
   "summary": "Swedish wetland fund that supports projects to create or improve wetlands, prioritising bird life, plus wetland research and species protection, usually co-funding rather than paying in full.",
@@ -25,7 +25,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "10 June or 1 December in the year before the project starts",
       "evidence": {
         "status": {
           "source_url": "https://vatmarksfonden.se/wp-content/uploads/2022/11/Att-soka-medel.pdf",
@@ -39,10 +38,23 @@
           "checked_at": "2026-12-17",
           "method": "page"
         }
-      }
+      },
+      "recurring": "10 June or 1 December in the year before the project starts"
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://vatmarksfonden.se/bidrag/",
+      "quote": "Våtmarksfonden kan ge bidrag till våtmarksprojekt och till forskning i hela landet.",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://vatmarksfonden.se/wp-content/uploads/2022/11/Att-soka-medel.pdf",
+      "quote": "Medel från fonden kan sökas av markägare, privatpersoner, föreningar eller annan sammanslutning.",
+      "checked_at": "2026-12-17",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://vatmarksfonden.se/bidrag/",
       "quote": "Våtmarksfonden kan ge bidrag till våtmarksprojekt och till forskning i hela landet.",
@@ -53,12 +65,6 @@
       "source_url": "https://vatmarksfonden.se/bidrag/",
       "quote": "Du är hjärtligt välkommen med din ansökan.",
       "checked_at": "2026-12-18",
-      "method": "page"
-    },
-    "applicant_types": {
-      "source_url": "https://vatmarksfonden.se/wp-content/uploads/2022/11/Att-soka-medel.pdf",
-      "quote": "Medel från fonden kan sökas av markägare, privatpersoner, föreningar eller annan sammanslutning.",
-      "checked_at": "2026-12-17",
       "method": "page"
     },
     "window": {
