@@ -5,7 +5,10 @@
     "name": "Toyama Prefecture (Forest Policy Division, 水と緑の森づくり税)",
     "url": "https://www.pref.toyama.jp/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Toyama Prefecture (Forest Policy Division)",
+    "url": "https://www.pref.toyama.jp/1603/moridukuriteian.html"
+  },
   "parent": null,
   "url": "https://www.pref.toyama.jp/1603/kendodukuri/shinrinkasen/shinrin/moridukuri/jigyou/teian.html",
   "summary": "Grants from Toyama's Water and Green forest tax for citizen groups' own forest projects in the prefecture: forest and bamboo-grove upkeep, forest education, wood use and forest-space use. Full cost up to JPY 200,000, three quarters above, capped at JPY 500,000.",
@@ -49,6 +52,7 @@
     },
     { "rule": "Members of the group carry out the project themselves", "kind": "capacity" }
   ],
+  "co_finance": { "min_share": 25, "applies_to": "Eligible costs above JPY 200,000" },
   "after_award": { "reports": "final" },
   "documents": [
     "Project location map (about 1:50,000) and detail map (about 1:5,000)",
@@ -75,6 +79,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.pref.toyama.jp/1603/moridukuriteian.html",
+      "quote": "富山県では、「水と緑の森づくり税」を活用し、令和8年度に県民の皆さんが自ら企画し、実践する森づくり事業を募集します。",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.pref.toyama.jp/1603/moridukuriteian.html",
       "quote": "提案した事業を会員自らで実施することのできる団体、グループなどです。",
@@ -83,8 +93,8 @@
     },
     "geography": {
       "source_url": "https://www.pref.toyama.jp/1603/moridukuriteian.html",
-      "quote": "県内の森林内での活動を主とし、次のいずれかを目的とする事業とします。",
-      "checked_at": "2026-11-20",
+      "quote": "県内の森林内での活動を主 とし、次のいずれかを目的とする事業とします。",
+      "checked_at": "2026-12-18",
       "method": "page"
     },
     "access": {
@@ -175,6 +185,12 @@
         "method": "page"
       }
     ],
+    "co_finance": {
+      "source_url": "https://www.pref.toyama.jp/1603/moridukuriteian.html",
+      "quote": "補助の対象となる経費のうち20万円までは10分の10以内、20万円を越える部分についてはその4分の3以内(上限額50万円)",
+      "checked_at": "2026-12-18",
+      "method": "page"
+    },
     "after_award": [
       {
         "source_url": "https://www.pref.toyama.jp/documents/12380/jissiyouryou.pdf",
@@ -196,14 +212,7 @@
         "checked_at": "2026-12-12",
         "method": "page"
       }
-    ],
-    "co_finance": {
-      "source_url": "https://www.pref.toyama.jp/1603/moridukuriteian.html",
-      "quote": "補助の対象となる経費のうち20万円までは10分の10以内、20万円を越える部分についてはその4分の3以内(上限額50万円)",
-      "checked_at": "2026-12-18",
-      "method": "page"
-    }
+    ]
   },
-  "checked_at": "2026-11-20",
-  "co_finance": { "min_share": 25, "applies_to": "Eligible costs above JPY 200,000" }
+  "checked_at": "2026-12-12"
 }
