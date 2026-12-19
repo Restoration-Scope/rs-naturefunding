@@ -5,7 +5,7 @@
     "name": "Elinvoimakeskus (Finnish state regional centres)",
     "url": "https://elinvoimakeskus.fi/"
   },
-  "administered_by": null,
+  "administered_by": { "name": "Elinvoimakeskus", "url": "https://elinvoimakeskus.fi" },
   "parent": null,
   "url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
   "summary": "State grant for caring for archipelago nature and landscape in designated Finnish island municipalities: restoring traditional habitats, controlling invasive species and nature surveys, plus repair of traditional island buildings.",
@@ -21,7 +21,27 @@
   "amount": null,
   "co_finance_required": true,
   "reporting": null,
+  "effort": { "steps": ["Grant application"], "due": ["2026-12-09"] },
+  "eligibility": [
+    {
+      "rule": "Individuals live in the archipelago. Associations and foundations support its conservation or environmental care.",
+      "kind": "legal"
+    }
+  ],
+  "co_finance": {
+    "min_share": 20,
+    "applies_to": "Environmental care projects; building repairs need 50%"
+  },
   "after_award": { "reports": "final" },
+  "documents": [
+    "Proof of site ownership, e.g. title deed",
+    "Photographs of the site and its surroundings",
+    "Itemised cost estimate",
+    "Location map",
+    "Proof of signing authority, for organisations",
+    "Powers of attorney from all owners, if applying for an owner or if the site has several owners.",
+    "Professional condition assessment or repair plan for extensive and demanding building repairs."
+  ],
   "calls": [
     {
       "id": "2026",
@@ -53,6 +73,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
+      "quote": "Avustuksen myöntää elinvoimakeskus ja sen maksaa KEHA-keskus.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
       "quote": "Avustusta voivat hakea saariston asukkaat, paikalliset luonnonsuojelu- ja ympäristöjärjestöt sekä erilaiset yhdistykset ja säätiöt, jotka edistävät saariston luonnonsuojelua tai ympäristöhoitoa.",
@@ -83,6 +109,14 @@
       "checked_at": "2026-12-19",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
+        "quote": "Voit hakea avustusta ajalla 26.10.–9.12.2026.",
+        "checked_at": "2026-12-19",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
@@ -91,6 +125,12 @@
         "method": "page"
       }
     ],
+    "co_finance": {
+      "source_url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
+      "quote": "Saariston ympäristönhoidon hankkeille voidaan myöntää enintään 80 prosenttia hyväksytyistä kustannuksista ja saaristossa sijaitsevien rakennusten korjauksiin enintään 50 prosenttia hyväksytyistä toimenpiteistä ja materiaaleista.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "after_award": [
       {
         "source_url": "https://sa01elysuomifilomakkeet.blob.core.windows.net/blobsuomifilomakkeet/keha/keha90g1_fi_maksatushakemus_rakennus_ymp%C3%A4rist%C3%B6_vesisto.pdf",
@@ -142,41 +182,7 @@
         "checked_at": "2026-12-19",
         "method": "page"
       }
-    ],
-    "effort": [
-      {
-        "source_url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
-        "quote": "Voit hakea avustusta ajalla 26.10.–9.12.2026.",
-        "checked_at": "2026-12-19",
-        "method": "page"
-      }
-    ],
-    "co_finance": {
-      "source_url": "https://elinvoimakeskus.fi/avustus-saariston-ymparistonhoitoon",
-      "quote": "Saariston ympäristönhoidon hankkeille voidaan myöntää enintään 80 prosenttia hyväksytyistä kustannuksista ja saaristossa sijaitsevien rakennusten korjauksiin enintään 50 prosenttia hyväksytyistä toimenpiteistä ja materiaaleista.",
-      "checked_at": "2026-12-19",
-      "method": "page"
-    }
+    ]
   },
-  "checked_at": "2026-12-19",
-  "co_finance": {
-    "min_share": 20,
-    "applies_to": "Environmental care projects; building repairs need 50%"
-  },
-  "eligibility": [
-    {
-      "rule": "Individuals live in the archipelago. Associations and foundations support its conservation or environmental care.",
-      "kind": "legal"
-    }
-  ],
-  "documents": [
-    "Proof of site ownership, e.g. title deed",
-    "Photographs of the site and its surroundings",
-    "Itemised cost estimate",
-    "Location map",
-    "Proof of signing authority, for organisations",
-    "Powers of attorney from all owners, if applying for an owner or if the site has several owners.",
-    "Professional condition assessment or repair plan for extensive and demanding building repairs."
-  ],
-  "effort": { "steps": ["Grant application"], "due": ["2026-12-09"] }
+  "checked_at": "2026-12-19"
 }
