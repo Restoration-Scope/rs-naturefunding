@@ -5,16 +5,19 @@
     "name": "West Virginia Department of Environmental Protection",
     "url": "https://dep.wv.gov/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "West Virginia Department of Environmental Protection",
+    "url": "https://grants.wv.gov"
+  },
   "parent": null,
   "url": "https://grants.wv.gov/grants/Pages/grantdetails.aspx?grantid=86",
   "summary": "Small seed grants from West Virginia's environmental agency to local watershed groups, for community projects that improve streams and watersheds.",
   "approaches": ["freshwater", "community_conservation"],
-  "applicant_types": ["community_group"],
+  "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "West Virginia" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "min": 5000, "max": 5000 },
+  "amount": { "currency": "USD", "min": 5000, "max": 5000, "note": "seed grants" },
   "co_finance_required": null,
   "reporting": null,
   "eligibility": [{ "rule": "Is a 501 C(3) organization or partners with one", "kind": "legal" }],
@@ -43,9 +46,15 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://grants.wv.gov/grants/Pages/grantdetails.aspx?grantid=86",
+      "quote": "Division: Department of Environmental Protection Division of Water and Waste Management/Office of Water Resources",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://grants.wv.gov/grants/Pages/grantdetails.aspx?grantid=86",
-      "quote": "SPP is a grant program created to support the efforts of local watershed groups. A Stream Partner is a community-based organization comprised of local citizens, industry, environmental groups, sportsmen, government, landowners and more.",
+      "quote": "Entity Eligible to Apply for Grant: 501 C(3) or partner with a 501 C(3) organization",
       "checked_at": "2026-12-19",
       "method": "page"
     },
@@ -69,7 +78,7 @@
     },
     "amount": {
       "source_url": "https://grants.wv.gov/grants/Pages/grantdetails.aspx?grantid=86",
-      "quote": "The Legislature appropriates an annual $100,000 from general revenue funds to be distributed as $5,000 seed grants to these organizations to complete watershed improvement projects.",
+      "quote": "The Legislature appropriates an annual $100,000 from general revenue funds to be distributed as $5,000 seed grants to these organizations",
       "checked_at": "2026-12-19",
       "method": "page"
     },
