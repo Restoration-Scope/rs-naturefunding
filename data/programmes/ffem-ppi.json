@@ -27,9 +27,9 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
-  "co_finance_required": null,
-  "reporting": null,
+  "amount": { "currency": "EUR", "min": 500000, "max": 1500000 },
+  "co_finance_required": true,
+  "reporting": "grantees must include results monitoring and evaluation",
   "effort": {
     "steps": ["Initial proposal", "Full application, if shortlisted", "Selection committee review"]
   },
@@ -90,6 +90,24 @@
       "source_url": "https://www.programmeppi.org/le-ppi/",
       "quote": "Cette nouvelle phase du programme vise la mise en œuvre d'environ 80 projets dans 28 pays d'Afrique Centrale et de l'Ouest à travers 8 appels à projets.",
       "checked_at": "2026-12-13",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://ffem.fr/en/frequently-asked-questions",
+      "quote": "request a contribution ranging from €500,000 to €1,500,000",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://ffem.fr/en/frequently-asked-questions",
+      "quote": "Include co-financing: present a budget that complies with the FFEM's maximum funding contribution rate, which ranges from 30% to 50%",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://ffem.fr/en/frequently-asked-questions",
+      "quote": "FFEM‑funded projects, which receive a minimum contribution of €500,000, must include results monitoring and evaluation",
+      "checked_at": "2026-12-19",
       "method": "page"
     },
     "effort": [
