@@ -2,7 +2,7 @@
   "id": "yukon-river-panel-re-fund",
   "name": "Restoration and Enhancement (R&E) Fund",
   "funder": { "name": "Yukon River Panel", "url": "https://www.yukonriverpanel.com/" },
-  "administered_by": null,
+  "administered_by": { "name": "Yukon River Panel", "url": "https://www.yukonriverpanel.com" },
   "parent": null,
   "url": "https://www.yukonriverpanel.com/restoration-enhancement-fund/r-e-fund-call-for-proposals/",
   "summary": "Calls for proposals funding restoration and enhancement of Yukon River salmon stocks and habitat, including stock restoration, sonar and stewardship projects.",
@@ -20,6 +20,10 @@
       "Panel review, with questions or recommendations to proponents"
     ]
   },
+  "eligibility": [
+    { "rule": "Past R&E Fund grantees are in good standing", "kind": "track_record" }
+  ],
+  "documents": ["Project budget form"],
   "calls": [
     {
       "id": "2027",
@@ -45,6 +49,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.yukonriverpanel.com/restoration-enhancement-fund/r-e-fund-call-for-proposals/",
+      "quote": "The Yukon River Panel is issuing this Call for Proposals for projects beginning in 2027.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.yukonriverpanel.com/restoration-enhancement-fund/r-e-fund-call-for-proposals/",
       "quote": "Private, non-profit, and public sector applicants are encouraged to apply.",
@@ -100,9 +110,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-13",
-  "eligibility": [
-    { "rule": "Past R&E Fund grantees are in good standing", "kind": "track_record" }
-  ],
-  "documents": ["Project budget form"]
+  "checked_at": "2026-12-13"
 }
