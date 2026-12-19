@@ -17,7 +17,11 @@
   "geography": { "scope": "countries", "countries": ["GB"], "label": "Wiltshire, England" },
   "access": "direct",
   "window": "rolling",
-  "amount": { "currency": "GBP", "max": 5000 },
+  "amount": {
+    "currency": "GBP",
+    "max": 5000,
+    "note": "up to £5000 for main grants; up to £500 for small grants"
+  },
   "co_finance_required": null,
   "reporting": null,
   "effort": {
@@ -61,7 +65,6 @@
       "status": "open",
       "opens": null,
       "deadline": null,
-      "note": "Funding round meetings in 2027 are scheduled for 19 April and 18 October; applications need to be received at least two weeks prior.",
       "evidence": {
         "status": {
           "source_url": "https://wwce.org/community/apply-for-a-grant/",
@@ -69,7 +72,8 @@
           "checked_at": "2026-12-19",
           "method": "page"
         }
-      }
+      },
+      "note": "Funding round meetings in 2027 are scheduled for 19 April and 18 October; applications need to be received at least two weeks prior."
     }
   ],
   "evidence": {
@@ -105,7 +109,7 @@
     },
     "amount": {
       "source_url": "https://wwce.org/community/apply-for-a-grant/",
-      "quote": "Projects seeking up to £5000 can apply using our grant application form",
+      "quote": "Projects seeking up to £5000 can apply using our grant application form, while those in need of a smaller boost of up to £500 can use our small grants application form.",
       "checked_at": "2026-12-19",
       "method": "page"
     },
