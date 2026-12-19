@@ -2,7 +2,10 @@
   "id": "zeeland-sknl",
   "name": "Subsidie Kwaliteitsimpuls Natuur en Landschap (SKNL)",
   "funder": { "name": "Provincie Zeeland", "url": "https://www.zeeland.nl/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Gedeputeerde Staten van Zeeland",
+    "url": "https://lokaleregelgeving.overheid.nl/CVDR63791/"
+  },
   "parent": null,
   "url": "https://www.zeeland.nl/subsidie-aanvragen/overzicht-subsidieregelingen/subsidieregeling-kwaliteitsimpuls-natuur-en-landschap",
   "summary": "Provincial subsidy for converting farmland to nature, creating new nature and improving the quality of existing nature inside the Natuurnetwerk Zeeland, paid to terrain-managing organisations and landowners there.",
@@ -10,7 +13,7 @@
   "applicant_types": ["ngo", "individual"],
   "geography": { "scope": "countries", "countries": ["NL"], "label": "Zeeland" },
   "access": "direct",
-  "window": "unspecified",
+  "window": "rolling",
   "amount": {
     "currency": "EUR",
     "max": 20000,
@@ -18,7 +21,7 @@
     "note": "Per hectare, for creating new nature and improving existing nature"
   },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "jaarlijks een schriftelijk verslag over de inhoudelijke en financiële voortgang, tenzij alle inrichtingsmaatregelen binnen één jaar na subsidieverlening zijn afgerond",
   "eligibility": [
     { "rule": "Land is within Natuurnetwerk Zeeland", "kind": "project" },
     {
@@ -26,8 +29,23 @@
       "kind": "legal"
     }
   ],
+  "co_finance": {
+    "min_share": 5,
+    "applies_to": "Investment subsidy, unless the province allows 100% for habitat-type works"
+  },
+  "after_award": { "reports": "yearly" },
+  "documents": [
+    "Investment plan: site, goal, measures, area and rationale",
+    "Investment plan timeline, itemised budget and site maps (1:10,000 or finer)"
+  ],
   "calls": [],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
+      "quote": "Gedeputeerde Staten kunnen een subsidieplafond vaststellen voor de investeringssubsidies, bedoeld in artikel 8, alsmede een subsidieplafond voor de subsidie functieverandering, bedoeld in artikel 15.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.zeeland.nl/subsidie-aanvragen/overzicht-subsidieregelingen/subsidieregeling-kwaliteitsimpuls-natuur-en-landschap",
       "quote": "Voor terreinbeherende organisaties en particulieren die grond bezitten binnen het natuurnetwerk zeeland",
@@ -46,10 +64,28 @@
       "checked_at": "2026-12-17",
       "method": "page"
     },
+    "window": {
+      "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
+      "quote": "Gedurende het gehele jaar kunnen aanvragen worden ingediend.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "amount": {
       "source_url": "https://www.zeeland.nl/subsidie-aanvragen/overzicht-subsidieregelingen/subsidieregeling-kwaliteitsimpuls-natuur-en-landschap",
       "quote": "Voor de inrichting van nieuwe natuur en het verbeteren van de kwaliteit van bestaande natuur geldt een maximum van € 20.000/ha.",
       "checked_at": "2026-12-17",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
+      "quote": "2. De subsidie is maximaal 95% van de subsidiabele kosten.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
+      "quote": "brengt jaarlijks een schriftelijk verslag uit aan Gedeputeerde Staten over de inhoudelijke en financiële voortgang van de activiteiten, tenzij alle inrichtingsmaatregelen binnen één jaar na subsidieverlening zijn afgerond;",
+      "checked_at": "2026-12-19",
       "method": "page"
     },
     "eligibility": [
@@ -66,18 +102,20 @@
         "method": "page"
       }
     ],
-    "co_finance_required": {
-      "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
-      "quote": "2. De subsidie is maximaal 95% van de subsidiabele kosten.",
-      "checked_at": "2026-12-19",
-      "method": "page"
-    },
     "co_finance": {
       "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
       "quote": "2. De subsidie is maximaal 95% van de subsidiabele kosten. 3. Gedeputeerde Staten kunnen, in afwijking van het tweede lid, bepalen dat de investeringssubsidie als bedoeld in artikel 8, eerste lid, onderdeel f, maximaal 100% van de subsidiabele kosten bedraagt.",
       "checked_at": "2026-12-19",
       "method": "page"
     },
+    "after_award": [
+      {
+        "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
+        "quote": "brengt jaarlijks een schriftelijk verslag uit aan Gedeputeerde Staten over de inhoudelijke en financiële voortgang van de activiteiten, tenzij alle inrichtingsmaatregelen binnen één jaar na subsidieverlening zijn afgerond",
+        "checked_at": "2026-12-19",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
@@ -91,24 +129,7 @@
         "checked_at": "2026-12-19",
         "method": "page"
       }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://lokaleregelgeving.overheid.nl/CVDR63791/",
-        "quote": "brengt jaarlijks een schriftelijk verslag uit aan Gedeputeerde Staten over de inhoudelijke en financiële voortgang van de activiteiten, tenzij alle inrichtingsmaatregelen binnen één jaar na subsidieverlening zijn afgerond",
-        "checked_at": "2026-12-19",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-17",
-  "co_finance": {
-    "min_share": 5,
-    "applies_to": "Investment subsidy, unless the province allows 100% for habitat-type works"
-  },
-  "documents": [
-    "Investment plan: site, goal, measures, area and rationale",
-    "Investment plan timeline, itemised budget and site maps (1:10,000 or finer)"
-  ],
-  "after_award": { "reports": "yearly" }
+  "checked_at": "2026-12-17"
 }
