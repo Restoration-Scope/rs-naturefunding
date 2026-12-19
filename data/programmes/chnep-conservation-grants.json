@@ -14,9 +14,9 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "CHNEP 10-county region" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "min": 500, "max": 9999 },
+  "amount": { "currency": "USD", "min": 500, "max": 9999, "note": "reimbursement-based" },
   "co_finance_required": false,
-  "reporting": null,
+  "reporting": "grantees must submit all deliverables, a final report, and an invoice by close of business on September 1, 2027",
   "effort": {
     "steps": ["Application by email", "CHNEP evaluates application"],
     "due": ["2026-12-01", null]
@@ -50,19 +50,19 @@
       "id": "fy27",
       "label": "FY27 Conservation Grants",
       "url": "https://www.chnep.org/chnep-conservation-grants",
-      "status": "open",
+      "status": "closed",
       "opens": "2026-10-01",
       "deadline": { "date": "2027-03-31", "text": "before April 1, 2027" },
       "evidence": {
         "status": {
           "source_url": "https://www.chnep.org/chnep-conservation-grants",
-          "quote": "Applications for FY27 will open October 1, 2026 and are due before December 1, 2026 for a January 2027 award notice. Applications submitted after December 1, 2026, but before April 1, 2027, will receive a May 2027 award notice.",
+          "quote": "Due to applications exceeding funding, CHNEP Conservation Grants for 2027 are closed.",
           "checked_at": "2026-12-19",
           "method": "page"
         },
         "opens": {
           "source_url": "https://www.chnep.org/chnep-conservation-grants",
-          "quote": "Applications for FY27 will open October 1, 2026",
+          "quote": "Applications for FY27 will open October 1, 2026 and are due before December 1, 2026 for a January 2027 award notice.",
           "checked_at": "2026-12-19",
           "method": "page"
         },
@@ -73,7 +73,7 @@
           "method": "page"
         }
       },
-      "note": "First round due before December 1, 2026; later applications until April 1, 2027 get a May 2027 award notice."
+      "note": "First round due before December 1, 2026; later applications until April 1, 2027 receive a May 2027 award notice. Grants for 2027 are closed due to exceeding funding."
     }
   ],
   "evidence": {
@@ -110,6 +110,12 @@
     "co_finance_required": {
       "source_url": "https://www.chnep.org/_files/ugd/252fd8_77974166fd224bae90d9d164a953830f.docx?dn=9.25.26%20CHNEP%20Conservation%20Grant%20Application%20FY2027.docx",
       "quote": "Match is not required, but proposals showing matching fund commitment through in-kind services (such as volunteer hours), or direct funding from other sources will receive special consideration.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.chnep.org/chnep-conservation-grants",
+      "quote": "FY27 awarded projects should conclude before September 1, 2027 with all deliverables and an invoice turned in by close of business that day.",
       "checked_at": "2026-12-19",
       "method": "page"
     },
