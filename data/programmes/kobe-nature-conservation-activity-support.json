@@ -5,7 +5,10 @@
     "name": "City of Kobe, Environment Bureau, Nature Environment Division (神戸市 環境局 自然環境課)",
     "url": "https://www.city.kobe.lg.jp/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Kobe City Environment Bureau, Natural Environment Division",
+    "url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html"
+  },
   "parent": null,
   "url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
   "summary": "City subsidy for non-profit groups based in Kobe that control invasive species, protect rare wild species or conserve native ecosystems. Up to JPY 100,000 per activity, for about 10 groups on a first-come basis.",
@@ -13,16 +16,35 @@
   "applicant_types": ["ngo", "community_group"],
   "geography": { "scope": "countries", "countries": ["JP"], "label": "Kobe" },
   "access": "unspecified",
-  "window": "unspecified",
-  "amount": {
-    "currency": "JPY",
-    "max": 100000,
-    "note": "Per activity; applies to the biodiversity conservation activity category."
-  },
+  "window": "fixed",
+  "amount": { "currency": "JPY", "max": 100000, "note": "Per activity" },
   "co_finance_required": null,
-  "reporting": null,
-  "calls": [],
+  "reporting": "Grantees must submit an activity report (実績報告書) using the specified form.",
+  "calls": [
+    {
+      "id": "akamimi-turtle-control-2026",
+      "label": "Akamimi Turtle Control Activity",
+      "url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
+      "status": "closed",
+      "opens": null,
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
+          "quote": "受付を終了しました。",
+          "checked_at": "2026-12-19",
+          "method": "page"
+        }
+      }
+    }
+  ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
+      "quote": "神戸市環境局自然環境課",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
       "quote": "市内で自然環境の保全活動に取り組む団体に、活動経費等の一部を補助しています。",
@@ -35,9 +57,21 @@
       "checked_at": "2026-12-19",
       "method": "page"
     },
+    "window": {
+      "source_url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
+      "quote": "活動の対象期間 2026年4月1日(水曜)~2027年2月26日(金曜)",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "amount": {
       "source_url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
       "quote": "補助金額 1活動につき100,000円を上限とする。",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.city.kobe.lg.jp/a66324/kurashi/recycle/biodiversity/hojokin.html",
+      "quote": "実績報告書(生物多様性保全活動・水辺清掃活動用)(様式第7号)",
       "checked_at": "2026-12-19",
       "method": "page"
     }
