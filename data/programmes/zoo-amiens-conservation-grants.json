@@ -2,7 +2,7 @@
   "id": "zoo-amiens-conservation-grants",
   "name": "Zoo d'Amiens Métropole conservation project grants",
   "funder": { "name": "Zoo d'Amiens Métropole", "url": "https://www.zoo-amiens.fr/" },
-  "administered_by": null,
+  "administered_by": { "name": "Zoo d'Amiens Métropole", "url": "https://www.zoo-amiens.fr" },
   "parent": null,
   "url": "https://www.zoo-amiens.fr/nos-engagements",
   "summary": "Grants from a French zoo, up to €3,000 per project, for concrete, measurable field conservation projects that benefit at least one IUCN Red List threatened species (VU/EN/CR/EW), ideally led by local actors and benefiting local people. Projects apply by email.",
@@ -10,7 +10,7 @@
   "applicant_types": null,
   "geography": null,
   "access": "direct",
-  "window": "unspecified",
+  "window": "fixed",
   "amount": { "currency": "EUR", "max": 3000, "note": "Maximum per project for the year" },
   "pool": { "currency": "EUR", "value": 12000, "period": "year", "label": "2026" },
   "co_finance_required": null,
@@ -60,9 +60,21 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.zoo-amiens.fr/nos-engagements",
+      "quote": "Le zoo d'Amiens Métropole soutient en parallèle des projets de conservation in situ.",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
     "access": {
       "source_url": "https://www.zoo-amiens.fr/nos-engagements",
       "quote": "Si vous souhaitez proposer un projet et faire une demande de subvention, merci de nous renvoyer à l'adresse suivante",
+      "checked_at": "2026-12-19",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://www.zoo-amiens.fr/nos-engagements",
+      "quote": "Le zoo d'Amiens Métropole étudie les dossiers de demande de financement une fois par an, en début d'année (n-1).",
       "checked_at": "2026-12-19",
       "method": "page"
     },
