@@ -14,7 +14,7 @@
   "geography": { "scope": "countries", "countries": ["AT"], "label": "Austria" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "EUR", "max": 500000, "note": "total for the second call" },
   "co_finance_required": null,
   "reporting": null,
   "effort": { "steps": ["Project submission"], "due": ["2027-01-27"] },
@@ -47,9 +47,32 @@
           "method": "page"
         }
       }
+    },
+    {
+      "id": "1",
+      "label": "First call",
+      "url": "https://www.bluehendesoesterreich.at/WIN-landwirtschaft",
+      "status": "closed",
+      "opens": null,
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://www.bluehendesoesterreich.at/WIN-landwirtschaft",
+          "quote": "Mit der ersten Ausschreibung von WIN #landwirtschaft wurden im Mai 2026 15 Projekte aus ganz Österreich mit insgesamt 500.000 Euro ausgezeichnet.",
+          "checked_at": "2026-12-19",
+          "method": "page"
+        }
+      },
+      "note": "15 projects awarded with a total of 500,000 Euro"
     }
   ],
   "evidence": {
+    "applicant_types": {
+      "source_url": "https://www.bluehendesoesterreich.at/WIN-landwirtschaft",
+      "quote": "Eingeladen sind Bäuerinnen, Bauern, landwirtschaftliche Initiativen und alle, die etwas für Naturschutz in der Landwirtschaft bewegen wollen.",
+      "checked_at": "2026-11-30",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.bluehendesoesterreich.at/WIN-landwirtschaft",
       "quote": "wurden im Mai 2026 15 Projekte aus ganz Österreich mit insgesamt 500.000 Euro ausgezeichnet",
@@ -68,10 +91,10 @@
       "checked_at": "2026-11-30",
       "method": "page"
     },
-    "applicant_types": {
+    "amount": {
       "source_url": "https://www.bluehendesoesterreich.at/WIN-landwirtschaft",
-      "quote": "Eingeladen sind Bäuerinnen, Bauern, landwirtschaftliche Initiativen und alle, die etwas für Naturschutz in der Landwirtschaft bewegen wollen.",
-      "checked_at": "2026-11-30",
+      "quote": "In der zweiten Ausschreibung von WIN #landwirtschaft werden bis zu 500.000 Euro vergeben.",
+      "checked_at": "2026-12-19",
       "method": "page"
     },
     "effort": [
