@@ -21,9 +21,22 @@
   "co_finance_required": true,
   "reporting": null,
   "effort": { "steps": ["LOVA application"] },
+  "eligibility": [
+    {
+      "rule": "Work not started before the county board decides on support, and not already required by law",
+      "kind": "project"
+    }
+  ],
+  "co_finance": { "min_share": 10 },
   "after_award": { "reports": "yearly" },
   "calls": [],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.havochvatten.se/bidrag-utlysningar-och-anslag/havs--och-vattenmiljoanslaget-anslag-111/lova---lokala-vattenvardsprojekt.html",
+      "quote": "Bidraget kan sökas hos länsstyrelsen och går till kommuner, föreningar och andra ideella sammanslutningar.",
+      "checked_at": "2026-12-17",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.havochvatten.se/bidrag-utlysningar-och-anslag/havs--och-vattenmiljoanslaget-anslag-111/lova---lokala-vattenvardsprojekt/du-som-vill-soka-lova-bidrag.html",
       "quote": "Kommuner och ideella sammanslutningar ansöker om LOVA-bidrag hos länsstyrelsen",
@@ -48,12 +61,6 @@
       "checked_at": "2026-12-17",
       "method": "page"
     },
-    "administered_by": {
-      "source_url": "https://www.havochvatten.se/bidrag-utlysningar-och-anslag/havs--och-vattenmiljoanslaget-anslag-111/lova---lokala-vattenvardsprojekt.html",
-      "quote": "Bidraget kan sökas hos länsstyrelsen och går till kommuner, föreningar och andra ideella sammanslutningar.",
-      "checked_at": "2026-12-17",
-      "method": "page"
-    },
     "effort": [
       {
         "source_url": "https://www.havochvatten.se/bidrag-utlysningar-och-anslag/havs--och-vattenmiljoanslaget-anslag-111/lova---lokala-vattenvardsprojekt/du-som-vill-soka-lova-bidrag.html",
@@ -62,6 +69,20 @@
         "method": "page"
       }
     ],
+    "eligibility": [
+      {
+        "source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2009381-om-statligt-stod-till_sfs-2009-381/",
+        "quote": "Stöd får inte 1. avse åtgärder som a) har påbörjats innan länsstyrelsen har beslutat att ge stöd, eller b) följer av skyldighet i lag eller annan författning",
+        "checked_at": "2026-12-20",
+        "method": "page"
+      }
+    ],
+    "co_finance": {
+      "source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2009381-om-statligt-stod-till_sfs-2009-381/",
+      "quote": "Stödet får avse 1. högst 90 procent av kostnaden för projektets stödberättigande åtgärder i fråga om åtgärder som avses i 2 § 1 a, 2. högst 80 procent av kostnaden för projektets stödberättigande åtgärder i fråga om övriga åtgärder som avses i 2 §",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
     "after_award": [
       {
         "source_url": "https://www.havochvatten.se/bidrag-utlysningar-och-anslag/havs--och-vattenmiljoanslaget-anslag-111/lova---lokala-vattenvardsprojekt/du-som-vill-soka-lova-bidrag.html",
@@ -75,28 +96,7 @@
         "checked_at": "2026-12-20",
         "method": "page"
       }
-    ],
-    "co_finance": {
-      "source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2009381-om-statligt-stod-till_sfs-2009-381/",
-      "quote": "Stödet får avse 1. högst 90 procent av kostnaden för projektets stödberättigande åtgärder i fråga om åtgärder som avses i 2 § 1 a, 2. högst 80 procent av kostnaden för projektets stödberättigande åtgärder i fråga om övriga åtgärder som avses i 2 §",
-      "checked_at": "2026-12-20",
-      "method": "page"
-    },
-    "eligibility": [
-      {
-        "source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2009381-om-statligt-stod-till_sfs-2009-381/",
-        "quote": "Stöd får inte 1. avse åtgärder som a) har påbörjats innan länsstyrelsen har beslutat att ge stöd, eller b) följer av skyldighet i lag eller annan författning",
-        "checked_at": "2026-12-20",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-17",
-  "co_finance": { "min_share": 10 },
-  "eligibility": [
-    {
-      "rule": "Work not started before the county board decides on support, and not already required by law",
-      "kind": "project"
-    }
-  ]
+  "checked_at": "2026-12-17"
 }
