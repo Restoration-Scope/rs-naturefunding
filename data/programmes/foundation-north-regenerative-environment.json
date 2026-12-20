@@ -15,7 +15,11 @@
   },
   "access": "direct",
   "window": "rolling",
-  "amount": null,
+  "amount": {
+    "currency": "NZD",
+    "max": 25000,
+    "note": "Quick Response Grants up to $25,000; Community Grants more than $25,000"
+  },
   "co_finance_required": null,
   "reporting": "Submit an impact report within 12 months of the grant.",
   "effort": {
@@ -95,6 +99,12 @@
     "window": {
       "source_url": "https://www.foundationnorth.org.nz/funding",
       "quote": "We have two funding pathways that are open all year, and that you can apply for online at any time",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.foundationnorth.org.nz/funding",
+      "quote": "Quick Response Grants Up to $25,000",
       "checked_at": "2026-12-20",
       "method": "page"
     },
