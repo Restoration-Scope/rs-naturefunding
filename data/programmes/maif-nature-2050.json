@@ -27,7 +27,12 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "EUR", "min": 80000, "max": 500000 },
+  "amount": {
+    "currency": "EUR",
+    "min": 80000,
+    "max": 500000,
+    "note": "les dépenses éligibles au financement de l'appel à projets devant être comprises entre 80 000 € TTC et 500 000 € TTC"
+  },
   "co_finance_required": true,
   "consortium_required": false,
   "reporting": "grantees must report several categories of indicators up to 2050",
@@ -113,7 +118,6 @@
       "status": "upcoming",
       "opens": null,
       "deadline": null,
-      "expected": "septembre 2027",
       "evidence": {
         "status": {
           "source_url": "https://entreprise.maif.fr/engagements/environnement/fonds-maif-pour-le-vivant/appel-a-projets",
@@ -121,7 +125,8 @@
           "checked_at": "2026-12-20",
           "method": "page"
         }
-      }
+      },
+      "expected": "septembre 2027"
     }
   ],
   "evidence": {
