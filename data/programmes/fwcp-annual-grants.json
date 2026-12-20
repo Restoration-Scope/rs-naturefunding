@@ -22,7 +22,7 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "CAD", "max": 1500, "note": "Community Engagement Grant up to $1,500" },
   "co_finance_required": null,
   "reporting": null,
   "effort": {
@@ -72,9 +72,7 @@
       "opens": null,
       "deadline": {
         "date": "2026-11-02",
-        "time": "16:00",
-        "timezone": "America/Vancouver",
-        "text": "Monday, November 2, 4 p.m. PT / 5 p.m. MT"
+        "text": "Our 2026 annual grant intake closed November 2."
       },
       "evidence": {
         "status": {
@@ -89,25 +87,31 @@
           "checked_at": "2026-12-20",
           "method": "page"
         }
-      },
-      "note": "Columbia accepts only last year's multi-year proponents; Columbia and Peace also needed a notice of intent by 11 Sept. New applicants can in practice apply only in Coastal."
+      }
     },
     {
       "id": "year-round",
       "label": "Year-round grants (Community Engagement, Land Securement, Seed)",
       "url": "https://fwcp.ca/apply-for-funding/",
-      "status": "unknown",
+      "status": "open",
       "opens": null,
       "deadline": null,
-      "note": "The page no longer says applications are accepted any time; it only refers previously approved year-round grantees to grant management.",
       "evidence": {
         "status": {
           "source_url": "https://fwcp.ca/apply-for-funding/",
-          "quote": "If you have been approved previously for an annual or year-round grant, follow this link to login to our online grant management system to manage your grant and project.",
+          "quote": "We offer Land Securement Grants all year. You can apply anytime.",
+          "checked_at": "2026-12-20",
+          "method": "page"
+        },
+        "recurring": {
+          "source_url": "https://fwcp.ca/apply-for-funding/",
+          "quote": "You can apply anytime.",
           "checked_at": "2026-12-20",
           "method": "page"
         }
-      }
+      },
+      "recurring": "You can apply anytime.",
+      "note": "Community Engagement Grant of up to $1,500; Land Securement Grants and Seed Grants are available year‑round subject to funding."
     },
     {
       "id": "annual-2027",
@@ -124,7 +128,7 @@
           "method": "page"
         }
       },
-      "note": "Guidance for the 2027-2028 grant intake will be available in July 2027."
+      "expected": "2027"
     }
   ],
   "evidence": {
@@ -149,6 +153,12 @@
     "window": {
       "source_url": "https://fwcp.ca/apply-for-funding/",
       "quote": "What's coming in 2027: We're in the process of renewing our approach to project funding and will be implementing changes for our annual grant intake that opens in 2027.",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://fwcp.ca/apply-for-funding/",
+      "quote": "Apply for a Community Engagement Grant of up to $1,500!",
       "checked_at": "2026-12-20",
       "method": "page"
     },
