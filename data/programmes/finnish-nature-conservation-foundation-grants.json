@@ -5,23 +5,26 @@
     "name": "Suomen Luonnonsuojelun Säätiö (Finnish Foundation for Nature Conservation)",
     "url": "https://luonnonsuojelunsaatio.fi/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Suomen Luonnonsuojelun Säätiö (Finnish Foundation for Nature Conservation)",
+    "url": "https://luonnonsuojelunsaatio.fi"
+  },
   "parent": null,
   "url": "https://luonnonsuojelunsaatio.fi/apurahat/",
   "summary": "Annual grants from several funds for conservation work, surveys, campaigns and research on threatened species, habitats, forests and the Baltic Sea. Open to individuals, working groups and registered organisations; research and thesis grants sit alongside the practical strand.",
   "approaches": ["species_conservation", "community_conservation", "research"],
-  "applicant_types": ["individual", "ngo"],
+  "applicant_types": ["individual", "community_group"],
   "geography": null,
   "access": "direct",
   "window": "fixed",
   "amount": {
     "currency": "EUR",
     "min": 1000,
-    "max": 10000,
-    "note": "Grants for other projects about 1,000–5,000 euros; the board may award larger grants of up to 10,000 euros"
+    "max": 13200,
+    "note": "These grants are at most 10 000 €."
   },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "Grantees must report on the use of the grant within one year of award, via an online form.",
   "effort": {
     "steps": ["Application with attachments", "Foundation board review"],
     "due": ["2027-01-31", null]
@@ -44,6 +47,7 @@
       "kind": "track_record"
     }
   ],
+  "after_award": { "reports": "final" },
   "documents": [
     "Research or work plan",
     "CV or free-form description of previous activities",
@@ -80,6 +84,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://luonnonsuojelunsaatio.fi/apurahat/",
+      "quote": "Suomen Luonnonsuojelun Säätiö rahoittaa luonnonsuojelullisesti vaikuttavaa tutkimusta ja toimintaa.",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://luonnonsuojelunsaatio.fi/apurahat/",
       "quote": "Apurahaa voi hakea yksityishenkilö, työryhmä tai rekisteröity yhteisö.",
@@ -94,13 +104,19 @@
     },
     "window": {
       "source_url": "https://luonnonsuojelunsaatio.fi/apurahat/",
-      "quote": "Seuraava apurahojen hakuaika on 1.12.2026-31.1.2027.",
-      "checked_at": "2026-12-14",
+      "quote": "Apurahojen hakuaika on 1.12.2026-31.1.2027.",
+      "checked_at": "2026-12-20",
       "method": "page"
     },
     "amount": {
       "source_url": "https://luonnonsuojelunsaatio.fi/apurahat/",
-      "quote": "Muihin hankkeisiin myönnettävät apurahat ovat noin 1000-5000 euroa. Säätiön hallitus voi harkinnan mukaan myöntää myös suurempia apurahoja luonnonsuojelua merkittävästi edistäville hankkeille. Nämä apurahat ovat korkeintaan 10 000 euron suuruisia.",
+      "quote": "Haettavana on puolen vuoden 13 200 euron työskentelyapurahoja väitöskirjatyöhön sekä pienempiä apurahoja muuhun tutkimukseen ja toimintaan.",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://luonnonsuojelunsaatio.fi/apurahat/",
+      "quote": "Apurahan käytöstä tulee raportoida viimeistään vuoden kuluttua apurahan myöntämisestä.",
       "checked_at": "2026-12-20",
       "method": "page"
     },
@@ -144,6 +160,14 @@
         "method": "page"
       }
     ],
+    "after_award": [
+      {
+        "source_url": "https://luonnonsuojelunsaatio.fi/raportointi/",
+        "quote": "Kun olet käyttänyt saamasi apurahan, raportoi sen käytöstä Suomen Luonnonsuojelun Säätiölle.",
+        "checked_at": "2026-12-20",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://luonnonsuojelunsaatio.fi/apurahat/",
@@ -163,16 +187,7 @@
         "checked_at": "2026-12-20",
         "method": "page"
       }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://luonnonsuojelunsaatio.fi/raportointi/",
-        "quote": "Kun olet käyttänyt saamasi apurahan, raportoi sen käytöstä Suomen Luonnonsuojelun Säätiölle.",
-        "checked_at": "2026-12-20",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-11-29",
-  "after_award": { "reports": "final" }
+  "checked_at": "2026-11-29"
 }
