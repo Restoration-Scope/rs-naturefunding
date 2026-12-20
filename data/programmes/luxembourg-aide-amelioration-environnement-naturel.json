@@ -5,7 +5,10 @@
     "name": "Ministère de l'Environnement, du Climat et de la Biodiversité (Luxembourg)",
     "url": "https://environnement.public.lu/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Ministère de l'Environnement, du Climat et de la Biodiversité (Luxembourg)",
+    "url": "https://guichet.public.lu/fr/entreprises/financement-aides/aides-environnement/aide-amelioration-environnement.html"
+  },
   "parent": null,
   "url": "https://guichet.public.lu/fr/entreprises/financement-aides/aides-environnement/aide-amelioration-environnement.html",
   "summary": "Standing Luxembourg subsidy for biodiversity works: breeding and resting sites, hedges and trees, fencing, and restoration or upkeep of protected biotopes and habitats. Land managers, municipalities and approved associations apply before works start.",
@@ -14,11 +17,7 @@
   "geography": { "scope": "countries", "countries": ["LU"] },
   "access": "direct",
   "window": "unspecified",
-  "amount": {
-    "currency": "EUR",
-    "min": 250,
-    "note": "Minimum subsidy request of EUR 250 (except for artificial works and structures)"
-  },
+  "amount": { "currency": "EUR", "min": 250, "note": "Minimum subsidy request of EUR 250" },
   "co_finance_required": true,
   "reporting": null,
   "effort": {
@@ -45,6 +44,12 @@
   ],
   "calls": [],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://guichet.public.lu/fr/entreprises/financement-aides/aides-environnement/aide-amelioration-environnement.html",
+      "quote": "Dans un but de protection de la nature et des ressources naturelles, le ministère de l'Environnement accorde des aides financières",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://guichet.public.lu/fr/entreprises/financement-aides/aides-environnement/aide-amelioration-environnement.html",
       "quote": "Ce type d'aide concerne les : gestionnaires de fonds, propriétaires et exploitants ; communes, syndicats de communes et associations agréées.",
@@ -65,7 +70,7 @@
     },
     "amount": {
       "source_url": "https://guichet.public.lu/fr/entreprises/financement-aides/aides-environnement/aide-amelioration-environnement.html",
-      "quote": "doit porter sur un montant de subvention d'au moins 250 euros",
+      "quote": "Toute demande d'allocation d'une subvention (à l'exception des demandes qui concernent les travaux et ouvrages artificiels) doit porter sur un montant de subvention d'au moins 250 euros.",
       "checked_at": "2026-12-20",
       "method": "page"
     },
