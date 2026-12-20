@@ -5,7 +5,10 @@
     "name": "Wetteraukreis, Fachdienst Naturschutz und Landschaftspflege",
     "url": "https://wetteraukreis.de"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Wetteraukreis, Fachdienst Naturschutz und Landschaftspflege",
+    "url": "https://wetteraukreis.de/service/natur-landwirtschaft-wasser/dienstleistungen/zuwendungen-zur-foerderung-von-naturschutzmassnahmen"
+  },
   "parent": null,
   "url": "https://wetteraukreis.de/service/natur-landwirtschaft-wasser/dienstleistungen/zuwendungen-zur-foerderung-von-naturschutzmassnahmen",
   "summary": "The Wetterau district in Hesse funds creating and maintaining valuable habitats such as wetlands, dry grassland, amphibian ponds, stream renaturation, hedges and orchards, plus species recovery. Recognised nature associations, private groups and individuals can apply.",
@@ -23,6 +26,11 @@
     { "rule": "Have no double funding for the measure", "kind": "project" },
     { "rule": "Measure has not started or finished before applying", "kind": "project" }
   ],
+  "co_finance": {
+    "min_share": 30,
+    "applies_to": "Most measures; certified regional seed and plants funded up to 90%"
+  },
+  "after_award": { "reports": "final" },
   "documents": [
     "Declaration that there is no legal duty to create or maintain the measure",
     "Description of the measure, including its timing",
@@ -42,7 +50,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "The 2023 funding rules say applications for the current year must arrive by 31 October; the service page still says 1 September.",
       "evidence": {
         "status": {
           "source_url": "https://wetteraukreis.de/service/natur-landwirtschaft-wasser/dienstleistungen/zuwendungen-zur-foerderung-von-naturschutzmassnahmen",
@@ -56,10 +63,17 @@
           "checked_at": "2026-12-20",
           "method": "page"
         }
-      }
+      },
+      "recurring": "The 2023 funding rules say applications for the current year must arrive by 31 October; the service page still says 1 September."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://wetteraukreis.de/service/natur-landwirtschaft-wasser/dienstleistungen/zuwendungen-zur-foerderung-von-naturschutzmassnahmen",
+      "quote": "Der Wetteraukreis stellt im Rahmen einer eigenen Förderrichtline Geld zur Verfügung",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://wetteraukreis.de/service/natur-landwirtschaft-wasser/dienstleistungen/zuwendungen-zur-foerderung-von-naturschutzmassnahmen",
       "quote": "Antragsberechtigt sind: die nach § 3 Umwelt-Rechtsbehelfsgesetz anerkannten Verbände andere private Gruppen und Privatpersonen, die sich der vorstehenden Aufgaben annehmen Eigentümer/innen und Pächter/innen geeigneter Grundstücke im Einvernehmen mit dem/der Eigentümer/in",
@@ -81,6 +95,12 @@
     "window": {
       "source_url": "https://wetteraukreis.de/service/natur-landwirtschaft-wasser/dienstleistungen/zuwendungen-zur-foerderung-von-naturschutzmassnahmen",
       "quote": "Sie müssen bis spätestens 01. September eines Jahres vorliegen.",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://wetteraukreis.de/fileadmin/2_Service/natur_landschaft/2023_Foerderrichtlinie_Naturschutz_aktuell.pdf",
+      "quote": "Erstattet werden können 1. bis zu 70 % der förderfähigen Kosten je nach Art, Umfang und Erfordernis einer Maßnahme/eines Projekts gemäß Punkt II. dieser Richtlinie, 2. bis zu 90 % der förderfähigen Kosten für Wildsaat- und Pflanzgut aus zertifizierter regionaler Herkunft,",
       "checked_at": "2026-12-20",
       "method": "page"
     },
@@ -112,6 +132,20 @@
         "method": "page"
       }
     ],
+    "co_finance": {
+      "source_url": "https://wetteraukreis.de/fileadmin/2_Service/natur_landschaft/2023_Foerderrichtlinie_Naturschutz_aktuell.pdf",
+      "quote": "Erstattet werden können 1. bis zu 70 % der förderfähigen Kosten je nach Art, Umfang und Erfordernis einer Maßnahme/eines Projekts gemäß Punkt II. dieser Richtlinie, 2. bis zu 90 % der förderfähigen Kosten für Wildsaat- und Pflanzgut aus zertifizierter regionaler Herkunft,",
+      "checked_at": "2026-12-20",
+      "method": "page"
+    },
+    "after_award": [
+      {
+        "source_url": "https://wetteraukreis.de/fileadmin/2_Service/natur_landschaft/2023_Foerderrichtlinie_Naturschutz_aktuell.pdf",
+        "quote": "Nach Abschluss der Maßnahme/des Projekts ist zeitnah ein Abschlussbericht (möglichst mit Fotos) mit einer Aufstellung der tatsächlich angefallenen Kosten, die anhand von Rechnungen und Zahlungsbelegen nachzuweisen sind, vorzulegen.",
+        "checked_at": "2026-12-20",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://wetteraukreis.de/fileadmin/2_Service/natur_landschaft/2023_Foerderrichtlinie_Naturschutz_aktuell.pdf",
@@ -131,32 +165,7 @@
         "checked_at": "2026-12-20",
         "method": "page"
       }
-    ],
-    "co_finance_required": {
-      "source_url": "https://wetteraukreis.de/fileadmin/2_Service/natur_landschaft/2023_Foerderrichtlinie_Naturschutz_aktuell.pdf",
-      "quote": "Erstattet werden können 1. bis zu 70 % der förderfähigen Kosten je nach Art, Umfang und Erfordernis einer Maßnahme/eines Projekts gemäß Punkt II. dieser Richtlinie, 2. bis zu 90 % der förderfähigen Kosten für Wildsaat- und Pflanzgut aus zertifizierter regionaler Herkunft,",
-      "checked_at": "2026-12-20",
-      "method": "page"
-    },
-    "co_finance": {
-      "source_url": "https://wetteraukreis.de/fileadmin/2_Service/natur_landschaft/2023_Foerderrichtlinie_Naturschutz_aktuell.pdf",
-      "quote": "Erstattet werden können 1. bis zu 70 % der förderfähigen Kosten je nach Art, Umfang und Erfordernis einer Maßnahme/eines Projekts gemäß Punkt II. dieser Richtlinie, 2. bis zu 90 % der förderfähigen Kosten für Wildsaat- und Pflanzgut aus zertifizierter regionaler Herkunft,",
-      "checked_at": "2026-12-20",
-      "method": "page"
-    },
-    "after_award": [
-      {
-        "source_url": "https://wetteraukreis.de/fileadmin/2_Service/natur_landschaft/2023_Foerderrichtlinie_Naturschutz_aktuell.pdf",
-        "quote": "Nach Abschluss der Maßnahme/des Projekts ist zeitnah ein Abschlussbericht (möglichst mit Fotos) mit einer Aufstellung der tatsächlich angefallenen Kosten, die anhand von Rechnungen und Zahlungsbelegen nachzuweisen sind, vorzulegen.",
-        "checked_at": "2026-12-20",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-20",
-  "co_finance": {
-    "min_share": 30,
-    "applies_to": "Most measures; certified regional seed and plants funded up to 90%"
-  },
-  "after_award": { "reports": "final" }
+  "checked_at": "2026-12-20"
 }
