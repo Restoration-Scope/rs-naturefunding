@@ -11,9 +11,15 @@
   "geography": { "scope": "countries", "countries": ["CA"], "label": "British Columbia" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "CAD", "max": 10000, "per": "year" },
+  "amount": {
+    "currency": "CAD",
+    "max": 10000,
+    "typical": true,
+    "per": "year",
+    "note": "averaging about $2,500 each"
+  },
   "co_finance_required": true,
-  "reporting": "A report on the activities carried out is required once the project is completed, and a progress report goes with any new application to continue it.",
+  "reporting": "A final grant report detailing activities and expenditures is required within 30 days of project completion or at the end of the five‑year term.",
   "calls": [
     {
       "id": "2027",
@@ -22,8 +28,6 @@
       "status": "upcoming",
       "opens": null,
       "deadline": null,
-      "expected": "January 2027",
-      "recurring": "Intake opens January 15; deadline February 28 at 4:30pm Pacific",
       "evidence": {
         "status": {
           "source_url": "https://hctf.ca/grants/community-grants/",
@@ -37,7 +41,9 @@
           "checked_at": "2026-12-14",
           "method": "page"
         }
-      }
+      },
+      "expected": "January 2027",
+      "recurring": "Intake opens January 15; deadline February 28 at 4:30pm Pacific"
     }
   ],
   "evidence": {
@@ -79,8 +85,8 @@
     },
     "reporting": {
       "source_url": "https://hctf.ca/grants/community-grants/",
-      "quote": "Once your Community Grant project has been completed, a report is required which details the activities that were conducted.",
-      "checked_at": "2026-12-14",
+      "quote": "Grant reports are due within 30 days of project completion or at the end of the five‑year term for all Community Grant projects.",
+      "checked_at": "2026-12-20",
       "method": "page"
     }
   },
