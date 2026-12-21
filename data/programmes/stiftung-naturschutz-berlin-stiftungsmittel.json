@@ -10,13 +10,17 @@
   "url": "https://www.stiftung-naturschutz.de/foerderungen/stiftungsmittel",
   "summary": "Non-repayable grants for projects in Berlin that protect or improve the natural environment, including biodiversity work and environmental education. Individuals and private-law organisations can apply; the 2026 funds are used up.",
   "approaches": ["urban_nature", "species_conservation"],
-  "applicant_types": ["individual", "ngo"],
+  "applicant_types": ["individual", "company"],
   "geography": { "scope": "countries", "countries": ["DE"], "label": "Berlin" },
   "access": "direct",
   "window": "unspecified",
-  "amount": null,
+  "amount": {
+    "currency": "EUR",
+    "max": 1000,
+    "note": "für Projekte bis maximal 1.000 Euro im vereinfachten Verfahren"
+  },
   "co_finance_required": true,
-  "reporting": null,
+  "reporting": "Applicants must submit a completed cost and financing plan with the online application.",
   "effort": {
     "steps": ["Online application", "Review and decision by the foundation board or its delegate"]
   },
@@ -101,9 +105,21 @@
       "checked_at": "2026-12-17",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://www.stiftung-naturschutz.de/foerderungen/stiftungsmittel",
+      "quote": "Förderungen für Projekte bis maximal 1.000 Euro mit einer Laufzeit von bis zu einem Jahr können im vereinfachten Verfahren beantragt werden.",
+      "checked_at": "2026-12-21",
+      "method": "page"
+    },
     "co_finance_required": {
       "source_url": "https://www.stiftung-naturschutz.de/foerderungen/stiftungsmittel/faqs-stiftungsmittel",
       "quote": "Bei den Förderfonds der Stiftung wird ein Eigenanteil von 7 % der förderfähigen Projektkosten gefordert.",
+      "checked_at": "2026-12-21",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.stiftung-naturschutz.de/foerderungen/stiftungsmittel",
+      "quote": "Fügen Sie Ihrem Online-Antrag bitte einen ausgefüllten Kosten- und Finanzierungsplan bei.",
       "checked_at": "2026-12-21",
       "method": "page"
     },
