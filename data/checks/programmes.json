@@ -221,7 +221,10 @@
   },
   "club300-bird-protection": { "reason": null, "failing_sources": [] },
   "cnps-marin-micro-grants": { "reason": null, "failing_sources": [] },
-  "cnra-tribal-nature-based-solutions": { "reason": null, "failing_sources": [] },
+  "cnra-tribal-nature-based-solutions": {
+    "reason": "blocked",
+    "failing_sources": ["cnra-tribal-nature-based-solutions-2"]
+  },
   "coast-funds-stewardship-project-funding": { "reason": null, "failing_sources": [] },
   "coastcare-victoria-community-grants": { "reason": null, "failing_sources": [] },
   "coldwater-heritage-partnership": { "reason": null, "failing_sources": [] },
@@ -511,7 +514,7 @@
   "fondation-francois-sommer-faune-sauvage": { "reason": null, "failing_sources": [] },
   "fondation-franklinia": { "reason": null, "failing_sources": [] },
   "fondation-nature-et-decouvertes": {
-    "reason": "blocked",
+    "reason": "network",
     "failing_sources": ["fondation-nature-et-decouvertes-1"]
   },
   "fondation-patrimoine-naturel-biodiversite": { "reason": null, "failing_sources": [] },
@@ -524,7 +527,13 @@
       "fondazione-capellino-nature-has-no-borders-3"
     ]
   },
-  "fondazione-pavia-bando-ambiente-territorio": { "reason": null, "failing_sources": [] },
+  "fondazione-pavia-bando-ambiente-territorio": {
+    "reason": "timeout",
+    "failing_sources": [
+      "fondazione-pavia-bando-ambiente-territorio-1",
+      "fondazione-pavia-bando-ambiente-territorio-2"
+    ]
+  },
   "fondo-marena-microfinanciamientos": { "reason": null, "failing_sources": [] },
   "fonds-landschaft-schweiz": { "reason": null, "failing_sources": [] },
   "fonds-maupertuis-biodiversity-calls": { "reason": null, "failing_sources": [] },
@@ -577,15 +586,7 @@
     "failing_sources": ["fundacion-mar-adentro-fondo-fma-1", "fundacion-mar-adentro-fondo-fma-2"]
   },
   "fundacion-unicaja-environment-call": { "reason": null, "failing_sources": [] },
-  "fundo-amazonia": {
-    "reason": "network",
-    "failing_sources": [
-      "fundo-amazonia-1",
-      "fundo-amazonia-2",
-      "fundo-amazonia-3",
-      "fundo-amazonia-4"
-    ]
-  },
+  "fundo-amazonia": { "reason": null, "failing_sources": [] },
   "fundo-casa-mata-atlantica-viva": { "reason": null, "failing_sources": [] },
   "fundo-ecos": { "reason": null, "failing_sources": [] },
   "fundo-kayapo-local-projects": { "reason": null, "failing_sources": [] },
@@ -912,13 +913,7 @@
   "luxembourg-aide-amelioration-environnement-naturel": { "reason": null, "failing_sources": [] },
   "lvaf-species-habitat-improvement": { "reason": null, "failing_sources": [] },
   "lvwa-sachsen-anhalt-fischereiabgabe": { "reason": null, "failing_sources": [] },
-  "lvwa-sachsen-anhalt-investiver-naturschutz": {
-    "reason": "http",
-    "failing_sources": [
-      "lvwa-sachsen-anhalt-investiver-naturschutz-4",
-      "lvwa-sachsen-anhalt-investiver-naturschutz-5"
-    ]
-  },
+  "lvwa-sachsen-anhalt-investiver-naturschutz": { "reason": null, "failing_sources": [] },
   "ma-earth-funding-round": { "reason": null, "failing_sources": [] },
   "maeda-ippoen-nature-conservation-grant": { "reason": null, "failing_sources": [] },
   "mahoroba-fund-nara": { "reason": null, "failing_sources": [] },
@@ -1213,16 +1208,10 @@
   "overijssel-aandachtsoorten": { "reason": null, "failing_sources": [] },
   "overijssel-invasieve-exoten": { "reason": null, "failing_sources": [] },
   "oweb-focused-investment-partnerships": { "reason": null, "failing_sources": [] },
-  "oweb-klamath-water-quality-improvements": {
-    "reason": "http",
-    "failing_sources": ["oweb-klamath-water-quality-improvements-3"]
-  },
-  "oweb-land-acquisition-grants": {
-    "reason": "http",
-    "failing_sources": ["oweb-land-acquisition-grants-3"]
-  },
+  "oweb-klamath-water-quality-improvements": { "reason": null, "failing_sources": [] },
+  "oweb-land-acquisition-grants": { "reason": null, "failing_sources": [] },
   "oweb-restoration-grants": { "reason": null, "failing_sources": [] },
-  "oweb-small-grants": { "reason": "http", "failing_sources": ["oweb-small-grants-4"] },
+  "oweb-small-grants": { "reason": null, "failing_sources": [] },
   "pa-dep-growing-greener-plus": { "reason": null, "failing_sources": [] },
   "paddy-pallin-landscape-restoration-grants": { "reason": null, "failing_sources": [] },
   "padi-aware-community-grants": {
