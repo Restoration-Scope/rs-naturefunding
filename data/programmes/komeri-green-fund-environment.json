@@ -14,9 +14,9 @@
   "geography": { "scope": "countries", "countries": ["JP"], "label": "Japan" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "JPY", "max": 30000, "note": "上限なし" },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "Submit activity results and a financial report after the activity ends.",
   "effort": { "steps": ["Application submission", "Selection review"] },
   "eligibility": [
     {
@@ -97,6 +97,18 @@
     "window": {
       "source_url": "https://www.komeri-midori.org/koubo/index.html",
       "quote": "公募期間 2026年8月1日(土)~2026年10月31日(土)",
+      "checked_at": "2026-12-21",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.komeri-midori.org/koubo/index.html",
+      "quote": "助成金額 ・上限なし ・年1回応募可能(同一団体への助成は計5回まで) ・1件につき3万円まで",
+      "checked_at": "2026-12-21",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.komeri-midori.org/koubo/index.html",
+      "quote": "活動終了後に活動の結果、および会計の報告書を提出していただきます。",
       "checked_at": "2026-12-21",
       "method": "page"
     },
