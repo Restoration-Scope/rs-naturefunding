@@ -1,11 +1,9 @@
 # Directory listings (Claude, ChatGPT)
 
-Drafts for the submissions, once mcp.naturefunding.org is live. Bernat approves the text and submits nothing until he
-says so. Requirements as read from the vendors' docs on 2026-11-26:
+The text submitted to each directory. Bernat approves any change before it goes in. Requirements as read from the vendors' docs on 2026-11-26:
 
-- **Claude** (portal claude.ai/directory/manage, any paid plan): no sign-in is fine for public data; every tool needs a
-  `title` and `readOnlyHint`; privacy policy, documentation and support contact; 3+ example prompts. An automatic scan
-  lists it as Community. https://claude.com/docs/connectors/building/submission
+- **Claude**: Community connector, published 2026-12-13. Edit the text at claude.ai/directory/manage/naturefunding (RS
+  org); public page claude.ai/directory/connectors/naturefunding. https://claude.com/docs/connectors/building/submission
 - **ChatGPT** (platform.openai.com/plugins; not approved yet): verified organisation, privacy policy, terms of service
   (naturefunding.org has none yet), support URL, demo video, 5 positive and 3 negative test cases, domain token at
   `/.well-known/openai-apps-challenge` on mcp.naturefunding.org.
