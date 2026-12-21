@@ -2,7 +2,7 @@
   "id": "rewilding-challenge-fund",
   "name": "Rewilding Challenge Fund",
   "funder": { "name": "Rewilding Britain", "url": "https://www.rewildingbritain.org.uk/" },
-  "administered_by": null,
+  "administered_by": { "name": "Rewilding Britain", "url": "https://www.rewildingbritain.org.uk" },
   "parent": null,
   "url": "https://www.rewildingbritain.org.uk/how-to-rewild/funding-for-rewilding/rewilding-challenge-fund",
   "summary": "Annual award of up to £100,000 to one large-scale rewilding project in England, Wales or Scotland, led by a group of landowners, organisations or communities. Cannot fund capital works or land purchase.",
@@ -14,7 +14,7 @@
     "label": "England, Wales and Scotland"
   },
   "access": "direct",
-  "window": "unspecified",
+  "window": "fixed",
   "amount": { "currency": "GBP", "max": 100000, "per": "year" },
   "co_finance_required": null,
   "reporting": null,
@@ -40,7 +40,6 @@
       "status": "upcoming",
       "opens": null,
       "deadline": null,
-      "expected": "2027",
       "evidence": {
         "status": {
           "source_url": "https://www.rewildingbritain.org.uk/how-to-rewild/funding-for-rewilding/rewilding-challenge-fund",
@@ -48,10 +47,17 @@
           "checked_at": "2026-12-21",
           "method": "page"
         }
-      }
+      },
+      "expected": "2027"
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.rewildingbritain.org.uk/how-to-rewild/funding-for-rewilding/rewilding-challenge-fund",
+      "quote": "This £100,000 funding opportunity is awarded by Rewilding Britain to one large-scale rewilding project every year.",
+      "checked_at": "2026-12-21",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.rewildingbritain.org.uk/how-to-rewild/funding-for-rewilding/rewilding-challenge-fund",
       "quote": "We're looking for diverse groups (landowners, sea-users, organisations, communities, businesses, etc.) who want to work together",
@@ -67,6 +73,12 @@
     "access": {
       "source_url": "https://www.rewildingbritain.org.uk/how-to-rewild/funding-for-rewilding/rewilding-challenge-fund",
       "quote": "To apply, your project must be: Based in Britain (England, Wales or Scotland)",
+      "checked_at": "2026-12-21",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://www.rewildingbritain.org.uk/how-to-rewild/funding-for-rewilding/rewilding-challenge-fund",
+      "quote": "Applications are closed and will reopen in 2027.",
       "checked_at": "2026-12-21",
       "method": "page"
     },
