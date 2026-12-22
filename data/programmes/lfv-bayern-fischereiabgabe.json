@@ -17,7 +17,11 @@
   "geography": { "scope": "countries", "countries": ["DE"], "label": "Bavaria" },
   "access": "direct",
   "window": "unspecified",
-  "amount": null,
+  "amount": {
+    "currency": "EUR",
+    "max": 50000,
+    "note": "max per habitat measure (FiAbgaR annex 2.2.1), 80% of eligible expenses"
+  },
   "co_finance_required": true,
   "reporting": "Proof of use within four weeks of completing the measure, and by 15 November of each year at the latest.",
   "effort": {
@@ -115,6 +119,12 @@
       "source_url": "https://www.lfvbayern.de/f%C3%B6rderstelle",
       "quote": "Förderanträge müssen digital über das Förderportal eingereicht werden.",
       "checked_at": "2026-12-18",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.lfvbayern.de/_files/ugd/dedae4_ff966cc07d03418f98ff3c99025843c4.pdf",
+      "quote": "Die Förderung beträgt grundsätzlich 80 % der nachgewiesenen zuwendungsfähigen Ausgaben, höchstens jedoch 50 000 € je Maßnahme.",
+      "checked_at": "2026-12-15",
       "method": "page"
     },
     "co_finance_required": {
