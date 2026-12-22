@@ -2,7 +2,10 @@
   "id": "dbu-meeresnaturschutzfonds",
   "name": "DBU Meeresnaturschutzfonds (North and Baltic Sea)",
   "funder": { "name": "Deutsche Bundesstiftung Umwelt (DBU)", "url": "https://www.dbu.de/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Deutsche Bundesstiftung Umwelt (DBU)",
+    "url": "https://www.dbu.de"
+  },
   "parent": "dbu-projektfoerderung",
   "url": "https://www.dbu.de/foerderung/projektfoerderung/foerderthemen/meeresnaturschutzfonds/",
   "summary": "Marine nature conservation funding theme of a German federal foundation, funding projects since 2025, for protecting threatened marine species and restoring reefs and seagrass meadows in the North Sea and Baltic Sea. Applications go through DBU's online project-funding form.",
@@ -16,7 +19,11 @@
   },
   "access": "direct",
   "window": "rolling",
-  "amount": null,
+  "amount": {
+    "currency": "EUR",
+    "max": 175000,
+    "note": "bis zu 175.000 € werden vom Generalsekretär der DBU bewilligt"
+  },
   "pool": { "currency": "EUR", "value": 10000000, "period": "year", "qualifier": "about" },
   "co_finance_required": true,
   "consortium_required": false,
@@ -70,9 +77,21 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/faq-zur-projektfoerderung/",
+      "quote": "Die Deutsche Bundesstiftung Umwelt (DBU) fördert Projekte, die umsetzungsbezogen auf innovative, beispielhafte und wirtschaftlich tragfähige Weise Lösungen für Umwelt, Ökologie und Nachhaltigkeit entwickeln.",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.dbu.de/foerderung/projektfoerderung/",
       "quote": "Für Unternehmen, GbR-/BGB-Gesellschaften, Verbände, Vereine, Stiftungen, Privatpersonen und sonstige Einrichtungen können in der Regel 50 % der Projektkosten gefördert werden",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
+    "geography": {
+      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/foerderthemen/meeresnaturschutzfonds/",
+      "quote": "einen neuen, gesonderten Förderbereich für den Meeresnaturschutz in Nord- und Ostsee einzurichten.",
       "checked_at": "2026-12-22",
       "method": "page"
     },
@@ -82,21 +101,21 @@
       "checked_at": "2026-12-22",
       "method": "page"
     },
-    "pool": {
-      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/foerderthemen/meeresnaturschutzfonds/",
-      "quote": "Seit 2025 fördert die DBU mit dem Meeresnaturschutzfonds Projekte mit jährlich rund zehn Millionen Euro.",
-      "checked_at": "2026-12-22",
-      "method": "page"
-    },
     "window": {
       "source_url": "https://www.dbu.de/foerderung/projektfoerderung/",
       "quote": "Projektskizzen und Förderanträge können jederzeit eingereicht werden.",
       "checked_at": "2026-12-22",
       "method": "page"
     },
-    "geography": {
+    "amount": {
+      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/faq-zur-projektfoerderung/",
+      "quote": "Projekte mit einer Fördermittelsumme von bis zu 175.000 € werden vom Generalsekretär der DBU bewilligt.",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
+    "pool": {
       "source_url": "https://www.dbu.de/foerderung/projektfoerderung/foerderthemen/meeresnaturschutzfonds/",
-      "quote": "einen neuen, gesonderten Förderbereich für den Meeresnaturschutz in Nord- und Ostsee einzurichten.",
+      "quote": "Seit 2025 fördert die DBU mit dem Meeresnaturschutzfonds Projekte mit jährlich rund zehn Millionen Euro.",
       "checked_at": "2026-12-22",
       "method": "page"
     },
