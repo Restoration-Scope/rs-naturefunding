@@ -2,7 +2,10 @@
   "id": "dbu-projektfoerderung",
   "name": "DBU Projektförderung (Naturschutz und Gewässerschutz)",
   "funder": { "name": "Deutsche Bundesstiftung Umwelt (DBU)", "url": "https://www.dbu.de/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Deutsche Bundesstiftung Umwelt (DBU)",
+    "url": "https://www.dbu.de"
+  },
   "parent": null,
   "url": "https://www.dbu.de/foerderung/projektfoerderung/",
   "summary": "Standing project funding from a German federal foundation for innovative, practice-oriented environmental projects, including a nature and water conservation theme; applicants send a project outline first, then a full application.",
@@ -16,7 +19,11 @@
   },
   "access": "direct",
   "window": "rolling",
-  "amount": null,
+  "amount": {
+    "currency": "EUR",
+    "max": 175000,
+    "note": "Projekte mit einer Fördermittelsumme von bis zu 175.000 € werden vom Generalsekretär der DBU bewilligt."
+  },
   "co_finance_required": true,
   "consortium_required": false,
   "reporting": "Grantees send interim reports on dates set in the award letter and a final report within three months of project end.",
@@ -61,9 +68,21 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/faq-zur-projektfoerderung/",
+      "quote": "Die Deutsche Bundesstiftung Umwelt (DBU) fördert Projekte, die umsetzungsbezogen auf innovative, beispielhafte und wirtschaftlich tragfähige Weise Lösungen für Umwelt, Ökologie und Nachhaltigkeit entwickeln.",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.dbu.de/foerderung/projektfoerderung/",
       "quote": "Privatpersonen und sonstige Einrichtungen können in der Regel 50 % der Projektkosten gefördert werden; hier erfolgt die Förderung auf Kostenbasis (Bruttoarbeitsentgelte plus Gemeinkostenzuschlag, Sachkosten, Fremdleistungen, Reisekosten). Für Universitäten, Hochschulen, Akademien und Einrichtungen mit staatlicher Grundfinanzierung können bis zu 100 % der Projektausgaben gefördert werden",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
+    "geography": {
+      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/",
+      "quote": "Neben Vorhaben in Deutschland fördert die DBU in begrenztem Umfang auch internationale Projekte, bisher vorrangig in den Ländern Mittel- und (Süd)Osteuropas (MOE).",
       "checked_at": "2026-12-22",
       "method": "page"
     },
@@ -76,6 +95,12 @@
     "window": {
       "source_url": "https://www.dbu.de/foerderung/projektfoerderung/",
       "quote": "Projektskizzen und Förderanträge können jederzeit eingereicht werden.",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/faq-zur-projektfoerderung/",
+      "quote": "Projekte mit einer Fördermittelsumme von bis zu 175.000 € werden vom Generalsekretär der DBU bewilligt.",
       "checked_at": "2026-12-22",
       "method": "page"
     },
@@ -94,12 +119,6 @@
     "reporting": {
       "source_url": "https://www.dbu.de/foerderung/projektfoerderung/",
       "quote": "Die Termine für Ihre Zwischenberichte werden je nach Projekt individuell festgelegt und Ihnen in Ihrem Bewilligungsschreiben mitgeteilt. Der Abschlussbericht ist spätestens drei Monate nach Projektabschluss fällig.",
-      "checked_at": "2026-12-22",
-      "method": "page"
-    },
-    "geography": {
-      "source_url": "https://www.dbu.de/foerderung/projektfoerderung/",
-      "quote": "Neben Vorhaben in Deutschland fördert die DBU in begrenztem Umfang auch internationale Projekte, bisher vorrangig in den Ländern Mittel- und (Süd)Osteuropas (MOE).",
       "checked_at": "2026-12-22",
       "method": "page"
     },
