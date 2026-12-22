@@ -2,12 +2,12 @@
   "id": "fundacion-unicaja-environment-call",
   "name": "Fundación Unicaja Environment Projects Call",
   "funder": { "name": "Fundación Unicaja", "url": "https://www.fundacionunicaja.com/" },
-  "administered_by": null,
+  "administered_by": { "name": "Fundación Unicaja", "url": "https://www.fundacionunicaja.com" },
   "parent": null,
   "url": "https://www.fundacionunicaja.com/convocatoria-medio-ambiente/",
   "summary": "Call for environmental projects in Andalucía and the province of Ciudad Real, covering preservation, conservation and restoration of biodiversity and natural areas as well as environmental education.",
   "approaches": ["species_conservation", "protected_areas", "wetlands"],
-  "applicant_types": null,
+  "applicant_types": ["government", "company"],
   "geography": {
     "scope": "countries",
     "countries": ["ES"],
@@ -19,6 +19,14 @@
   "pool": { "currency": "EUR", "value": 1500000, "period": "round", "qualifier": "up_to" },
   "co_finance_required": null,
   "reporting": null,
+  "effort": {
+    "steps": [
+      "Online application with the required documents",
+      "Foundation review and evaluation committee decision",
+      "Submit a revised project for approval if offered less funding"
+    ],
+    "due": ["2026-12-04", null, null]
+  },
   "eligibility": [
     { "rule": "Is legally constituted", "kind": "legal" },
     { "rule": "Is domiciled in Spanish territory", "kind": "legal" },
@@ -72,9 +80,52 @@
           "method": "page"
         }
       }
+    },
+    {
+      "id": "2025",
+      "label": "Second call, 2025",
+      "url": "https://www.fundacionunicaja.com/convocatoria-medio-ambiente/",
+      "status": "closed",
+      "opens": "2025-10-15",
+      "deadline": {
+        "date": "2025-11-14",
+        "text": "Plazo: Del 15 de octubre al 14 de noviembre de 2025."
+      },
+      "evidence": {
+        "status": {
+          "source_url": "https://www.fundacionunicaja.com/convocatoria-medio-ambiente/",
+          "quote": "Estado: Cerrada",
+          "checked_at": "2026-12-22",
+          "method": "page"
+        },
+        "opens": {
+          "source_url": "https://www.fundacionunicaja.com/convocatoria-medio-ambiente/",
+          "quote": "Plazo: Del 15 de octubre al 14 de noviembre de 2025.",
+          "checked_at": "2026-12-22",
+          "method": "page"
+        },
+        "deadline": {
+          "source_url": "https://www.fundacionunicaja.com/convocatoria-medio-ambiente/",
+          "quote": "Plazo: Del 15 de octubre al 14 de noviembre de 2025.",
+          "checked_at": "2026-12-22",
+          "method": "page"
+        }
+      }
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.fundacionunicaja.com/convocatoria-medio-ambiente/",
+      "quote": "Fundación Unicaja abre esta convocatoria con el objetivo de impulsar iniciativas que contribuyan a una sociedad más justa, inclusiva y sostenible.",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://www.fundacionunicaja.com/convocatoria-medio-ambiente/",
+      "quote": "Dirigido a Entidades públicas o privadas legalmente constituidas y domiciliadas en territorio español.",
+      "checked_at": "2026-12-22",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
       "quote": "Los proyectos se desarrollarán en el ámbito territorial de la Fundación Unicaja: Andalucía y la provincia de Ciudad Real.",
@@ -105,6 +156,26 @@
       "checked_at": "2026-12-22",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
+        "quote": "El plazo de presentación de proyectos será hasta las 14.00 h del día 4 de diciembre de 2026.",
+        "checked_at": "2026-12-22",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
+        "quote": "Posteriormente, se elevará la correspondiente propuesta a un comité de evaluación de proyectos que establecerá la resolución definitiva.",
+        "checked_at": "2026-12-22",
+        "method": "page"
+      },
+      {
+        "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
+        "quote": "En caso de que la colaboración concedida por la Fundación Unicaja resulte inferior a la cantidad solicitada, la entidad deberá reajustar el proyecto (personas destinatarias, objetivos, actividades, presupuesto, etc.)",
+        "checked_at": "2026-12-22",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
@@ -170,35 +241,7 @@
         "checked_at": "2026-12-22",
         "method": "page"
       }
-    ],
-    "effort": [
-      {
-        "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
-        "quote": "El plazo de presentación de proyectos será hasta las 14.00 h del día 4 de diciembre de 2026.",
-        "checked_at": "2026-12-22",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
-        "quote": "Posteriormente, se elevará la correspondiente propuesta a un comité de evaluación de proyectos que establecerá la resolución definitiva.",
-        "checked_at": "2026-12-22",
-        "method": "page"
-      },
-      {
-        "source_url": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Bases-Convocatoria-Medio-Ambiente.pdf",
-        "quote": "En caso de que la colaboración concedida por la Fundación Unicaja resulte inferior a la cantidad solicitada, la entidad deberá reajustar el proyecto (personas destinatarias, objetivos, actividades, presupuesto, etc.)",
-        "checked_at": "2026-12-22",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-04",
-  "effort": {
-    "steps": [
-      "Online application with the required documents",
-      "Foundation review and evaluation committee decision",
-      "Submit a revised project for approval if offered less funding"
-    ],
-    "due": ["2026-12-04", null, null]
-  }
+  "checked_at": "2026-12-04"
 }
