@@ -5,9 +5,14 @@
 const API_HOST = 'us.i.posthog.com'
 const ASSET_HOST = 'us-assets.i.posthog.com'
 
+// The path is set on a URL that already has its host: read as a link, `//example.com/` would be another site's address,
+// and this an open proxy to it.
 export function upstream(url: URL): URL {
   const assets = url.pathname.startsWith('/static/') || url.pathname.startsWith('/array/')
-  return new URL(url.pathname + url.search, `https://${assets ? ASSET_HOST : API_HOST}`)
+  const to = new URL(`https://${assets ? ASSET_HOST : API_HOST}`)
+  to.pathname = url.pathname
+  to.search = url.search
+  return to
 }
 
 export default {
