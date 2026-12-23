@@ -10,3 +10,8 @@ test('scripts and remote config come from the assets host', () => {
   expect(upstream(new URL('https://relay.naturefunding.org/static/array.js')).host).toBe('us-assets.i.posthog.com')
   expect(upstream(new URL('https://relay.naturefunding.org/array/phc_x/config.js')).host).toBe('us-assets.i.posthog.com')
 })
+
+test('no path can pick another host', () => {
+  for (const path of ['//example.com/collect', '/\\example.com/x', '/static/..//example.com/x', '/array/..//example.com/x', '///example.com/', '/@example.com/', '//example.com:8443/?a=//b.com'])
+    expect({ path, host: upstream(new URL(`https://relay.naturefunding.org${path}`)).host }).toEqual({ path, host: 'us.i.posthog.com' })
+})
