@@ -1,6 +1,6 @@
 ---
 title: Grant-size filter converts amounts to US dollars with fixed rough rates
-status: open
+status: approved
 kind: assumption
 filed: 2026-11-01
 by: naturefunding site thread
@@ -18,3 +18,7 @@ Funders state amounts in USD, EUR, GBP, BRL, JPY and more, and a size filter is 
 ## Where
 
 - src/lib/data.ts (usdPerUnit)
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Daily exchange rates replaced the fixed ones.
