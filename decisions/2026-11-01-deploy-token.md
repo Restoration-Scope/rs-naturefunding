@@ -1,6 +1,6 @@
 ---
 title: Deploys and page re-reads need one Cloudflare token from Bernat; until then CI builds but does not deploy
-status: open
+status: approved
 kind: temporary
 filed: 2026-11-01
 by: nf-refresh (refresh job and CI)
@@ -24,3 +24,7 @@ Bernat's two steps: create the token at https://dash.cloudflare.com/profile/api-
 ## Where
 
 - .github/workflows/deploy.yml
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: The token was set 2 Nov; deploys work.

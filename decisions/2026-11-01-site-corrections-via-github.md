@@ -1,6 +1,6 @@
 ---
 title: "Report a problem" and funder corrections open a pre-filled GitHub issue
-status: open
+status: approved
 kind: temporary
 filed: 2026-11-01
 by: naturefunding site thread
@@ -19,3 +19,7 @@ No inbox exists, and the issue gives a public, reviewable trail, which suits the
 ## Where
 
 - src/lib/site.ts
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Opens an email to contact@naturefunding.org now.

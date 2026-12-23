@@ -1,6 +1,6 @@
 ---
 title: Funders whose sites block automated reading are left out for now
-status: open
+status: approved
 kind: temporary
 filed: 2026-11-01
 by: naturefunding data thread
@@ -19,3 +19,7 @@ Every quote must verify against the live page, and the daily refresh must re-rea
 ## Where
 
 - scratchpad merge log; naturefunding-fetch-spike.md (notes folder)
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Hand-checked funders are listed since 25 Nov.

@@ -1,6 +1,6 @@
 ---
 title: "Developing countries" eligibility is mapped to world regions for the filters
-status: open
+status: approved
 kind: assumption
 filed: 2026-11-01
 by: naturefunding data thread
@@ -27,3 +27,7 @@ Rufford mapped to every region except North America; since 24 November it holds 
 
 - src/data/schema.ts (`geography`, scope `regions`)
 - src/data/geography.ts (the check), src/lib/where-codes.ts (how a place matches)
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Replaced by the 24 Nov change above.

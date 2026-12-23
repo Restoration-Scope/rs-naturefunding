@@ -1,6 +1,6 @@
 ---
 title: Deadlines show our date first, with the funder's wording quoted under it
-status: open
+status: approved
 kind: long-term
 filed: 2026-11-01
 by: naturefunding site thread
@@ -21,3 +21,7 @@ With real data, funder wording runs to four lines in a narrow column and comes i
 
 - src/components/Listing.astro
 - src/pages/p/[id].astro
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Funder wording is a tooltip in the finder now.
