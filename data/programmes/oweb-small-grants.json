@@ -2,7 +2,10 @@
   "id": "oweb-small-grants",
   "name": "OWEB Small Grant Program",
   "funder": { "name": "Oregon Watershed Enhancement Board", "url": "https://www.oregon.gov/oweb/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Oregon Watershed Enhancement Board",
+    "url": "https://www.oregon.gov/oweb/"
+  },
   "parent": null,
   "url": "https://www.oregon.gov/oweb/grants/small-grants/pages/small-grants.aspx",
   "summary": "Competitive grants of up to $20,000 for on-the-ground watershed restoration in Oregon, such as riparian planting, fish passage and erosion control, reviewed by regional Small Grant Teams through the year.",
@@ -48,6 +51,7 @@
       "kind": "legal"
     }
   ],
+  "co_finance": { "min_share": 20, "in_kind": true },
   "after_award": { "reports": "other" },
   "documents": [
     "Pre-project site photos",
@@ -63,7 +67,6 @@
       "status": "open",
       "opens": null,
       "deadline": null,
-      "note": "Accepted year-round until April 15, 2027; application windows set by each Small Grant Team",
       "evidence": {
         "status": {
           "source_url": "https://www.oregon.gov/oweb/grants/small-grants/pages/small-grants.aspx",
@@ -71,10 +74,17 @@
           "checked_at": "2026-12-23",
           "method": "page"
         }
-      }
+      },
+      "note": "Accepted year-round until April 15, 2027; application windows set by each Small Grant Team"
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.oregon.gov/oweb/manage-grant/Pages/report-to-oweb.aspx",
+      "quote": "Oregon Watershed Enhancement Board",
+      "checked_at": "2026-12-23",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://www.oregon.gov/oweb/grants/small-grants/pages/small-grants.aspx",
       "quote": "A grant applicant may be any Tribe, watershed council, soil and water conservation district, not-for-profit corporation, school, Oregon institution of higher education, independent not-for-profit institution of higher education, or political subdivision of this state that is not a state agency.",
@@ -169,6 +179,12 @@
         "method": "page"
       }
     ],
+    "co_finance": {
+      "source_url": "https://www.oregon.gov/oweb/Documents/SGP-Application-Guidance.pdf",
+      "quote": "The letters should state the nature of the match (cash or in-kind) and the dollar value. The letters must be signed by authorized representatives of the organizations contributing the match. Although the match funding form is not required at time of application, documentation of at least 25% of the OWEB award amount must be submitted prior to first payment.",
+      "checked_at": "2026-12-23",
+      "method": "page"
+    },
     "after_award": [
       {
         "source_url": "https://www.oregon.gov/oweb/manage-grant/Pages/report-to-oweb.aspx",
@@ -208,14 +224,7 @@
         "checked_at": "2026-12-23",
         "method": "page"
       }
-    ],
-    "co_finance": {
-      "source_url": "https://www.oregon.gov/oweb/Documents/SGP-Application-Guidance.pdf",
-      "quote": "The letters should state the nature of the match (cash or in-kind) and the dollar value. The letters must be signed by authorized representatives of the organizations contributing the match. Although the match funding form is not required at time of application, documentation of at least 25% of the OWEB award amount must be submitted prior to first payment.",
-      "checked_at": "2026-12-23",
-      "method": "page"
-    }
+    ]
   },
-  "checked_at": "2026-12-23",
-  "co_finance": { "min_share": 20, "in_kind": true }
+  "checked_at": "2026-12-23"
 }
