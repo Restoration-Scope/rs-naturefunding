@@ -10,10 +10,10 @@
   "applicant_types": ["ngo"],
   "geography": { "scope": "countries", "countries": ["GB"], "label": "United Kingdom" },
   "access": "direct",
-  "window": "unspecified",
-  "amount": null,
+  "window": "rolling",
+  "amount": { "currency": "GBP", "min": 30000, "max": 40000, "typical": true, "per": "year" },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "Grantees must submit a formal report, usually within 12 months of the payment.",
   "effort": {
     "steps": [
       "Eligibility quiz",
@@ -71,6 +71,24 @@
       "source_url": "https://www.dulverton.org/",
       "quote": "To apply, complete our eligibility quiz (button below). If eligible, you will be provided with a link to our online Expression of Interest form.",
       "checked_at": "2026-12-20",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://www.dulverton.org/faq/",
+      "quote": "Do you have application deadlines? No, we accept applications on a rolling basis.",
+      "checked_at": "2026-12-24",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.dulverton.org/faq/",
+      "quote": "Our average grant is between £30,000-£40,000 per year.",
+      "checked_at": "2026-12-24",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.dulverton.org/faq/",
+      "quote": "We ask for a formal report when the funding has been expended (normally 12 months following each payment).",
+      "checked_at": "2026-12-24",
       "method": "page"
     },
     "effort": [
