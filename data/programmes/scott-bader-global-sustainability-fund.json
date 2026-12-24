@@ -1,7 +1,10 @@
 {
   "id": "scott-bader-global-sustainability-fund",
   "name": "Scott Bader Commonwealth Global Sustainability Fund",
-  "funder": { "name": "Scott Bader Commonwealth", "url": "https://www.scottbader.com/commonwealth/" },
+  "funder": {
+    "name": "Scott Bader Commonwealth",
+    "url": "https://www.scottbader.com/commonwealth/"
+  },
   "administered_by": null,
   "parent": null,
   "url": "https://scottbadercharityfund.optimytool.com/en",
@@ -12,16 +15,20 @@
   "geography": { "scope": "global" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "GBP", "min": 25000, "max": 25000, "note": "Each application and its budget must be for £25,000" },
+  "amount": {
+    "currency": "GBP",
+    "min": 25000,
+    "max": 25000,
+    "note": "Each application and its budget must be for £25,000"
+  },
   "pool": { "currency": "GBP", "value": 100000, "period": "round" },
   "co_finance_required": null,
   "reporting": null,
   "effort": {
-    "steps": ["Create an account and submit the online application", "Presentation, if shortlisted"],
+    "steps": ["Online application", "Presentation, if shortlisted"],
     "due": ["2027-03-01", null]
   },
   "eligibility": [
-    { "rule": "A charity registered in the UK or already known to Scott Bader", "kind": "legal" },
     {
       "rule": "Not solely for animals, individuals, travel, art, sports clubs, medical research, general appeals or UK buildings",
       "kind": "project"
@@ -109,12 +116,6 @@
       }
     ],
     "eligibility": [
-      {
-        "source_url": "https://scottbadercharityfund.optimytool.com/en",
-        "quote": "We want to hear from and support Charities that are registered in the UK or known to us.",
-        "checked_at": "2026-12-24",
-        "method": "human"
-      },
       {
         "source_url": "https://www.scottbader.com/commonwealth/how-to-apply-for-a-grant/",
         "quote": "Due to limited resources, we generally do not fund requests solely in support of: animals, individuals in need, travel and adventure schemes, art projects, sports clubs, medical research and equipment, general appeals, and the construction renovation or maintenance of buildings in the UK.",
