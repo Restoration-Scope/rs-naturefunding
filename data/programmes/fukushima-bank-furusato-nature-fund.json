@@ -10,11 +10,11 @@
   "url": "https://www.fukushimabank.co.jp/furusato/",
   "summary": "Small grants for organisations in Fukushima Prefecture doing practical nature conservation in natural parks and similar areas, such as landscape restoration, wildlife protection and trail upkeep. Staff costs are excluded.",
   "approaches": ["species_conservation", "community_conservation", "protected_areas"],
-  "applicant_types": null,
+  "applicant_types": ["government", "ngo", "community_group", "research_institution"],
   "geography": { "scope": "countries", "countries": ["JP"], "label": "Fukushima Prefecture" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "JPY", "max": 300000 },
+  "amount": { "currency": "JPY", "max": 300000, "note": "total fund 3,000,000 JPY" },
   "co_finance_required": null,
   "reporting": "Within a month after each fiscal year ends, grantees submit a report on how the grant was used, copies of receipts, an activity and research report, and photos of the activities.",
   "effort": { "steps": ["Application form, filled, sealed and mailed"] },
@@ -61,9 +61,21 @@
     }
   ],
   "evidence": {
+    "applicant_types": {
+      "source_url": "https://www.fukushimabank.co.jp/furusato/",
+      "quote": "福島県内の地方公共団体及びその他の団体が自然公園等において行う",
+      "checked_at": "2026-12-25",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.fukushimabank.co.jp/furusato/",
       "quote": "福島県内の地方公共団体及びその他の団体が自然公園等において行う、次に掲げる活動に対する資金(人件費を除く)の助成を行います。",
+      "checked_at": "2026-12-25",
+      "method": "page"
+    },
+    "access": {
+      "source_url": "https://www.fukushimabank.co.jp/furusato/",
+      "quote": "助成金交付申請書(様式1号)に必要事項を記入・捺印し",
       "checked_at": "2026-12-25",
       "method": "page"
     },
@@ -76,12 +88,6 @@
     "amount": {
       "source_url": "https://www.fukushimabank.co.jp/furusato/",
       "quote": "2026年度の助成金総額は300万円とし、1件の上限を30万円とします。",
-      "checked_at": "2026-12-25",
-      "method": "page"
-    },
-    "access": {
-      "source_url": "https://www.fukushimabank.co.jp/furusato/",
-      "quote": "助成金交付申請書(様式1号)に必要事項を記入・捺印し",
       "checked_at": "2026-12-25",
       "method": "page"
     },
