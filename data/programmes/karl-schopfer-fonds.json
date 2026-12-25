@@ -2,7 +2,7 @@
   "id": "karl-schopfer-fonds",
   "name": "Karl Schopfer-Fonds grants for nature and heritage protection",
   "funder": { "name": "Karl Schopfer-Fonds", "url": "https://www.karlschopferfonds.org/" },
-  "administered_by": null,
+  "administered_by": { "name": "Karl Schopfer-Fonds", "url": "https://www.karlschopferfonds.org/" },
   "parent": null,
   "url": "https://www.karlschopferfonds.org/",
   "summary": "Swiss foundation that gives project grants on request to nature and heritage protection work, mainly in north-west Switzerland. Applications are in German by email, with two deadlines a year.",
@@ -20,6 +20,7 @@
   "co_finance_required": null,
   "reporting": null,
   "effort": { "steps": ["Application submission", "Initial application review"] },
+  "eligibility": [{ "rule": "Application is written in German", "kind": "other" }],
   "after_award": { "reports": "final" },
   "documents": [
     "Applicant organisation chart",
@@ -34,7 +35,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Deadlines on 30 April and 31 October each year.",
       "evidence": {
         "status": {
           "source_url": "https://www.karlschopferfonds.org/",
@@ -48,10 +48,17 @@
           "checked_at": "2026-12-25",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Deadlines on 30 April and 31 October each year."
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://www.karlschopferfonds.org/",
+      "quote": "Der Karl Schopfer-Fonds ist eine Stiftung nach Schweizerischem Recht mit Sitz in Bottmingen BL.",
+      "checked_at": "2026-12-25",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.karlschopferfonds.org/",
       "quote": "Derzeit werden keine Beiträge ausserhalb der Schweiz vergeben. Innerhalb der Schweiz liegt der Schwerpunkt auf Vergabungen an Projekte und Organisationen in der Region Nordwestschweiz.",
@@ -90,6 +97,14 @@
         "method": "page"
       }
     ],
+    "eligibility": [
+      {
+        "source_url": "https://www.karlschopferfonds.org/wp-content/uploads/2019/08/KSF_Vergaberichtlinien_2019.pdf",
+        "quote": "Anträge werden nur in Deutsch angenommen.",
+        "checked_at": "2026-12-20",
+        "method": "page"
+      }
+    ],
     "after_award": [
       {
         "source_url": "https://www.karlschopferfonds.org/wp-content/uploads/2019/08/KSF_Vergaberichtlinien_2019.pdf",
@@ -117,16 +132,7 @@
         "checked_at": "2026-12-20",
         "method": "page"
       }
-    ],
-    "eligibility": [
-      {
-        "source_url": "https://www.karlschopferfonds.org/wp-content/uploads/2019/08/KSF_Vergaberichtlinien_2019.pdf",
-        "quote": "Anträge werden nur in Deutsch angenommen.",
-        "checked_at": "2026-12-20",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-20",
-  "eligibility": [{ "rule": "Application is written in German", "kind": "other" }]
+  "checked_at": "2026-12-20"
 }
