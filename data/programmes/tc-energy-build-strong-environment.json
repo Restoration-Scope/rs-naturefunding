@@ -15,7 +15,7 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "USD", "min": 1000, "max": 25000, "typical": true },
   "co_finance_required": null,
   "reporting": "Successful applicants complete an impact reporting survey within a year of the award.",
   "effort": { "steps": ["Community Investment application", "Application review"] },
@@ -107,6 +107,12 @@
     "window": {
       "source_url": "https://www.tcenergy.com/community-giving/apply-for-funding/",
       "quote": "We will accept applications on a rolling basis from February 23, 2026 - November 9, 2026.",
+      "checked_at": "2026-12-25",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.tcenergy.com/community-giving/apply-for-funding/",
+      "quote": "Typical Build Strong support ranges from $1,000 - $25,000, especially for first time grantees.",
       "checked_at": "2026-12-25",
       "method": "page"
     },
