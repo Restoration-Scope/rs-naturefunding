@@ -14,7 +14,7 @@
   "geography": { "scope": "countries", "countries": ["ES"], "label": "Catalonia, internal basins" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "EUR", "max": 2800000, "note": "total budget" },
   "co_finance_required": null,
   "reporting": null,
   "effort": { "steps": ["Application"] },
@@ -23,6 +23,17 @@
       "rule": "If a nonprofit: in the Nature Conservation Network or environment register, or aims at river/wetland recovery",
       "kind": "legal"
     }
+  ],
+  "after_award": { "reports": "final" },
+  "documents": [
+    "Detailed project report",
+    "Technical specifications",
+    "Maintenance and monitoring plan",
+    "Communication and outreach plan",
+    "Works schedule",
+    "Itemised budget by phase",
+    "Photos of the current state",
+    "Detailed maps, including cadastral plans"
   ],
   "calls": [
     {
@@ -73,6 +84,12 @@
       "checked_at": "2026-12-27",
       "method": "page"
     },
+    "amount": {
+      "source_url": "https://govern.cat/salapremsa/notes-premsa/832176/lagencia-catalana-laigua-convoca-nova-linia-dajuts-recuperacio-riberes-zones-humides-conques-internes",
+      "quote": "Es destinaran 2,8 milions d'euros",
+      "checked_at": "2026-12-27",
+      "method": "page"
+    },
     "effort": [
       {
         "source_url": "https://govern.cat/salapremsa/notes-premsa/832176/lagencia-catalana-laigua-convoca-nova-linia-dajuts-recuperacio-riberes-zones-humides-conques-internes",
@@ -86,6 +103,14 @@
         "source_url": "https://govern.cat/salapremsa/notes-premsa/832176/lagencia-catalana-laigua-convoca-nova-linia-dajuts-recuperacio-riberes-zones-humides-conques-internes",
         "quote": "entitats sense afany de lucre que formin part de la Xarxa de Conservació de la Natura i les inscrites al Registre d'Entitats de Medi Ambient i Sostenibilitat del Departament de Territori, Habitatge i Transició Ecològica, i a altres entitats, associacions i fundacions sense afany de lucre que tinguin entre els seus objectius la recuperació o conservació d'ecosistemes fluvials i zones humides",
         "checked_at": "2026-12-27",
+        "method": "page"
+      }
+    ],
+    "after_award": [
+      {
+        "source_url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2153335&type=01",
+        "quote": "Les despeses objecte de subvenció s'han de justificar en un termini màxim de 2 mesos a comptar de l'endemà de la finalització del termini d'execució.",
+        "checked_at": "2026-11-20",
         "method": "page"
       }
     ],
@@ -108,26 +133,7 @@
         "checked_at": "2026-11-20",
         "method": "page"
       }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2153335&type=01",
-        "quote": "Les despeses objecte de subvenció s'han de justificar en un termini màxim de 2 mesos a comptar de l'endemà de la finalització del termini d'execució.",
-        "checked_at": "2026-11-20",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-11-20",
-  "documents": [
-    "Detailed project report",
-    "Technical specifications",
-    "Maintenance and monitoring plan",
-    "Communication and outreach plan",
-    "Works schedule",
-    "Itemised budget by phase",
-    "Photos of the current state",
-    "Detailed maps, including cadastral plans"
-  ],
-  "after_award": { "reports": "final" }
+  "checked_at": "2026-11-20"
 }
