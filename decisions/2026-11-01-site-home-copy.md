@@ -1,6 +1,6 @@
 ---
 title: Home headline and lede copy
-status: open
+status: approved
 kind: assumption
 filed: 2026-11-01
 by: naturefunding site thread
@@ -23,3 +23,7 @@ It says what this is, why to trust it, and who builds it in one screen, which th
 
 - src/pages/index.astro
 - public/og.png
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Headline rewritten 1 Nov.

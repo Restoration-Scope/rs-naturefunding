@@ -1,6 +1,6 @@
 ---
 title: Site look follows Restoration Scope, polished page by page
-status: open
+status: approved
 kind: long-term
 filed: 2026-11-01
 by: naturefunding polish thread
@@ -25,3 +25,7 @@ Bernat chose the palette, fonts and shadcn; the field-kit look before it is reti
 - src/styles/global.css, src/styles/finder.css
 - src/pages/index.astro, src/pages/p/[id].astro, src/components/Listing.astro
 - .impeccable/surfaces/src-pages-index-astro.md
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: Recorded as your choice, 1 Nov.
