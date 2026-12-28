@@ -10,7 +10,7 @@
   "applicant_types": ["ngo", "indigenous_organization", "government", "research_institution"],
   "geography": { "scope": "countries", "countries": ["US"], "label": "United States public lands" },
   "access": "direct",
-  "window": "unspecified",
+  "window": "fixed",
   "amount": {
     "currency": "USD",
     "min": 10000,
@@ -60,13 +60,30 @@
       "label": "FY26 notice L26AS00050",
       "url": "https://simpler.grants.gov/opportunity/8608180b-b65c-45e6-844c-c420e4c78c2d",
       "status": "closed",
-      "opens": null,
-      "deadline": null,
+      "opens": "2026-07-28",
+      "deadline": {
+        "date": "2026-09-28",
+        "time": "17:00",
+        "timezone": "America/New_York",
+        "text": "Closed: September 28, 2026, no later than 5:00 p.m., ET"
+      },
       "evidence": {
         "status": {
           "source_url": "https://simpler.grants.gov/opportunity/8608180b-b65c-45e6-844c-c420e4c78c2d",
-          "quote": "Archive date: October 28, 2026",
-          "checked_at": "2026-12-24",
+          "quote": "Closed: September 28, 2026",
+          "checked_at": "2026-12-28",
+          "method": "page"
+        },
+        "opens": {
+          "source_url": "https://simpler.grants.gov/opportunity/8608180b-b65c-45e6-844c-c420e4c78c2d",
+          "quote": "Open from July 28, 2026, through September 28, 2026.",
+          "checked_at": "2026-12-28",
+          "method": "page"
+        },
+        "deadline": {
+          "source_url": "https://simpler.grants.gov/opportunity/8608180b-b65c-45e6-844c-c420e4c78c2d",
+          "quote": "Closed: September 28, 2026 Electronically submitted applications must be submitted no later than 5:00 p.m., ET, on the listed application due dates.",
+          "checked_at": "2026-12-28",
           "method": "page"
         }
       }
@@ -87,14 +104,20 @@
     },
     "access": {
       "source_url": "https://simpler.grants.gov/opportunity/8608180b-b65c-45e6-844c-c420e4c78c2d",
-      "quote": "Go to www.grants.gov to apply, track application status, and subscribe to updates.",
-      "checked_at": "2026-11-12",
+      "quote": "Applications must be submitted through grants.gov.",
+      "checked_at": "2026-12-28",
+      "method": "page"
+    },
+    "window": {
+      "source_url": "https://simpler.grants.gov/opportunity/8608180b-b65c-45e6-844c-c420e4c78c2d",
+      "quote": "Open from July 28, 2026, through September 28, 2026.",
+      "checked_at": "2026-12-28",
       "method": "page"
     },
     "amount": {
       "source_url": "https://simpler.grants.gov/opportunity/8608180b-b65c-45e6-844c-c420e4c78c2d",
-      "quote": "$2,500,000 Program Funding 50 Expected awards $10,000 Award Minimum $500,000 Award Maximum",
-      "checked_at": "2026-11-12",
+      "quote": "Expected project funding: $2,500,000 Expected awards: 50 Award min. $10,000 Award max. $500,000",
+      "checked_at": "2026-12-28",
       "method": "page"
     },
     "co_finance_required": {
