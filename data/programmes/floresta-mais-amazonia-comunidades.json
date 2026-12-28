@@ -14,7 +14,12 @@
   "geography": { "scope": "countries", "countries": ["BR"], "label": "Legal Amazon" },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "BRL", "min": 200000, "max": 650000 },
+  "amount": {
+    "currency": "BRL",
+    "min": 200000,
+    "max": 650000,
+    "note": "two budget categories: 200k‑300k for one thematic area, 301k‑650k for up to two thematic areas"
+  },
   "co_finance_required": false,
   "consortium_required": false,
   "reporting": null,
@@ -59,7 +64,7 @@
       "kind": "capacity"
     }
   ],
-  "after_award": { "reports": "interim_and_final", "training": true, "site_visits": true },
+  "after_award": { "reports": "interim_and_final", "site_visits": true, "training": true },
   "documents": [
     "Institutional capacity assessment form",
     "Results matrix form",
