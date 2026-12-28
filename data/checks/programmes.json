@@ -228,7 +228,10 @@
   },
   "club300-bird-protection": { "reason": null, "failing_sources": [] },
   "cnps-marin-micro-grants": { "reason": null, "failing_sources": [] },
-  "cnra-tribal-nature-based-solutions": { "reason": null, "failing_sources": [] },
+  "cnra-tribal-nature-based-solutions": {
+    "reason": "blocked",
+    "failing_sources": ["cnra-tribal-nature-based-solutions-3"]
+  },
   "coast-funds-stewardship-project-funding": { "reason": null, "failing_sources": [] },
   "coastcare-victoria-community-grants": { "reason": null, "failing_sources": [] },
   "coldwater-heritage-partnership": { "reason": null, "failing_sources": [] },
@@ -371,7 +374,7 @@
   "dght-zgap-artenschutzfonds": { "reason": null, "failing_sources": [] },
   "dgm": { "reason": null, "failing_sources": [] },
   "diba-espais-naturals-nonprofit-grants": {
-    "reason": "timeout",
+    "reason": "robots",
     "failing_sources": ["diba-espais-naturals-nonprofit-grants-1"]
   },
   "dierenpark-amersfoort-wildlife-fund": { "reason": null, "failing_sources": [] },
@@ -515,7 +518,7 @@
   "fondation-francois-sommer-faune-sauvage": { "reason": null, "failing_sources": [] },
   "fondation-franklinia": { "reason": null, "failing_sources": [] },
   "fondation-nature-et-decouvertes": {
-    "reason": "network",
+    "reason": "blocked",
     "failing_sources": ["fondation-nature-et-decouvertes-1"]
   },
   "fondation-patrimoine-naturel-biodiversite": { "reason": null, "failing_sources": [] },
@@ -554,15 +557,7 @@
   "forest-foundation-tfcf-ii": { "reason": null, "failing_sources": [] },
   "formentera-save-posidonia-project": { "reason": null, "failing_sources": [] },
   "forterra-community-restoration-grants": { "reason": null, "failing_sources": [] },
-  "foundation-north-regenerative-environment": {
-    "reason": "blocked",
-    "failing_sources": [
-      "foundation-north-regenerative-environment-1",
-      "foundation-north-regenerative-environment-2",
-      "foundation-north-regenerative-environment-3",
-      "foundation-north-regenerative-environment-4"
-    ]
-  },
+  "foundation-north-regenerative-environment": { "reason": null, "failing_sources": [] },
   "fpa-chile-citizen-projects": { "reason": null, "failing_sources": [] },
   "fpa-chile-indigenous-projects": { "reason": null, "failing_sources": [] },
   "fpa2-call-for-projects": { "reason": null, "failing_sources": [] },
@@ -586,15 +581,7 @@
     "failing_sources": ["fundacion-mar-adentro-fondo-fma-1", "fundacion-mar-adentro-fondo-fma-2"]
   },
   "fundacion-unicaja-environment-call": { "reason": null, "failing_sources": [] },
-  "fundo-amazonia": {
-    "reason": "network",
-    "failing_sources": [
-      "fundo-amazonia-1",
-      "fundo-amazonia-2",
-      "fundo-amazonia-3",
-      "fundo-amazonia-4"
-    ]
-  },
+  "fundo-amazonia": { "reason": "selector", "failing_sources": ["fundo-amazonia-1"] },
   "fundo-casa-mata-atlantica-viva": { "reason": null, "failing_sources": [] },
   "fundo-ecos": { "reason": null, "failing_sources": [] },
   "fundo-kayapo-local-projects": { "reason": null, "failing_sources": [] },
@@ -608,7 +595,10 @@
   "g20-gli-restoration-returns": { "reason": null, "failing_sources": [] },
   "ga-murayama-grants": { "reason": null, "failing_sources": [] },
   "galapagos-conservancy-conservation-action-grants": { "reason": null, "failing_sources": [] },
-  "galapagos-life-fund-grants": { "reason": null, "failing_sources": [] },
+  "galapagos-life-fund-grants": {
+    "reason": "timeout",
+    "failing_sources": ["galapagos-life-fund-grants-1"]
+  },
   "gcbo-land-acquisition-fund": { "reason": null, "failing_sources": [] },
   "gef-sgp": { "reason": null, "failing_sources": [] },
   "gef-sgp-botswana": { "reason": null, "failing_sources": [] },
@@ -871,7 +861,10 @@
   "kosasa-cbes": { "reason": null, "failing_sources": [] },
   "koshiji-asahi-shuzo-nature-conservation-fund": { "reason": null, "failing_sources": [] },
   "kpfhp-nfhp-funding": { "reason": null, "failing_sources": [] },
-  "kreis-nordfriesland-naturschutzprojekte-ersatzgeld": { "reason": null, "failing_sources": [] },
+  "kreis-nordfriesland-naturschutzprojekte-ersatzgeld": {
+    "reason": "timeout",
+    "failing_sources": ["kreis-nordfriesland-naturschutzprojekte-ersatzgeld-1"]
+  },
   "kreis-recklinghausen-mehr-biodiversitaet": {
     "reason": "timeout",
     "failing_sources": [
@@ -987,14 +980,7 @@
       "mayo-leader-biodiversity-water-call-2026-4"
     ]
   },
-  "mayotte-ensemble-pour-les-rivieres": {
-    "reason": "network",
-    "failing_sources": [
-      "mayotte-ensemble-pour-les-rivieres-1",
-      "mayotte-ensemble-pour-les-rivieres-2",
-      "mayotte-ensemble-pour-les-rivieres-3"
-    ]
-  },
+  "mayotte-ensemble-pour-les-rivieres": { "reason": null, "failing_sources": [] },
   "maysie-henry-hill-charitable-trust-environmental-groups": {
     "reason": null,
     "failing_sources": []
@@ -1113,7 +1099,11 @@
   "nebraska-environmental-trust": { "reason": null, "failing_sources": [] },
   "neighbourhood-ecosystem-fund": {
     "reason": "http",
-    "failing_sources": ["neighbourhood-ecosystem-fund-1", "neighbourhood-ecosystem-fund-2"]
+    "failing_sources": [
+      "neighbourhood-ecosystem-fund-1",
+      "neighbourhood-ecosystem-fund-2",
+      "neighbourhood-ecosystem-fund-4"
+    ]
   },
   "neiwpcc-hre-watershed-education-stewardship": { "reason": null, "failing_sources": [] },
   "nescan-leaf-aberdeen": {
@@ -1174,20 +1164,14 @@
   "noe-naturschutz-projektfoerderung-le-23-27": { "reason": null, "failing_sources": [] },
   "noord-brabant-natuur-vennen": { "reason": null, "failing_sources": [] },
   "noord-brabant-subsidieregeling-water-en-bodem": { "reason": null, "failing_sources": [] },
-  "noord-holland-actieve-soortenbescherming": {
-    "reason": "blocked",
-    "failing_sources": ["noord-holland-actieve-soortenbescherming-3"]
-  },
+  "noord-holland-actieve-soortenbescherming": { "reason": null, "failing_sources": [] },
   "nord-plantation-renaturation": { "reason": null, "failing_sources": [] },
   "norfolk-wildlife-trust-centenary-partners-fund": { "reason": null, "failing_sources": [] },
   "north-ayrshire-woodland-grant-fund": { "reason": null, "failing_sources": [] },
   "north-dakota-outdoor-heritage-fund": { "reason": null, "failing_sources": [] },
   "north-okanagan-conservation-fund": { "reason": null, "failing_sources": [] },
   "north-texas-cf-conservation-environment": { "reason": null, "failing_sources": [] },
-  "northern-yorke-bite-sized-grants": {
-    "reason": "blocked",
-    "failing_sources": ["northern-yorke-bite-sized-grants-3", "northern-yorke-bite-sized-grants-4"]
-  },
+  "northern-yorke-bite-sized-grants": { "reason": null, "failing_sources": [] },
   "northumbrian-water-branch-out": { "reason": null, "failing_sources": [] },
   "northumbrian-water-branch-out-inns": { "reason": null, "failing_sources": [] },
   "northumbrian-water-branch-out-landscape": { "reason": null, "failing_sources": [] },
