@@ -1,8 +1,8 @@
 # naturefunding MCP server (mcp.naturefunding.org)
 
-A read-only [MCP](https://modelcontextprotocol.io) server over the listings, so AI assistants (Claude connectors, ChatGPT plugins and any other MCP client) can search the directory and quote its evidence. No sign-in.
+A read-only [MCP](https://modelcontextprotocol.io) server over the listings, so AI assistants (Claude connectors, ChatGPT plugins and any other MCP client) can search the directory and quote its evidence. No sign-in. In Claude it is a [directory connector](https://claude.ai/directory/connectors/naturefunding).
 
-It runs as its own Cloudflare Worker on its own hostname, so the site stays static assets with no Worker script. The deploy workflow redeploys it after the site on every run, so data changes reach it. Listing drafts: [LISTING.md](LISTING.md). Privacy: https://naturefunding.org/privacy/#ai-assistants (no request logs: `observability` is off in `wrangler.jsonc`).
+It runs as its own Cloudflare Worker on its own hostname, so the site stays static assets with no Worker script. The deploy workflow redeploys it after the site on every run, so data changes reach it. Listing text: [LISTING.md](LISTING.md). Privacy: https://naturefunding.org/privacy/#ai-assistants (no request logs: `observability` is off in `wrangler.jsonc`).
 
 ## Tools
 

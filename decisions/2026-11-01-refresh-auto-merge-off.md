@@ -1,6 +1,6 @@
 ---
 title: Refresh changes need review for the first two weeks
-status: open
+status: approved
 kind: temporary
 filed: 2026-11-01
 by: 💰 Restoration grants & funding finder
@@ -15,3 +15,7 @@ The daily job auto-commits only "page unchanged, checked today" and "deadline pa
 ## Why
 
 The second-model check is unproven; a wrong deadline on a public directory costs trust. Two weeks gives a measured agreement rate before trusting it.
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Replaced by 2026-11-20-refresh-auto-commit-rule.md.
