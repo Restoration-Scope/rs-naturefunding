@@ -13,3 +13,8 @@ test('answers with a permanent redirect', () => {
   expect(res.status).toBe(301)
   expect(res.headers.get('location')).toBe('https://naturefunding.org/countries/')
 })
+
+test('no path can redirect off the site', () => {
+  for (const path of ['//example.com/', '/\\example.com/x', '/p/..//example.com/x', '///example.com/'])
+    expect({ path, host: new URL(apex(new URL(`https://www.naturefunding.org${path}`))).host }).toEqual({ path, host: 'naturefunding.org' })
+})
