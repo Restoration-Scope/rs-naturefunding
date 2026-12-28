@@ -1,6 +1,6 @@
 ---
 title: The finder is a dense, sortable table, picked from a three-way bakeoff
-status: open
+status: approved
 kind: long-term
 filed: 2026-11-01
 by: naturefunding site thread
@@ -58,3 +58,7 @@ Alternatives, for reference:
 - src/lib/finder.ts
 - src/lib/table.ts
 - src/styles/global.css (the stamp style)
+
+## Feedback
+
+- 2026-12-23 Bernat · approved: No longer holds. Table changed since; you OKed the new look 16 Nov.
