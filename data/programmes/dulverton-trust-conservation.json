@@ -11,7 +11,7 @@
   "geography": { "scope": "countries", "countries": ["GB"], "label": "United Kingdom" },
   "access": "direct",
   "window": "unspecified",
-  "amount": null,
+  "amount": { "currency": "GBP", "min": 30000, "max": 40000, "typical": true, "per": "year" },
   "co_finance_required": null,
   "reporting": null,
   "effort": {
@@ -75,6 +75,12 @@
       "source_url": "https://www.dulverton.org/",
       "quote": "To apply, complete our eligibility quiz (button below). If eligible, you will be provided with a link to our online Expression of Interest form.",
       "checked_at": "2026-12-27",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://www.dulverton.org/faq/",
+      "quote": "Our average grant is between £30,000-£40,000 per year.",
+      "checked_at": "2026-12-29",
       "method": "page"
     },
     "effort": [
