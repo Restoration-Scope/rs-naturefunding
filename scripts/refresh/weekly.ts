@@ -8,6 +8,7 @@
 import { appendFileSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { checkData } from '../../src/data/load'
+import { MAX_BODY_BYTES, readCappedText } from '../data/capped-body'
 import { fetchCompletingChain } from '../data/tls-chain'
 import { leadsOf, leadsSection, readManifests } from '../requirements/leads'
 import type { Programme } from '../../src/data/schema'
@@ -32,7 +33,7 @@ function linksOf(p: Programme): string[] {
 async function checkLink(url: string): Promise<Fetched> {
   try {
     const res = await fetchCompletingChain(url, { redirect: 'follow', headers: { 'user-agent': USER_AGENT }, signal: AbortSignal.timeout(30_000) })
-    const body = (res.headers.get('content-type') ?? '').includes('html') ? await res.text() : ''
+    const body = (res.headers.get('content-type') ?? '').includes('html') ? await readCappedText(res, MAX_BODY_BYTES, { truncate: true }) : ''
     const failure = classifyResponse(res.status, body)
     return failure ? { ok: false, url, ...failure } : { ok: true, url, finalUrl: res.url || url, status: res.status, pdf: false, text: '', hash: '' }
   } catch (e) {

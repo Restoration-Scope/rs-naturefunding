@@ -8,6 +8,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { normalise } from '../../src/data/text'
+import { readCapped } from './capped-body'
 import { officeText } from './convert'
 import { isDocx } from './docx'
 import { readPdf } from './pdf'
@@ -106,7 +107,7 @@ async function fetchRaw(url: string, fresh: boolean): Promise<{ meta: Cached; by
     headers: { 'user-agent': USER_AGENT, accept: 'text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8', 'accept-language': 'en' },
     signal: AbortSignal.timeout(45_000),
   })
-  const bytes = Buffer.from(await res.arrayBuffer())
+  const bytes = Buffer.from(await readCapped(res))
   const contentType = res.headers.get('content-type') ?? ''
   const isPdf = contentType.includes('pdf') || bytes.subarray(0, 4).toString() === '%PDF'
   const kind = isPdf ? 'pdf' : isDocx(bytes) ? 'docx' : 'html'

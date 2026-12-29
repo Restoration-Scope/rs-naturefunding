@@ -8,6 +8,7 @@
  */
 import { X509Certificate } from 'node:crypto'
 import tls from 'node:tls'
+import { readCapped } from './capped-body'
 
 /** The handshake errors a missing intermediate causes. */
 const MISSING_ISSUER = /^(?:UNABLE_TO_VERIFY_LEAF_SIGNATURE|UNABLE_TO_GET_ISSUER_CERT_LOCALLY|UNABLE_TO_GET_ISSUER_CERT)$/
@@ -15,6 +16,8 @@ export const missingIssuer = (e: unknown) => MISSING_ISSUER.test((e as { code?: 
 
 /** Intermediates followed at most from a server certificate up to a trusted root. */
 const MAX_DEPTH = 3
+/** A certificate or a PKCS#7 bundle of a few is a few kilobytes. */
+const CA_ISSUERS_MAX_BYTES = 1024 * 1024
 
 export type ChainDeps = {
   /** The server's own certificate. The connection that reads it sends nothing and is closed at once. */
@@ -42,7 +45,7 @@ export const defaultDeps: ChainDeps = {
   download: async (url) => {
     const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(15_000) })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    return new Uint8Array(await res.arrayBuffer())
+    return readCapped(res, CA_ISSUERS_MAX_BYTES)
   },
   roots: systemRoots,
 }
