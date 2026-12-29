@@ -264,7 +264,8 @@ export const statesYear = (quote: string, date: string) => {
     quote.includes(date.slice(0, 4)) ||
     new RegExp(String.raw`(?<!\d)${japaneseYear(date.slice(0, 4))}`).test(asciiDigits(quote)) ||
     new RegExp(String.raw`\b${MONTH}\s*['‘’]${yy}(?![\d/'’]|\s*${MONTH}\b)`, 'i').test(quote) ||
-    new RegExp(String.raw`\d{1,2}/\d{1,2}/${yy}(?![\d/])`).test(quote)
+    new RegExp(String.raw`\d{1,2}/\d{1,2}/${yy}(?![\d/])`).test(quote) ||
+    new RegExp(String.raw`(?<![\d.])\d{1,2}\.\d{1,2}\.${yy}(?![\d.])`).test(quote)
   )
 }
 
