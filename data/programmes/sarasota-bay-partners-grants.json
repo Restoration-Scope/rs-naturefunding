@@ -15,10 +15,10 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "USD", "max": 10000, "note": "Maximum award to one organization" },
+  "amount": { "currency": "USD", "max": 10000, "note": "Up to $10,000 per applicant" },
   "pool": { "currency": "USD", "value": 80000, "period": "round", "label": "the 2026 grant cycle" },
   "co_finance_required": false,
-  "reporting": "Recipients submit a final report and final invoice by the deadline set for the cycle.",
+  "reporting": "Award recipients must submit a final report and final invoice by the deadline assigned to the cycle.",
   "effort": { "steps": ["Application form"] },
   "eligibility": [
     { "rule": "Located within the greater Sarasota Bay watershed", "kind": "project" },
@@ -69,15 +69,26 @@
           "method": "page"
         }
       }
+    },
+    {
+      "id": "paused",
+      "label": "Funding paused",
+      "url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
+      "status": "suspended",
+      "opens": null,
+      "deadline": null,
+      "evidence": {
+        "status": {
+          "source_url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
+          "quote": "Due to uncertainty surrounding local funding availability, we have made the difficult decision to temporarily pause all competitive funding opportunities, including grants, partnerships, and sponsorships. These programs are not currently accepting applications or funding requests.",
+          "checked_at": "2026-12-16",
+          "method": "page"
+        }
+      },
+      "note": "Temporarily pause all competitive funding opportunities; updates anticipated in the second quarter of 2027."
     }
   ],
   "evidence": {
-    "pool": {
-      "source_url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
-      "quote": "A total of $80,000 is available for the 2026 grant cycle.",
-      "checked_at": "2026-11-20",
-      "method": "page"
-    },
     "applicant_types": {
       "source_url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
       "quote": "Non-profit organizations, schools, civic associations, religious organizations, neighborhood and homeowners' associations, businesses, colleges and universities, and local governments located in the Sarasota Bay watershed are eligible",
@@ -92,19 +103,25 @@
     },
     "access": {
       "source_url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
-      "quote": "Sarasota Bay Partners Grants are competitive awards for projects in the Sarasota Bay watershed",
-      "checked_at": "2026-11-20",
+      "quote": "This competitive grant program supports organizations with clearly defined projects that promote environmental stewardship, improve bay health, and deliver measurable environmental or educational outcomes.",
+      "checked_at": "2026-12-16",
       "method": "page"
     },
     "window": {
       "source_url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
-      "quote": "Applications open on January 5, 2026 Applications are due on March 2, 2026",
-      "checked_at": "2026-11-20",
+      "quote": "Application process: Competitive application cycle with established deadlines",
+      "checked_at": "2026-12-16",
       "method": "page"
     },
     "amount": {
       "source_url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
-      "quote": "A total of $80,000 is available for the 2026 grant cycle. The maximum award to one organization is $10,000.",
+      "quote": "Funding: Up to $10,000 per applicant",
+      "checked_at": "2026-12-16",
+      "method": "page"
+    },
+    "pool": {
+      "source_url": "https://sarasotabay.org/get-involved/apply-for-a-grant/",
+      "quote": "A total of $80,000 is available for the 2026 grant cycle.",
       "checked_at": "2026-11-20",
       "method": "page"
     },
