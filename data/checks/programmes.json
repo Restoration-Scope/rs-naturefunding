@@ -8,7 +8,11 @@
   "aahk-marine-ecology-enhancement-fund": { "reason": null, "failing_sources": [] },
   "aargau-beitragswesen-naturschutz": {
     "reason": "http",
-    "failing_sources": ["aargau-beitragswesen-naturschutz-3"]
+    "failing_sources": [
+      "aargau-beitragswesen-naturschutz-1",
+      "aargau-beitragswesen-naturschutz-2",
+      "aargau-beitragswesen-naturschutz-3"
+    ]
   },
   "abef-grants": { "reason": null, "failing_sources": [] },
   "aca-conservation-community-education-grants": { "reason": null, "failing_sources": [] },
@@ -40,7 +44,10 @@
   },
   "akita-forest-making-citizen-proposal": { "reason": null, "failing_sources": [] },
   "alameda-county-fish-game-commission-grants": { "reason": null, "failing_sources": [] },
-  "aland-invasiva-arter-bidrag": { "reason": null, "failing_sources": [] },
+  "aland-invasiva-arter-bidrag": {
+    "reason": "blocked",
+    "failing_sources": ["aland-invasiva-arter-bidrag-1"]
+  },
   "alberta-rangeland-sustainability-program": { "reason": null, "failing_sources": [] },
   "alberta-wetland-replacement-program": { "reason": null, "failing_sources": [] },
   "alliant-energy-foundation-community-grants": {
@@ -223,7 +230,7 @@
   "cnps-marin-micro-grants": { "reason": null, "failing_sources": [] },
   "cnra-tribal-nature-based-solutions": {
     "reason": "blocked",
-    "failing_sources": ["cnra-tribal-nature-based-solutions-2"]
+    "failing_sources": ["cnra-tribal-nature-based-solutions-3"]
   },
   "coast-funds-stewardship-project-funding": { "reason": null, "failing_sources": [] },
   "coastcare-victoria-community-grants": { "reason": null, "failing_sources": [] },
@@ -231,10 +238,7 @@
   "colorado-wetlands-for-wildlife": { "reason": null, "failing_sources": [] },
   "columbia-basin-small-scale-ecosystem-grants": { "reason": null, "failing_sources": [] },
   "columbia-valley-local-conservation-fund": { "reason": null, "failing_sources": [] },
-  "columbus-audubon-conservation-grant": {
-    "reason": "blocked",
-    "failing_sources": ["columbus-audubon-conservation-grant-1"]
-  },
+  "columbus-audubon-conservation-grant": { "reason": null, "failing_sources": [] },
   "compagnia-di-san-paolo-simbiosi": { "reason": null, "failing_sources": [] },
   "conservation-alliance-member-collective": { "reason": null, "failing_sources": [] },
   "conservation-nation-grants": { "reason": null, "failing_sources": [] },
@@ -262,7 +266,7 @@
   "cumbria-laidlaw-fund-for-the-environment": { "reason": null, "failing_sources": [] },
   "cwcb-watershed-restoration": {
     "reason": "robots",
-    "failing_sources": ["cwcb-watershed-restoration-1", "cwcb-watershed-restoration-2"]
+    "failing_sources": ["cwcb-watershed-restoration-2"]
   },
   "cyclades-preservation-fund-grants": { "reason": null, "failing_sources": [] },
   "cyprus-environment-foundation-grants": { "reason": null, "failing_sources": [] },
@@ -356,7 +360,7 @@
   "dbu-meeresnaturschutzfonds": { "reason": null, "failing_sources": [] },
   "dbu-projektfoerderung": { "reason": null, "failing_sources": [] },
   "dcna-key-habitats-program": {
-    "reason": "selector",
+    "reason": "http",
     "failing_sources": ["dcna-key-habitats-program-1", "dcna-key-habitats-program-2"]
   },
   "defra-peatland-sector-capacity": { "reason": null, "failing_sources": [] },
@@ -480,10 +484,7 @@
     ]
   },
   "ewb-naturemade-oekofonds": { "reason": null, "failing_sources": [] },
-  "expo-nature-environment-grant": {
-    "reason": "selector",
-    "failing_sources": ["expo-nature-environment-grant-1"]
-  },
+  "expo-nature-environment-grant": { "reason": null, "failing_sources": [] },
   "fao-afr100-dbg": { "reason": null, "failing_sources": [] },
   "fao-fff": { "reason": null, "failing_sources": [] },
   "fao-flrm": { "reason": null, "failing_sources": [] },
@@ -517,7 +518,7 @@
   "fondation-francois-sommer-faune-sauvage": { "reason": null, "failing_sources": [] },
   "fondation-franklinia": { "reason": null, "failing_sources": [] },
   "fondation-nature-et-decouvertes": {
-    "reason": "network",
+    "reason": "blocked",
     "failing_sources": ["fondation-nature-et-decouvertes-1"]
   },
   "fondation-patrimoine-naturel-biodiversite": { "reason": null, "failing_sources": [] },
@@ -571,10 +572,7 @@
   },
   "fujifilm-green-fund-forests-for-the-future": { "reason": null, "failing_sources": [] },
   "fukuoka-forest-creation-activity-open-call": { "reason": null, "failing_sources": [] },
-  "fukushima-bank-furusato-nature-fund": {
-    "reason": "blocked",
-    "failing_sources": ["fukushima-bank-furusato-nature-fund-1"]
-  },
+  "fukushima-bank-furusato-nature-fund": { "reason": null, "failing_sources": [] },
   "funbio-chamadas": { "reason": null, "failing_sources": [] },
   "fund-for-lake-michigan": { "reason": null, "failing_sources": [] },
   "fundacion-ibercaja-sostenibilidad-medioambiente": { "reason": null, "failing_sources": [] },
@@ -583,7 +581,7 @@
     "failing_sources": ["fundacion-mar-adentro-fondo-fma-1", "fundacion-mar-adentro-fondo-fma-2"]
   },
   "fundacion-unicaja-environment-call": { "reason": null, "failing_sources": [] },
-  "fundo-amazonia": { "reason": null, "failing_sources": [] },
+  "fundo-amazonia": { "reason": "selector", "failing_sources": ["fundo-amazonia-1"] },
   "fundo-casa-mata-atlantica-viva": { "reason": null, "failing_sources": [] },
   "fundo-ecos": { "reason": null, "failing_sources": [] },
   "fundo-kayapo-local-projects": { "reason": null, "failing_sources": [] },
@@ -627,13 +625,23 @@
     "reason": "robots",
     "failing_sources": ["gef-sgp-tunisia-1", "gef-sgp-tunisia-2"]
   },
-  "gef-sgp-turkiye": { "reason": null, "failing_sources": [] },
+  "gef-sgp-turkiye": {
+    "reason": "network",
+    "failing_sources": ["gef-sgp-turkiye-1", "gef-sgp-turkiye-2", "gef-sgp-turkiye-3"]
+  },
   "gef-sgp-turkmenistan": { "reason": null, "failing_sources": [] },
   "gef-sgp-zimbabwe": { "reason": null, "failing_sources": [] },
   "gelderland-bodemherstel-gelderse-bossen": { "reason": null, "failing_sources": [] },
   "gfcr": { "reason": null, "failing_sources": [] },
   "giessen-natur-landschaftsschutz-zuschuesse": { "reason": null, "failing_sources": [] },
-  "gifu-seiryu-regional-activity-promotion": { "reason": null, "failing_sources": [] },
+  "gifu-seiryu-regional-activity-promotion": {
+    "reason": "http",
+    "failing_sources": [
+      "gifu-seiryu-regional-activity-promotion-1",
+      "gifu-seiryu-regional-activity-promotion-2",
+      "gifu-seiryu-regional-activity-promotion-3"
+    ]
+  },
   "girona-nonprofit-nature-conservation": { "reason": null, "failing_sources": [] },
   "glc-phragmites-aamp-small-grants": { "reason": null, "failing_sources": [] },
   "glf-restoration-stewards": { "reason": null, "failing_sources": [] },
@@ -702,10 +710,7 @@
   "horizon-europe-restoration-living-labs": { "reason": null, "failing_sources": [] },
   "hs2-community-environment-fund": { "reason": null, "failing_sources": [] },
   "hu-am-nature-civil-organisations-call": { "reason": null, "failing_sources": [] },
-  "hudson-river-estuary-local-stewardship-planning": {
-    "reason": "blocked",
-    "failing_sources": ["hudson-river-estuary-local-stewardship-planning-2"]
-  },
+  "hudson-river-estuary-local-stewardship-planning": { "reason": null, "failing_sources": [] },
   "hudson-river-estuary-tributary-restoration-resiliency": {
     "reason": null,
     "failing_sources": []
@@ -721,10 +726,7 @@
     ]
   },
   "idf-1000-mares": { "reason": null, "failing_sources": [] },
-  "idf-reconquete-biodiversite": {
-    "reason": "blocked",
-    "failing_sources": ["idf-reconquete-biodiversite-1"]
-  },
+  "idf-reconquete-biodiversite": { "reason": null, "failing_sources": [] },
   "ief-conservation-grant": {
     "reason": "blocked",
     "failing_sources": ["ief-conservation-grant-1"]
@@ -856,8 +858,17 @@
   "kosasa-cbes": { "reason": null, "failing_sources": [] },
   "koshiji-asahi-shuzo-nature-conservation-fund": { "reason": null, "failing_sources": [] },
   "kpfhp-nfhp-funding": { "reason": null, "failing_sources": [] },
-  "kreis-nordfriesland-naturschutzprojekte-ersatzgeld": { "reason": null, "failing_sources": [] },
-  "kreis-recklinghausen-mehr-biodiversitaet": { "reason": null, "failing_sources": [] },
+  "kreis-nordfriesland-naturschutzprojekte-ersatzgeld": {
+    "reason": "timeout",
+    "failing_sources": ["kreis-nordfriesland-naturschutzprojekte-ersatzgeld-1"]
+  },
+  "kreis-recklinghausen-mehr-biodiversitaet": {
+    "reason": "timeout",
+    "failing_sources": [
+      "kreis-recklinghausen-mehr-biodiversitaet-1",
+      "kreis-recklinghausen-mehr-biodiversitaet-2"
+    ]
+  },
   "kreis-rendsburg-eckernfoerde-ersatzgelder": { "reason": null, "failing_sources": [] },
   "kwa-watershed-seed-grants": { "reason": null, "failing_sources": [] },
   "kwca-kenya-conservancies-fund": { "reason": null, "failing_sources": [] },
@@ -915,7 +926,10 @@
   "lsohc-outdoor-heritage-fund": { "reason": null, "failing_sources": [] },
   "luxembourg-aide-amelioration-environnement-naturel": { "reason": null, "failing_sources": [] },
   "lvaf-species-habitat-improvement": { "reason": null, "failing_sources": [] },
-  "lvwa-sachsen-anhalt-fischereiabgabe": { "reason": null, "failing_sources": [] },
+  "lvwa-sachsen-anhalt-fischereiabgabe": {
+    "reason": "timeout",
+    "failing_sources": ["lvwa-sachsen-anhalt-fischereiabgabe-1"]
+  },
   "lvwa-sachsen-anhalt-investiver-naturschutz": {
     "reason": "timeout",
     "failing_sources": [
@@ -934,8 +948,14 @@
   "mallorca-preservation-foundation-grants": { "reason": null, "failing_sources": [] },
   "malta-environment-foundation-grants": { "reason": null, "failing_sources": [] },
   "manitoba-conservation-trust": { "reason": null, "failing_sources": [] },
-  "marfund-reef-rescue": { "reason": null, "failing_sources": [] },
-  "marfund-small-grants": { "reason": null, "failing_sources": [] },
+  "marfund-reef-rescue": {
+    "reason": "http",
+    "failing_sources": ["marfund-reef-rescue-1", "marfund-small-grants-1"]
+  },
+  "marfund-small-grants": {
+    "reason": "http",
+    "failing_sources": ["marfund-reef-rescue-1", "marfund-small-grants-1"]
+  },
   "marisla-environment-program": { "reason": null, "failing_sources": [] },
   "marlborough-working-for-nature": {
     "reason": "http",
@@ -1039,23 +1059,32 @@
   "naturescot-nature-restoration-fund": { "reason": null, "failing_sources": [] },
   "naturschutzfonds-brandenburg": { "reason": null, "failing_sources": [] },
   "naturschutzstiftung-landkreis-osnabrueck": { "reason": null, "failing_sources": [] },
-  "naturschutzstiftung-niederrhein-foerdermittel": { "reason": null, "failing_sources": [] },
+  "naturschutzstiftung-niederrhein-foerdermittel": {
+    "reason": "blocked",
+    "failing_sources": ["naturschutzstiftung-niederrhein-foerdermittel-1"]
+  },
   "naturskogstiftelsen": { "reason": null, "failing_sources": [] },
   "naturstiftung-david-projektfoerderung": {
     "reason": "http",
     "failing_sources": ["naturstiftung-david-projektfoerderung-2"]
   },
   "naturstromfonds-ostschweiz": { "reason": null, "failing_sources": [] },
-  "natuur-en-bos-natuur-in-je-buurt": { "reason": null, "failing_sources": [] },
+  "natuur-en-bos-natuur-in-je-buurt": {
+    "reason": "selector",
+    "failing_sources": [
+      "natuur-en-bos-natuur-in-je-buurt-1",
+      "natuur-en-bos-natuur-in-je-buurt-2",
+      "natuur-en-bos-natuur-in-je-buurt-3",
+      "natuur-en-bos-natuur-in-je-buurt-4",
+      "natuur-en-bos-natuur-in-je-buurt-5"
+    ]
+  },
   "nawca-us-standard": { "reason": null, "failing_sources": [] },
   "nb-environmental-trust-fund": {
     "reason": "robots",
     "failing_sources": ["nb-environmental-trust-fund-2"]
   },
-  "nbc-conservation-awards": {
-    "reason": "blocked",
-    "failing_sources": ["nbc-conservation-awards-1"]
-  },
+  "nbc-conservation-awards": { "reason": null, "failing_sources": [] },
   "nbep-restoration-design-permitting": { "reason": null, "failing_sources": [] },
   "nclwf-restoration": { "reason": null, "failing_sources": [] },
   "ncnps-alice-zawadzki-land-conservation-fund": { "reason": null, "failing_sources": [] },
@@ -1150,15 +1179,20 @@
   "nrcs-easement-restoration-stewardship": { "reason": null, "failing_sources": [] },
   "nrf-besadny-conservation-fund": { "reason": null, "failing_sources": [] },
   "nrf-wisconsin-bird-protection-fund": { "reason": null, "failing_sources": [] },
-  "nrw-fona-naturschutz": { "reason": null, "failing_sources": [] },
-  "nrw-gruene-infrastruktur-richtlinie": { "reason": null, "failing_sources": [] },
-  "nrw-peatland-restoration-grant": {
-    "reason": "network",
+  "nrw-fona-naturschutz": {
+    "reason": "timeout",
+    "failing_sources": ["nrw-fona-naturschutz-4", "nrw-fona-naturschutz-5"]
+  },
+  "nrw-gruene-infrastruktur-richtlinie": {
+    "reason": "timeout",
     "failing_sources": [
-      "nrw-peatland-restoration-grant-1",
-      "nrw-peatland-restoration-grant-2",
-      "nrw-peatland-restoration-grant-3"
+      "nrw-gruene-infrastruktur-richtlinie-1",
+      "nrw-gruene-infrastruktur-richtlinie-2"
     ]
+  },
+  "nrw-peatland-restoration-grant": {
+    "reason": "http",
+    "failing_sources": ["nrw-peatland-restoration-grant-1"]
   },
   "nrw-stiftung-project-funding": { "reason": null, "failing_sources": [] },
   "ns-sustainable-communities-challenge-fund": { "reason": null, "failing_sources": [] },
@@ -1173,10 +1207,7 @@
   "nwt-species-conservation-recovery-fund": { "reason": null, "failing_sources": [] },
   "nwtf-waterways-for-wildlife": { "reason": null, "failing_sources": [] },
   "nyct-long-island-sound-stewardship-fund": { "reason": null, "failing_sources": [] },
-  "nys-conservation-partnership-program": {
-    "reason": "blocked",
-    "failing_sources": ["nys-conservation-partnership-program-3"]
-  },
+  "nys-conservation-partnership-program": { "reason": null, "failing_sources": [] },
   "nz-landcare-fonterra-restoring-wetlands": {
     "reason": "blocked",
     "failing_sources": ["nz-landcare-fonterra-restoring-wetlands-1"]
@@ -1199,7 +1230,15 @@
   "odfw-restoration-enhancement": { "reason": null, "failing_sources": [] },
   "oekofonds-energie-thun": { "reason": null, "failing_sources": [] },
   "ofb-mission-nature": { "reason": null, "failing_sources": [] },
-  "ofb-temeum-micro-projects": { "reason": null, "failing_sources": [] },
+  "ofb-temeum-micro-projects": {
+    "reason": "http",
+    "failing_sources": [
+      "ofb-temeum-micro-projects-1",
+      "ofb-temeum-micro-projects-2",
+      "ofb-temeum-micro-projects-3",
+      "ofb-temeum-micro-projects-4"
+    ]
+  },
   "ohio-lake-erie-community-grant": { "reason": null, "failing_sources": [] },
   "olta-ssco-species-conservation": { "reason": null, "failing_sources": [] },
   "ontario-community-environment-fund": { "reason": null, "failing_sources": [] },
@@ -1279,7 +1318,10 @@
   "ran-protect-an-acre": { "reason": null, "failing_sources": [] },
   "rdck-local-conservation-fund": { "reason": null, "failing_sources": [] },
   "rdn-stewardship-seed-funding": { "reason": null, "failing_sources": [] },
-  "region-sud-continuites-ecologiques": { "reason": null, "failing_sources": [] },
+  "region-sud-continuites-ecologiques": {
+    "reason": "selector",
+    "failing_sources": ["region-sud-continuites-ecologiques-1"]
+  },
   "reverse-the-red-accelerator-award": { "reason": null, "failing_sources": [] },
   "rewilding-challenge-fund": { "reason": null, "failing_sources": [] },
   "rewilding-europe-wildlife-comeback-fund": { "reason": null, "failing_sources": [] },
@@ -1560,7 +1602,10 @@
   "tuebingen-umwelt-naturschutz-projektfoerderung": { "reason": null, "failing_sources": [] },
   "turtle-conservation-fund-grants": { "reason": null, "failing_sources": [] },
   "umweltlotterie-genau-hessen": { "reason": null, "failing_sources": [] },
-  "umweltschecks-naturschutz-nrw": { "reason": null, "failing_sources": [] },
+  "umweltschecks-naturschutz-nrw": {
+    "reason": "timeout",
+    "failing_sources": ["umweltschecks-naturschutz-nrw-2"]
+  },
   "umweltstiftung-rastatt": { "reason": null, "failing_sources": [] },
   "upec-community-conservation-grants": { "reason": null, "failing_sources": [] },
   "usfs-landscape-scale-restoration": { "reason": null, "failing_sources": [] },
@@ -1589,7 +1634,14 @@
       "vital-ground-conservation-partner-grants-2"
     ]
   },
-  "vlaanderen-projectoproep-soorten": { "reason": null, "failing_sources": [] },
+  "vlaanderen-projectoproep-soorten": {
+    "reason": "selector",
+    "failing_sources": [
+      "vlaanderen-projectoproep-soorten-1",
+      "vlaanderen-projectoproep-soorten-2",
+      "vlaanderen-projectoproep-soorten-3"
+    ]
+  },
   "vlaanderen-projectsubsidies-natuur": {
     "reason": "selector",
     "failing_sources": ["vlaanderen-projectsubsidies-natuur-1"]
@@ -1651,7 +1703,10 @@
   "wcb-oak-woodlands-conservation": { "reason": null, "failing_sources": [] },
   "wcb-riparian-habitat-conservation": { "reason": null, "failing_sources": [] },
   "wcb-stream-flow-enhancement": { "reason": null, "failing_sources": [] },
-  "wceet-annual-round": { "reason": null, "failing_sources": [] },
+  "wceet-annual-round": {
+    "reason": "network",
+    "failing_sources": ["wceet-annual-round-2", "wceet-annual-round-3", "wceet-annual-round-4"]
+  },
   "wcn-conservation-partners": { "reason": null, "failing_sources": [] },
   "wct-bees-grassroots-conservation-grant": { "reason": null, "failing_sources": [] },
   "wdfw-wildlife-diversity-grants": { "reason": null, "failing_sources": [] },
@@ -1713,8 +1768,11 @@
   "wvdep-stream-partners": { "reason": null, "failing_sources": [] },
   "wwce-community-fund": { "reason": null, "failing_sources": [] },
   "wwf-canada-arctic-species-conservation-fund": { "reason": null, "failing_sources": [] },
-  "wwf-nl-inno-fonds": { "reason": null, "failing_sources": [] },
-  "wwf-pakistan-small-grants": { "reason": null, "failing_sources": [] },
+  "wwf-nl-inno-fonds": { "reason": "http", "failing_sources": ["wwf-nl-inno-fonds-3"] },
+  "wwf-pakistan-small-grants": {
+    "reason": "blocked",
+    "failing_sources": ["wwf-pakistan-small-grants-1"]
+  },
   "wwnrt-habitat-grants": { "reason": null, "failing_sources": [] },
   "wyldlife-fund-microgrants": { "reason": null, "failing_sources": [] },
   "wyoming-wildlife-foundation-butler-nongame-species-fund": {
@@ -1732,7 +1790,7 @@
   "yves-rocher-terre-de-femmes-international-award": { "reason": null, "failing_sources": [] },
   "zaa-conservation-initiatives-grants": { "reason": null, "failing_sources": [] },
   "zeeland-sknl": { "reason": null, "failing_sources": [] },
-  "zgap-project-funding": { "reason": null, "failing_sources": [] },
+  "zgap-project-funding": { "reason": "http", "failing_sources": ["zgap-project-funding-1"] },
   "zh-vielfaeltige-zuercher-gewaesser": { "reason": null, "failing_sources": [] },
   "zoo-amiens-conservation-grants": { "reason": null, "failing_sources": [] },
   "zoo-miami-wildlife-conservation-fund": { "reason": null, "failing_sources": [] },
