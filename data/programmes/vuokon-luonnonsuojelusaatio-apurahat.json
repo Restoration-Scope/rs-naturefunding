@@ -5,7 +5,10 @@
     "name": "Vuokon Luonnonsuojelusäätiö",
     "url": "https://vuokonluonnonsuojelusaatio.fi/"
   },
-  "administered_by": null,
+  "administered_by": {
+    "name": "Vuokon Luonnonsuojelusäätiö",
+    "url": "https://vuokonluonnonsuojelusaatio.fi"
+  },
   "parent": null,
   "url": "https://vuokonluonnonsuojelusaatio.fi/apurahat/",
   "summary": "Small and mid-sized grants for practical projects that protect biodiversity and threatened species, with named themes such as mire and wetland restoration, dry habitats and shorelines. Open to anyone with a conservation project idea.",
@@ -14,7 +17,7 @@
   "geography": null,
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "EUR", "min": 800, "max": 1500, "typical": true },
   "co_finance_required": null,
   "reporting": "Grantees must deliver a final report or similar account of the project by January of the following year.",
   "effort": { "steps": ["Application submission"] },
@@ -58,6 +61,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://vuokonluonnonsuojelusaatio.fi/apurahat/",
+      "quote": "Tällä sivustolla on tietoa jakamistamme apurahoista ja ohjeet apurahan hakuun.",
+      "checked_at": "2026-12-25",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://vuokonluonnonsuojelusaatio.fi/apurahat/",
       "quote": "Apurahaa voi hakea kuka tahansa, jolla on mielessään aihe tai hanke, jolla edistetään lajien ja elinympäristöjen suojelua.",
@@ -73,6 +82,12 @@
     "window": {
       "source_url": "https://vuokonluonnonsuojelusaatio.fi/apurahat/",
       "quote": "Apurahat ovat haettavissa 1.2.-31.3.2026 aikana.",
+      "checked_at": "2026-12-25",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://vuokonluonnonsuojelusaatio.fi/apurahat/",
+      "quote": "Viime vuosina myönnetyt apurahat ovat olleet keskimäärin 800-1500 euroa per hanke.",
       "checked_at": "2026-12-25",
       "method": "page"
     },
