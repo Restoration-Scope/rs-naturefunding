@@ -17,7 +17,7 @@
     "note": "Maximum per project depends on funding category: up to $50,000 for the general category, $50,000 to $150,000 for scaling-up biodiversity"
   },
   "co_finance_required": null,
-  "reporting": null,
+  "reporting": "Applicants must submit progress reports, where applicable, and a final report on the project outcomes to ORC within a specified timeframe, and account for how funds were spent.",
   "effort": {
     "steps": ["ECO Fund application", "Application review"],
     "due": ["2026-04-19", null]
@@ -43,6 +43,11 @@
       "kind": "project"
     },
     { "rule": "Project is not for commercial or private gain", "kind": "project" }
+  ],
+  "after_award": { "reports": "interim_and_final" },
+  "documents": [
+    "Management agreements or landowner written permissions",
+    "Supplier quotes for expenses over $500 (two over $2,000)"
   ],
   "calls": [
     {
@@ -103,6 +108,12 @@
       "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund",
       "quote": "$306,600 $50,000-$150,000 General (on-ground, education and projects enabling conservation) To protect and enhance Otago's environment. To enable community-led environmental activities. $306,600 Up to $50,000",
       "checked_at": "2026-12-03",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/terms-conditions",
+      "quote": "submit progress reports, where applicable, and a final report on the project outcomes to ORC within a specified timeframe, and account for how funds were spent.",
+      "checked_at": "2026-12-30",
       "method": "page"
     },
     "effort": [
@@ -169,6 +180,14 @@
         "method": "page"
       }
     ],
+    "after_award": [
+      {
+        "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/terms-conditions",
+        "quote": "Submitting progress reports (where applicable) and a final report on project outcomes to ORC within a specified timeframe, accounting for how funds were spent",
+        "checked_at": "2026-12-03",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/eco-fund-faqs",
@@ -182,20 +201,7 @@
         "checked_at": "2026-12-03",
         "method": "page"
       }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund/terms-conditions",
-        "quote": "Submitting progress reports (where applicable) and a final report on project outcomes to ORC within a specified timeframe, accounting for how funds were spent",
-        "checked_at": "2026-12-03",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2026-12-03",
-  "documents": [
-    "Management agreements or landowner written permissions",
-    "Supplier quotes for expenses over $500 (two over $2,000)"
-  ],
-  "after_award": { "reports": "interim_and_final" }
+  "checked_at": "2026-12-03"
 }
