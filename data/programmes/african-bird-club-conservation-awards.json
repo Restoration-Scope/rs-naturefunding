@@ -16,7 +16,11 @@
   },
   "access": "direct",
   "window": "fixed",
-  "amount": { "currency": "GBP", "max": 3000 },
+  "amount": {
+    "currency": "GBP",
+    "max": 5000,
+    "note": "Conservation Awards up to £3,000 each; Expedition Awards up to £5,000 each"
+  },
   "co_finance_required": null,
   "reporting": "Successful applicants must submit a final project report with a financial summary, which may be published; ABC can reclaim the award if it is not submitted.",
   "effort": { "steps": ["Application form and project proposal", "Conservation Committee review"] },
@@ -48,7 +52,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Applications are received by the end of October, end of February and end of June each year.",
       "evidence": {
         "status": {
           "source_url": "https://www.africanbirdclub.org/apply-for-an-award/",
@@ -62,10 +65,17 @@
           "checked_at": "2026-12-31",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Applications are received by the end of October, end of February and end of June each year."
     }
   ],
   "evidence": {
+    "applicant_types": {
+      "source_url": "https://www.africanbirdclub.org/conservation-programmes/",
+      "quote": "Conservation Awards of up to £3,000 each may be made to individuals who are normally resident in an African country or to institutions based there.",
+      "checked_at": "2026-12-31",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://www.africanbirdclub.org/conservation-programmes/",
       "quote": "The African Bird Club (ABC) funds conservation projects across the African continent and related islands through our Awards and Major Grants Programmes.",
@@ -86,19 +96,13 @@
     },
     "amount": {
       "source_url": "https://www.africanbirdclub.org/conservation-programmes/",
-      "quote": "Conservation Awards of up to £3,000 each may be made to individuals who are normally resident in an African country or to institutions based there.",
+      "quote": "Expedition Awards of up to £5,000 each may be made for larger, more ambitious projects outside the applicant's home country.",
       "checked_at": "2026-12-31",
       "method": "page"
     },
     "reporting": {
       "source_url": "https://www.africanbirdclub.org/apply-for-an-award/",
       "quote": "A condition of all awards that ABC makes is that the successful applicants must submit a final project report (including a financial summary) to us",
-      "checked_at": "2026-12-31",
-      "method": "page"
-    },
-    "applicant_types": {
-      "source_url": "https://www.africanbirdclub.org/conservation-programmes/",
-      "quote": "Conservation Awards of up to £3,000 each may be made to individuals who are normally resident in an African country or to institutions based there.",
       "checked_at": "2026-12-31",
       "method": "page"
     },
