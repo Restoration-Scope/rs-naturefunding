@@ -10,16 +10,16 @@
   "applicant_types": ["ngo", "government"],
   "geography": { "scope": "countries", "countries": ["NL"], "label": "Overijssel" },
   "access": "direct",
-  "window": "fixed",
+  "window": "rolling",
   "amount": {
     "currency": "EUR",
     "max": 200000,
     "note": "Cap for projects that create or improve habitat connections; other measures have lower caps"
   },
-  "pool": { "currency": "EUR", "value": 504506, "period": "year", "label": "2026" },
+  "pool": { "currency": "EUR", "value": 400000, "period": "year", "label": "2027" },
   "co_finance_required": true,
   "reporting": null,
-  "effort": { "steps": ["Digital application with requested attachments"], "due": ["2026-12-31"] },
+  "effort": { "steps": ["Digital application with requested attachments"] },
   "eligibility": [
     {
       "rule": "Has the legal form of a foundation, association, BV, NV or public-law legal person",
@@ -62,29 +62,21 @@
   ],
   "calls": [
     {
-      "id": "2026",
-      "label": "2026 application window",
+      "id": "2027",
+      "label": "2027 application window",
       "url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
-      "status": "closed",
+      "status": "open",
       "opens": null,
-      "deadline": {
-        "date": "2026-12-31",
-        "text": "tot uiterlijk op 31 december 2026 of totdat het budget bereikt is"
-      },
+      "deadline": null,
       "evidence": {
         "status": {
           "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
-          "quote": "U kunt aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-          "checked_at": "2026-12-18",
-          "method": "page"
-        },
-        "deadline": {
-          "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
-          "quote": "U kunt aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-          "checked_at": "2026-12-18",
+          "quote": "U kunt aanvragen totdat het budget bereikt is.",
+          "checked_at": "2027-01-01",
           "method": "page"
         }
-      }
+      },
+      "note": "Open until the budget runs out"
     }
   ],
   "evidence": {
@@ -108,8 +100,8 @@
     },
     "window": {
       "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
-      "quote": "U kunt aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-      "checked_at": "2026-12-18",
+      "quote": "U kunt aanvragen totdat het budget bereikt is.",
+      "checked_at": "2027-01-01",
       "method": "page"
     },
     "amount": {
@@ -120,7 +112,7 @@
     },
     "pool": {
       "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
-      "quote": "Het subsidieplafond voor 2026 is: € 504.506,-",
+      "quote": "Het subsidieplafond voor 2027 is: € 400.000,-.",
       "checked_at": "2027-01-01",
       "method": "page"
     },
@@ -135,12 +127,6 @@
         "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
         "quote": "U maakt gebruik van het digitale aanvraagformulier dat u kunt vinden op deze pagina. In het formulier kunt u ook de gevraagde bijlagen uploaden.",
         "checked_at": "2027-01-01",
-        "method": "page"
-      },
-      {
-        "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
-        "quote": "U kunt aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-        "checked_at": "2026-12-18",
         "method": "page"
       }
     ],
@@ -215,8 +201,8 @@
       },
       {
         "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Ondersteunen_van_Overijsselse_aandachtsoorten",
-        "quote": "verleningsbrieven als uw organisatie de afgelopen 3 jaar (geen belastingjaren) de-minimissteun heeft ontvangen (indien van toepassing en alleen als u de steun niet van ons heeft ontvangen). Een bewijs van bankrekening als u niet eerder subsidie van ons heeft ontvangen of als uw rekeningnummer is gewijzigd.",
-        "checked_at": "2026-12-18",
+        "quote": "alleen als uw organisatie de afgelopen 36 maanden de-minimissteun heeft ontvangen en u de steun niet van ons heeft ontvangen: verleningsbrief of -brieven waarin de de-minimissteun genoemd wordt. Een bewijs van bankrekening als u niet eerder subsidie van ons heeft ontvangen of als uw rekeningnummer is gewijzigd.",
+        "checked_at": "2027-01-01",
         "method": "page"
       },
       {
@@ -245,7 +231,7 @@
       "method": "page"
     }
   },
-  "checked_at": "2026-12-18",
+  "checked_at": "2027-01-01",
   "co_finance": {
     "min_share": 10,
     "applies_to": "Eligible costs other than heath-corridor land value loss"

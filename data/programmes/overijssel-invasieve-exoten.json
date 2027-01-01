@@ -10,16 +10,16 @@
   "applicant_types": ["ngo", "government", "company", "individual"],
   "geography": { "scope": "countries", "countries": ["NL"], "label": "Overijssel" },
   "access": "direct",
-  "window": "fixed",
+  "window": "rolling",
   "amount": {
     "currency": "EUR",
     "max": 100000,
     "note": "Up to 75% and EUR 50,000 for activities A and B; up to 100% and EUR 100,000 for activity C (Natura 2000)"
   },
-  "pool": { "currency": "EUR", "value": 1561290, "period": "year", "label": "2026" },
+  "pool": { "currency": "EUR", "value": 1400000, "period": "year", "label": "2027" },
   "co_finance_required": true,
   "reporting": null,
-  "effort": { "steps": ["Application submission"], "due": ["2026-12-31"] },
+  "effort": { "steps": ["Application submission"] },
   "eligibility": [
     {
       "rule": "Removes species or their hybrids listed in Annex 1A or 1B, using the annex that applies to the location",
@@ -71,30 +71,21 @@
   ],
   "calls": [
     {
-      "id": "2026",
-      "label": "2026 application window",
+      "id": "2027",
+      "label": "2027 application window",
       "url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Aanpak_van_invasieve_exoten_2_0_planten_en_of_dieren",
-      "status": "closed",
+      "status": "open",
       "opens": null,
-      "deadline": {
-        "date": "2026-12-31",
-        "text": "tot uiterlijk op 31 december 2026 of totdat het budget bereikt is"
-      },
+      "deadline": null,
       "evidence": {
         "status": {
           "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Aanpak_van_invasieve_exoten_2_0_planten_en_of_dieren",
-          "quote": "U kunt (weer) aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-          "checked_at": "2026-12-18",
-          "method": "page"
-        },
-        "deadline": {
-          "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Aanpak_van_invasieve_exoten_2_0_planten_en_of_dieren",
-          "quote": "U kunt (weer) aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-          "checked_at": "2026-12-18",
+          "quote": "U kunt aanvragen totdat het budget bereikt is.",
+          "checked_at": "2027-01-01",
           "method": "page"
         }
       },
-      "note": "Open until 31 December 2026 or until the budget runs out"
+      "note": "Open until the budget runs out"
     }
   ],
   "evidence": {
@@ -118,8 +109,8 @@
     },
     "window": {
       "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Aanpak_van_invasieve_exoten_2_0_planten_en_of_dieren",
-      "quote": "U kunt (weer) aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-      "checked_at": "2026-12-18",
+      "quote": "U kunt aanvragen totdat het budget bereikt is.",
+      "checked_at": "2027-01-01",
       "method": "page"
     },
     "amount": {
@@ -130,7 +121,7 @@
     },
     "pool": {
       "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Aanpak_van_invasieve_exoten_2_0_planten_en_of_dieren",
-      "quote": "Het subsidieplafond voor 2026 is: € 1.561.290,-",
+      "quote": "Het subsidieplafond voor 2027 is € 1.400.000,-.",
       "checked_at": "2027-01-01",
       "method": "page"
     },
@@ -143,8 +134,8 @@
     "effort": [
       {
         "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Aanpak_van_invasieve_exoten_2_0_planten_en_of_dieren",
-        "quote": "U kunt (weer) aanvragen tot uiterlijk op 31 december 2026 of totdat het budget bereikt is.",
-        "checked_at": "2026-12-18",
+        "quote": "U maakt gebruik van het digitale aanvraagformulier dat u kunt vinden op deze pagina. In het formulier kunt u ook de gevraagde bijlagen uploaden.",
+        "checked_at": "2027-01-01",
         "method": "page"
       }
     ],
@@ -225,8 +216,8 @@
       },
       {
         "source_url": "https://regelen.overijssel.nl/Producten_en_diensten/Subsidies/Natuur_en_landschap/Aanpak_van_invasieve_exoten_2_0_planten_en_of_dieren",
-        "quote": "Verleningsbrieven als uw organisatie de afgelopen 3 jaar (geen belastingjaren) de-minimissteun heeft ontvangen (indien van toepassing en alleen als u de steun niet van ons heeft ontvangen). Een ondertekende machtiging als u dit formulier invult als gemachtigde.",
-        "checked_at": "2026-12-18",
+        "quote": "Alleen als uw organisatie de afgelopen 36 maanden de-minimissteun heeft ontvangen en u de steun niet van ons heeft ontvangen: verleningsbrief of -brieven waarin de de-minimissteun genoemd wordt. Een ondertekende machtiging als u dit formulier invult als gemachtigde.",
+        "checked_at": "2027-01-01",
         "method": "page"
       },
       {
@@ -243,5 +234,5 @@
       }
     ]
   },
-  "checked_at": "2026-12-18"
+  "checked_at": "2027-01-01"
 }
