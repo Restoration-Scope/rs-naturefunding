@@ -14,7 +14,7 @@
   "geography": null,
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "EUR", "min": 800, "max": 1500, "typical": true },
   "co_finance_required": null,
   "reporting": "Grantees must deliver a final report or similar account of the project by January of the following year.",
   "effort": { "steps": ["Application submission"] },
@@ -74,6 +74,12 @@
       "source_url": "https://vuokonluonnonsuojelusaatio.fi/apurahat/",
       "quote": "Apurahat ovat haettavissa 1.2.-31.3.2026 aikana.",
       "checked_at": "2026-12-25",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://vuokonluonnonsuojelusaatio.fi/apurahat/",
+      "quote": "Viime vuosina myönnetyt apurahat ovat olleet keskimäärin 800-1500 euroa per hanke.",
+      "checked_at": "2026-12-29",
       "method": "page"
     },
     "reporting": {
