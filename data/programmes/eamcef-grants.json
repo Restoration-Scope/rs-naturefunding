@@ -10,8 +10,15 @@
   "url": "https://easternarc.or.tz/grants/",
   "summary": "Micro, medium and multi-year grants from a Tanzanian endowment fund for conservation and community projects in the Eastern Arc Mountains, with a yearly call for community development and climate adaptation grants.",
   "approaches": ["community_conservation", "protected_areas"],
-  "applicant_types": ["government", "ngo", "community_group", "research_institution", "individual"],
-  "geography": { "scope": "countries", "countries": ["TZ"], "label": "Eastern Arc Mountains" },
+  "applicant_types": [
+    "government",
+    "ngo",
+    "community_group",
+    "research_institution",
+    "individual",
+    "company"
+  ],
+  "geography": { "scope": "countries", "countries": ["TZ"], "label": "Tanzania" },
   "access": "direct",
   "window": "fixed",
   "amount": {
@@ -19,11 +26,12 @@
     "min": 10000000,
     "max": 100000000,
     "per": "year",
-    "note": "Medium project grants"
+    "note": "Medium or Discrete Project Grants"
   },
   "co_finance_required": true,
   "consortium_required": false,
   "reporting": null,
+  "effort": { "steps": ["Proposal", "Review and ranking", "Board funding decision"] },
   "eligibility": [
     { "rule": "NGOs and community groups work with local communities", "kind": "project" },
     {
@@ -41,6 +49,7 @@
     "in_kind": true,
     "applies_to": "forest conservation and community development projects"
   },
+  "after_award": { "reports": "other", "site_visits": true },
   "documents": [
     "Proposal cover sheet",
     "Authorized Organizational Representative or individual applicant certification",
@@ -57,7 +66,6 @@
       "status": "unknown",
       "opens": null,
       "deadline": null,
-      "recurring": "Call announced in July and proposals due in the last week of September each year, subject to funds.",
       "evidence": {
         "status": {
           "source_url": "https://easternarc.or.tz/grants/",
@@ -71,13 +79,20 @@
           "checked_at": "2027-01-01",
           "method": "page"
         }
-      }
+      },
+      "recurring": "Call announced in July and proposals due in the last week of September each year, subject to funds."
     }
   ],
   "evidence": {
     "applicant_types": {
       "source_url": "https://easternarc.or.tz/grants/",
       "quote": "Central Government Departments, District Councils, government agencies, NGOs, CBOs, Local Communities, Research Institutions, Academic Institutions and Individuals are all eligible for submitting Project Proposals.",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
+    "geography": {
+      "source_url": "https://easternarc.or.tz/grants/",
+      "quote": "EAMCEF considers proposals for cooperative projects involving Tanzanian and foreign organizations, provided the support is requested only for the Tanzanian portion of the collaborative effort.",
       "checked_at": "2027-01-01",
       "method": "page"
     },
@@ -99,12 +114,6 @@
       "checked_at": "2027-01-01",
       "method": "page"
     },
-    "geography": {
-      "source_url": "https://easternarc.or.tz/grants/",
-      "quote": "EAMCEF considers proposals for cooperative projects involving Tanzanian and foreign organizations, provided the support is requested only for the Tanzanian portion of the collaborative effort.",
-      "checked_at": "2027-01-01",
-      "method": "page"
-    },
     "co_finance_required": {
       "source_url": "https://easternarc.or.tz/wp-content/uploads/2023/10/EAMCEF-GUIDELINE-BOOK_2022.pdf",
       "quote": "All forest conservation and community development projects need to have some level of financial or in-kind input to complement the funding provided by EAMCEF.",
@@ -117,6 +126,26 @@
       "checked_at": "2027-01-01",
       "method": "page"
     },
+    "effort": [
+      {
+        "source_url": "https://easternarc.or.tz/grants/",
+        "quote": "Last week of September proposals due in offices of EAMCEF",
+        "checked_at": "2027-01-01",
+        "method": "page"
+      },
+      {
+        "source_url": "https://easternarc.or.tz/grants/",
+        "quote": "Review processes completed and projects selected and ranked for funding",
+        "checked_at": "2027-01-01",
+        "method": "page"
+      },
+      {
+        "source_url": "https://easternarc.or.tz/grants/",
+        "quote": "Board meets and reaches funding decision regarding projects",
+        "checked_at": "2027-01-01",
+        "method": "page"
+      }
+    ],
     "eligibility": [
       {
         "source_url": "https://easternarc.or.tz/grants/",
@@ -149,6 +178,20 @@
       "checked_at": "2027-01-01",
       "method": "page"
     },
+    "after_award": [
+      {
+        "source_url": "https://easternarc.or.tz/wp-content/uploads/2023/10/EAMCEF-GUIDELINE-BOOK_2022.pdf",
+        "quote": "Discrete/Medium Grants - Projects approved for one to three years submit an end of the 1stand 2nd tranche funds reports, giving technical and financial details and a final report at the conclusion of the project.",
+        "checked_at": "2027-01-01",
+        "method": "page"
+      },
+      {
+        "source_url": "https://easternarc.or.tz/wp-content/uploads/2023/10/EAMCEF-GUIDELINE-BOOK_2022.pdf",
+        "quote": "Undertaking of a field visit in which EAMCEF monitoring staff will be able to verify what have actually been undertaken in the implementation of the planned activities.",
+        "checked_at": "2027-01-01",
+        "method": "page"
+      }
+    ],
     "documents": [
       {
         "source_url": "https://easternarc.or.tz/wp-content/uploads/2023/10/EAMCEF-GUIDELINE-BOOK_2022.pdf",
@@ -180,43 +223,7 @@
         "checked_at": "2027-01-01",
         "method": "page"
       }
-    ],
-    "effort": [
-      {
-        "source_url": "https://easternarc.or.tz/grants/",
-        "quote": "Last week of September proposals due in offices of EAMCEF",
-        "checked_at": "2027-01-01",
-        "method": "page"
-      },
-      {
-        "source_url": "https://easternarc.or.tz/grants/",
-        "quote": "Review processes completed and projects selected and ranked for funding",
-        "checked_at": "2027-01-01",
-        "method": "page"
-      },
-      {
-        "source_url": "https://easternarc.or.tz/grants/",
-        "quote": "Board meets and reaches funding decision regarding projects",
-        "checked_at": "2027-01-01",
-        "method": "page"
-      }
-    ],
-    "after_award": [
-      {
-        "source_url": "https://easternarc.or.tz/wp-content/uploads/2023/10/EAMCEF-GUIDELINE-BOOK_2022.pdf",
-        "quote": "Discrete/Medium Grants - Projects approved for one to three years submit an end of the 1stand 2nd tranche funds reports, giving technical and financial details and a final report at the conclusion of the project.",
-        "checked_at": "2027-01-01",
-        "method": "page"
-      },
-      {
-        "source_url": "https://easternarc.or.tz/wp-content/uploads/2023/10/EAMCEF-GUIDELINE-BOOK_2022.pdf",
-        "quote": "Undertaking of a field visit in which EAMCEF monitoring staff will be able to verify what have actually been undertaken in the implementation of the planned activities.",
-        "checked_at": "2027-01-01",
-        "method": "page"
-      }
     ]
   },
-  "checked_at": "2027-01-01",
-  "effort": { "steps": ["Proposal", "Review and ranking", "Board funding decision"] },
-  "after_award": { "reports": "other", "site_visits": true }
+  "checked_at": "2027-01-01"
 }
