@@ -2,7 +2,7 @@
   "id": "fund-for-lake-michigan",
   "name": "Fund for Lake Michigan grants",
   "funder": { "name": "Fund for Lake Michigan", "url": "https://fundforlakemichigan.org" },
-  "administered_by": null,
+  "administered_by": { "name": "Fund for Lake Michigan", "url": "https://fundforlakemichigan.org" },
   "parent": null,
   "url": "https://fundforlakemichigan.org/apply-for-funding/current-opportunities/",
   "summary": "Grants for on-the-ground projects that improve water quality in the Wisconsin Lake Michigan basin, such as protecting habitat and reducing polluted runoff. Two steps: a pre-proposal any time, then an invited full proposal.",
@@ -15,7 +15,7 @@
   },
   "access": "direct",
   "window": "rolling",
-  "amount": null,
+  "amount": { "currency": "USD", "min": 700000, "max": 900000 },
   "co_finance_required": null,
   "reporting": null,
   "effort": { "steps": ["Pre-proposal", "Full proposal, if invited"] },
@@ -47,6 +47,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://fundforlakemichigan.org/apply-for-funding/current-opportunities/",
+      "quote": "The Fund for Lake Michigan is accepting pre-proposals throughout 2026.",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://fundforlakemichigan.org/apply-for-funding/eligibility/",
       "quote": "501(c)3 non-profit organizations, local units of government, government agencies, tribes, universities and other educational institutions are eligible for funding.",
@@ -68,6 +74,12 @@
     "window": {
       "source_url": "https://fundforlakemichigan.org/apply-for-funding/current-opportunities/",
       "quote": "The Fund accepts pre-proposals on a rolling basis throughout the year.",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
+    "amount": {
+      "source_url": "https://fundforlakemichigan.org/apply-for-funding/current-opportunities/",
+      "quote": "We plan to award between $700,000 and $900,000 in grants each quarter.",
       "checked_at": "2027-01-01",
       "method": "page"
     },
