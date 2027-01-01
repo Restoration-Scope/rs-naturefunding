@@ -2,7 +2,7 @@
 
 What a visitor to naturefunding.org can see or do that they couldn't before, newest first. One line per merged change, added in the same PR (AGENTS.md). The naturefunding.org LinkedIn Page drafts its update posts from this list. Emails count once `DIGEST_SENDING` is `live`.
 
-- 2027-01-01 · Four Utrecht and Overijssel nature subsidies show their 2027 rounds as open (Utrecht until 31 December 2027; Overijssel until the 2027 budget runs out), and CEPF Mountains of Central Asia, HawkWatch, Interreg MV-BB-PL small projects and the SLC Southeast Asia call show as closed after their 31 December 2026 deadlines · https://naturefunding.org/p/overijssel-aandachtsoorten/ · #2823
+- 2027-01-01 · Four Utrecht and Overijssel nature subsidies show their 2027 rounds as open instead of closed: Utrecht until 31 December 2027, Overijssel any time until the 2027 budget runs out, with the 2027 budgets · https://naturefunding.org/p/overijssel-aandachtsoorten/ · #2823
 - 2026-12-04 · The Austrian Development Agency's 2027 call is listed for its Uganda wetland restoration lot (€1.6–1.8 million) and its Sub-Saharan Africa shared-waters lot (€1.2–1.4 million per project), both closing 1 March 2027 · https://naturefunding.org/p/ada-country-regional-strategies/ · #1530
 - 2026-12-03 · 104 more programme pages show who the funder funded before, from the funder's own list of past grants · https://naturefunding.org/p/castle-foundation-nearshore-marine/#past_grants · #1477
 - 2026-12-01 · Programme pages show who the funder funded before, named from its own list of past grants with its words and a link to the full list · https://naturefunding.org/p/rose-california-watershed-protection-fund/#past_grants · #1365
