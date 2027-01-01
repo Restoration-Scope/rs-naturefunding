@@ -160,8 +160,8 @@
   "access": "direct",
   "window": "rolling",
   "amount": { "currency": "GBP", "min": 7000, "max": 18000 },
-  "co_finance_required": null,
-  "reporting": null,
+  "co_finance_required": false,
+  "reporting": "You will have a webpage and need to provide regular updates that will be included here. You must also submit a final evaluation report using the Final Report template.",
   "effort": {
     "steps": ["Online application", "Initial office review", "External expert review, if advanced"]
   },
@@ -252,6 +252,18 @@
     "amount": {
       "source_url": "https://apply.ruffordsmallgrants.org",
       "quote": "Grants range from £7,000 to £18,000.",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://apply.ruffordsmallgrants.org/help/faqs",
+      "quote": "Funds will only be paid to an organisation such as a nature conservation NGO or university.",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://apply.ruffordsmallgrants.org/help/faqs",
+      "quote": "Yes, you will have a webpage and need to provide regular updates that will be included here. Also, you must submit a final evaluation report using the Final Report template.",
       "checked_at": "2027-01-01",
       "method": "page"
     },
