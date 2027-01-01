@@ -2,7 +2,10 @@
   "id": "rufford-small-grants",
   "name": "Rufford Small Grants",
   "funder": { "name": "The Rufford Foundation", "url": "https://www.rufford.org/" },
-  "administered_by": null,
+  "administered_by": {
+    "name": "The Rufford Foundation",
+    "url": "https://apply.ruffordsmallgrants.org"
+  },
   "parent": null,
   "url": "https://apply.ruffordsmallgrants.org",
   "summary": "Staged grants for early-career conservationists running nature conservation projects on threatened species in emerging and developing economies, from a first grant up to booster and completion grants.",
@@ -160,8 +163,8 @@
   "access": "direct",
   "window": "rolling",
   "amount": { "currency": "GBP", "min": 7000, "max": 18000 },
-  "co_finance_required": null,
-  "reporting": null,
+  "co_finance_required": true,
+  "reporting": "Provide project updates and a final report on project completion, copies posted on your webpage.",
   "effort": {
     "steps": ["Online application", "Initial office review", "External expert review, if advanced"]
   },
@@ -211,6 +214,12 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://apply.ruffordsmallgrants.org/help/criteria",
+      "quote": "© 2027 The Rufford Foundation",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
     "applicant_types": {
       "source_url": "https://apply.ruffordsmallgrants.org",
       "quote": "You should be in the early stages of your conservation career.",
@@ -252,6 +261,18 @@
     "amount": {
       "source_url": "https://apply.ruffordsmallgrants.org",
       "quote": "Grants range from £7,000 to £18,000.",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
+    "co_finance_required": {
+      "source_url": "https://apply.ruffordsmallgrants.org/help/criteria",
+      "quote": "Where The Rufford Foundation is not the only funder, we require evidence of co-funding.",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
+    "reporting": {
+      "source_url": "https://apply.ruffordsmallgrants.org/help/criteria",
+      "quote": "You must provide project updates and a final report on project completion, copies of which will be posted on your webpage.",
       "checked_at": "2027-01-01",
       "method": "page"
     },
