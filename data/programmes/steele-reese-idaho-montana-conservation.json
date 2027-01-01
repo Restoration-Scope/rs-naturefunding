@@ -2,7 +2,7 @@
   "id": "steele-reese-idaho-montana-conservation",
   "name": "Steele-Reese Foundation Idaho and Montana Grant Program (Rural Conservation)",
   "funder": { "name": "The Steele-Reese Foundation", "url": "https://steele-reese.org/" },
-  "administered_by": null,
+  "administered_by": { "name": "The Steele-Reese Foundation", "url": "https://steele-reese.org" },
   "parent": null,
   "url": "https://steele-reese.org/how-to-apply/idaho-and-montana-grant-program",
   "summary": "Foundation grants for locally focused land, water and wildlife conservation and ecosystem protection in rural Idaho and Montana and Native nations there, applied for through a letter of inquiry.",
@@ -11,7 +11,7 @@
   "geography": { "scope": "countries", "countries": ["US"], "label": "Rural Idaho and Montana" },
   "access": "direct",
   "window": "fixed",
-  "amount": null,
+  "amount": { "currency": "USD", "min": 5000, "max": 50000 },
   "co_finance_required": null,
   "reporting": null,
   "effort": {
@@ -76,6 +76,18 @@
     }
   ],
   "evidence": {
+    "administered_by": {
+      "source_url": "https://steele-reese.org/what-we-fund/guidelines-grant-policy",
+      "quote": "© 2027 The Steele-Reese Foundation, All Rights Reserved",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
+    "applicant_types": {
+      "source_url": "https://steele-reese.org/how-to-apply/idaho-and-montana-grant-program",
+      "quote": "The Steele-Reese Foundation makes grants only to federally tax-exempt entities",
+      "checked_at": "2027-01-01",
+      "method": "page"
+    },
     "geography": {
       "source_url": "https://steele-reese.org/how-to-apply/idaho-and-montana-grant-program",
       "quote": "makes grants only to federally tax-exempt entities for work in rural Idaho and Montana communities",
@@ -94,9 +106,9 @@
       "checked_at": "2027-01-01",
       "method": "page"
     },
-    "applicant_types": {
-      "source_url": "https://steele-reese.org/how-to-apply/idaho-and-montana-grant-program",
-      "quote": "The Steele-Reese Foundation makes grants only to federally tax-exempt entities",
+    "amount": {
+      "source_url": "https://steele-reese.org/what-we-fund/guidelines-grant-policy",
+      "quote": "The minimum grant awarded by the Foundation is $5,000. We rarely make grants of up to $50,000 for a single year or make multi-year grants.",
       "checked_at": "2027-01-01",
       "method": "page"
     },
