@@ -20,7 +20,7 @@ import { cardClasses } from '@/components/ui/card'
 import { HIDDEN_DAYS, buildDate, callGroups, countryLists, whereArea, whereReach, listingFor, programmeById, programmes, sortListings } from '../../lib/data'
 import type { Programme } from '../../data/schema'
 import { pagesFor } from '../../lib/finder-pages'
-import { amountText, effortLevel, effortSignals, effortText, hasEffort, poolText, geographyFull, joinAnd, longDate, pastGrantsNote, pastGrantsText, sentence, funderRepeatsName, funderQualifier, programmeTitle, shownParts } from '../../lib/format'
+import { amountText, effortLevel, effortSignals, effortText, hasEffort, poolText, geographyFull, joinAnd, longDate, oddsText, pastGrantsNote, pastGrantsText, sentence, funderRepeatsName, funderQualifier, programmeTitle, shownParts } from '../../lib/format'
 import { countryName, regionLabels, withRegions } from '../../lib/geo'
 import {
   accessHelp,
@@ -144,9 +144,7 @@ const grantLd = grantJsonLd(listing)
 /** A line under a section title: where its quotes come from, or what it covers. */
 const sectionCheck = 'mb-3 text-sm text-ink-2'
 const factHelp = 'mt-1 text-md text-ink'
-const oddsText = p.odds
-  ? `about 1 in ${Math.round(p.odds.applied / p.odds.funded)} (${p.odds.funded.toLocaleString('en')} of ${p.odds.applied.toLocaleString('en')}, ${p.odds.period})`
-  : null
+const odds = oddsText(p.odds)
 // The worth-it check opens with this programme's figures filled in.
 const worth = {
   amount: p.amount ? (p.amount.max ?? p.amount.min ?? null) : null,
@@ -434,7 +432,7 @@ const jsonLd = [
                 </p>
               )}
               <p class="mt-1 text-sm text-ink-2">
-                Chance of funding: {oddsText ?? 'not published'} ·{' '}
+                Chance of funding: {odds ?? 'not published'} ·{' '}
                 <a class="font-semibold text-ink underline underline-offset-2" href="#worth">Is it worth your time?</a>
               </p>
             </Fact>

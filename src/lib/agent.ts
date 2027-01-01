@@ -4,7 +4,7 @@
 import type { Call, Evidence, Programme } from '../data/schema'
 import { AGING_DAYS, HIDDEN_DAYS, buildDate, listingFor, openPartners, programmeById, programmes, sortListings, stats, type Listing } from './data'
 import { effortWords } from './effort-tip'
-import { amountText, effortSignals, effortText, hasEffort, poolText, geographyFull, geographyText, joinAnd, longDate, nameWithFunder, pastGrantsNote, pastGrantsText } from './format'
+import { amountText, effortSignals, effortText, hasEffort, poolText, geographyFull, geographyText, joinAnd, longDate, nameWithFunder, oddsText, pastGrantsNote, pastGrantsText, sentence } from './format'
 import { accessHelp, accessLabels, applicantLabels, approachLabels, fiscalSponsorLabels } from './labels'
 import { RS_DESCRIPTOR, RS_URL, SITE_NAME, absolute, funderCorrectionUrl, reportProblemUrl } from './site'
 import { countryName, regionLabels, type Region } from './geo'
@@ -168,6 +168,9 @@ export function programmeMarkdown(p: Programme): string {
     ...(sponsorStance ? [quoteLines(`${n}, applying through a fiscal sponsor`, `${sponsorStance}${p.fiscal_sponsor?.note ? `. ${p.fiscal_sponsor.note}.` : ''}`, p.evidence.fiscal_sponsor, factIds.fiscal_sponsor, p)] : []),
     ...(p.administered_by ? [quoteLines(`${n}, run by`, p.administered_by.name, p.evidence.administered_by, factIds.administered_by, p)] : []),
     ...(p.access === 'direct' && p.effort ? [quoteLines(`${n}, steps to apply`, effortText(p.effort)!, p.evidence.effort, factIds.effort, p)] : []),
+    ...(p.access === 'direct' && p.odds
+      ? [quoteLines(`${n}, chance of funding`, sentence(oddsText(p.odds)!.replace(/^a/, 'A')), p.evidence.odds, hasEffort(p) ? 'work-to-apply' : factIds.effort, p)]
+      : []),
     ...(p.access === 'direct' && p.effort?.due
       ? [`**${n}, when each step is due:** ${p.effort.steps.map((s, i) => `${s}${p.effort!.due![i] ? ` (by ${longDate(p.effort!.due![i]!)})` : ''}`).join('; ')}`]
       : []),
